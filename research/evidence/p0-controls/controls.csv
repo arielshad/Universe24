@@ -13,3 +13,7 @@ rank method recovers planted dimension 2,2,2,True
 vector-triple space of 48 channels has dimension 3,3,3,True
 no constraints -> 3 vector triples,3,3,True
 "proxy R_g(1,1,1) is a vector",True,True,True
+Holm sign-test pipeline detects a planted 60% band among nulls,True,True,True
+Holm sign-test pipeline keeps planted null bands non-significant,True,True,True
+candidates.rank_mod_p recovers planted dimension 2,2,2,True
+screen constraint builder: current law U = 2,2,2,True
