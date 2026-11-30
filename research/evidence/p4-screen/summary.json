@@ -1,0 +1,46 @@
+{
+  "M_distribution": {
+    "0": 336,
+    "1": 48
+  },
+  "P_upper_distribution": {
+    "12": 32,
+    "16": 32,
+    "24": 96,
+    "4": 32,
+    "48": 48,
+    "8": 128,
+    "96": 16
+  },
+  "U_distribution": {
+    "1": 64,
+    "12": 32,
+    "2": 64,
+    "3": 96,
+    "4": 64,
+    "6": 64
+  },
+  "any_M_ge_1": true,
+  "candidates": 384,
+  "distinct_s_among_passing": [],
+  "pass_A": 0,
+  "pass_A_list": [],
+  "positive_control": {
+    "M": 0,
+    "P_upper": 8,
+    "S": 1,
+    "U": 2,
+    "all_channels_drift": true,
+    "cycle": 3,
+    "drift_per_update": 0.57735,
+    "h": 6,
+    "h_in_2T": true,
+    "is_current_law": true,
+    "o": 5,
+    "o_in_2T": true,
+    "pass_A": false,
+    "s": 4,
+    "velocity_set_A4": -0.266667
+  },
+  "positive_control_ok": true
+}

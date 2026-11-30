@@ -206,6 +206,7 @@ def candidate_tensor(h, o):
     return tensor
 
 
+@lru_cache(maxsize=32)
 def candidate_quartets(h, L):
     out, seen = [], set()
     eps = powers(h)
@@ -218,7 +219,9 @@ def candidate_quartets(h, L):
             q = tuple((TAB[g][p], site if j % 2 == 0 else nb) for j, p in enumerate(eps))
             seen.update(q)
             out.append(q)
-    return np.array(out, dtype=np.int64)
+    arr = np.array(out, dtype=np.int64)
+    arr.setflags(write=False)
+    return arr
 
 
 def candidate_sector_map(bits, L, h, o, inverse=False):
