@@ -56,6 +56,8 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | D8 | Momentum in the template always comes with ≥ 2 spurious charges | `p5-screen` | 8,448 with M ≥ 1, min S = 2 | exact algebra |
 | D9 | The best coupled candidate's isotropy advantage is transient: its response also converges to the body-diagonal free-transport value, staying only marginally less anisotropic than the current law | `p6-candidate-long` | \|A4\|(28) − \|A4\|(7) = +0.168 (CI +0.164, +0.171); paired gap to current law −0.009 (t = 7) → −0.0015 (t = 28), all CIs < 0 | statistical, pre-registered |
 | D10 | The best candidates (all 32 (h, o) pairs behind the 1,504 possible passers) are 8 non-interacting species of 6 channels per node on even lattices, swapping labels pairwise each update (v = (1,1,1)). They do not reduce the subsystem count below the current law's 8 | `p5-species` | 32/32 pairs have species with v = 111; P = 4 at odd k, 8 at even k | exact algebra + oracle |
+| D11 | Larger face-edge blocks (octets, 16 slots) admit a species certificate for only some onsite turns, so they could in principle break the species | `p7-certificates` | certificates: Q8 12/48 and 28/48, H 8/48; quartet control 224 reproduced | exact (GF(2)) |
+| D12 | In the weight-indexed right-multiplier family, no interacting octet or 16-slot gate meets degree ≤ 3; only plain transport does | `p7-octets`, `p7-h16-sample` | octets: 4 of 1,048,576 per Q8, all uniform; H: 0/300 sampled; 0 of 224 octet candidates pass | exhaustive (octets), sampled (H) |
 
 ## Superseded claims (earlier laws; not valid for the current tensor)
 

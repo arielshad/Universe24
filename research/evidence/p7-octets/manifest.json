@@ -1,0 +1,16 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "eaf631b870dd01f8f17c47231f8188c9e40393af938cb523aa301caf65f60a36",
+    "env.json": "f2a5aee97342a161f7d4ef36e655bf9769b869971bf108c0c8c00af58c8a9c65",
+    "screen.csv": "f3f570d139f5349a10f7c89d8e83c3a2ae314464e28cc16c7a87743f14abc0c0",
+    "seed.json": "01b3ff0cf4868923512dde471143b692dadcb583f8442ce7451082f492cdd144",
+    "summary.json": "8180775760a6eb9adf2f19cefb40fe7206625ebb43990c964f958af8de5b3948"
+  },
+  "results_digest": "03be80d9e2142d3bbb9a89613db61ce682e9f5bf2cc5b54165c762dadbb1c772",
+  "task": "Loop 5 Stage 1 (octets)"
+}
