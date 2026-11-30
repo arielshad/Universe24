@@ -114,6 +114,16 @@ conservation; a natural free-carrier momentum proxy fails at a blocked
 collision. An isolated carrier takes one edge per update but follows a
 three-axis microscopic turning path. It is not yet a Maxwell photon.
 
+## Research programme and claims ledger
+
+[`research/`](research/) holds the pre-registered research questions, a
+numbered claims ledger ([`research/03-results.md`](research/03-results.md))
+and SHA256-manifested evidence for every claim. Two results there qualify the
+statements above: on 1,600 pre-registered held-out cases the capacity gate
+shows no dispersal advantage over free transport at any tested density (C13),
+and the law decouples exactly into two non-interacting 24-channel sectors on
+any lattice, and eight on even lattices (C16, C18). Gate sign-off is pending.
+
 ## The observer sees clicks
 
 ```bash

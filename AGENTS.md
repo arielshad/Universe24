@@ -30,6 +30,13 @@ Do not restore an experiment menu or present separate laws as one universe.
 10. Keep generated evidence in ignored runs/. Update README and current docs
     for model/interface changes; do not commit experiment archives or run outputs.
 
+11. Research follows `research/` (zero-trust method): falsifiability conditions
+    and protocols are committed before data; every claim gets an ID in
+    `research/03-results.md` tied to the law ID and tensor SHA256; evidence
+    lives in `research/evidence/<run>/` as small CSV/JSON plus a SHA256
+    manifest (full traces stay in ignored runs/); experiment scripts only
+    prepare inputs and measure the one law. Agents never sign a gate.
+
 For structural changes run full unittest discovery and the independent scalar
 forward/replay smoke in README. Keep tests for the Engine, algebra, supported
 model and I/O contracts. Review the diff and installed package. Green CI never
