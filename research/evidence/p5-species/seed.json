@@ -1,0 +1,3 @@
+{
+  "oracle_check": "5_500_000 + 100*h + o; L = 6; 12 updates; density 1/2"
+}

@@ -1,0 +1,17 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "24a2915fac627d7bb6a3936bfac1673f7e45a39f7d961de96b67060991f5c754",
+    "env.json": "3ae857329f51616111f78ceed9122bbd84280cd420afdba7c9aeb4148fea696e",
+    "oracle_checks.csv": "15541bc55de3d08c123926ba08699fbb283e560f99226c00574f27a4d0531ce2",
+    "seed.json": "e57b47c579a2231e56de822a4d9cf1fad889acd3d96d00fc9f7e37fbc83867f1",
+    "species.csv": "ec9103e9137df736c1e3473aa74f184ca6ec55988b0d68c72db8fb8b2af0536a",
+    "summary.json": "aa63f29eb5d94dc6693fa6d716752416ee9aad69fbdffdf252a3ece1dff2db7c"
+  },
+  "results_digest": "fd26fbee49ecceacd1f2209b1851c56dd8cd5355b4d37c2d8d429d7b93dd909c",
+  "task": "Critique L1.1/L2.1"
+}
