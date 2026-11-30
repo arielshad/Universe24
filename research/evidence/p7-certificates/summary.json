@@ -1,0 +1,42 @@
+{
+  "H_order": 16,
+  "blocks": {
+    "H16": {
+      "size": 16,
+      "with_certificate": 8,
+      "without": 40
+    },
+    "Q8_0": {
+      "size": 8,
+      "with_certificate": 12,
+      "without": 36
+    },
+    "Q8_1": {
+      "size": 8,
+      "with_certificate": 28,
+      "without": 20
+    },
+    "quartet<10>": {
+      "size": 4,
+      "with_certificate": 38,
+      "without": 10
+    },
+    "quartet<12>": {
+      "size": 4,
+      "with_certificate": 38,
+      "without": 10
+    },
+    "quartet<17>": {
+      "size": 4,
+      "with_certificate": 18,
+      "without": 30
+    },
+    "quartet<6>": {
+      "size": 4,
+      "with_certificate": 18,
+      "without": 30
+    }
+  },
+  "positive_control_ok": true,
+  "positive_control_quartets_with_certificate": 224
+}
