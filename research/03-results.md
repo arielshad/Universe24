@@ -39,6 +39,16 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | C22 | On even L the law conserves exactly one **staggered vector** charge (A1+A2+T1+T2 class space); each component flips sign under a unit translation along its axis, so it is not a momentum | `p2-representation` | P = C·N conserved 12 updates at L = 6, 8; 0 translation-invariant vector triples | exact algebra + Engine |
 | C23 | In a collision-dominated background the law makes the response to a local signal measurably less cubic than free transport, and slows its spread; the response is still strongly anisotropic after 12 updates | `p3b-response` | δ\|A4\| −0.009 to −0.016 in 4/4 cells, all 95% CIs < 0, Holm p ≈ 0; R_g ratio 0.67–0.77 | statistical, pre-registered |
 
+## Loop claims (design proposals; candidate laws, not the installed law)
+
+| ID | Claim | Evidence | Key result | Rung |
+| --- | --- | --- | --- | --- |
+| D1 | In the (h, o) family of the current template, no candidate is free of both spurious scalar charges and parity invariants | `p4-screen` | 0/384 pass; positive control reproduced exactly | exact algebra |
+| D2 | 32 candidates couple the two 2T sectors (only Q conserved, k ≤ 6) while keeping every contract property | `p4-screen`, `p4-finalists` | U = 1; Stage B 32/32 pass | exact algebra + Engine |
+| D3 | Every candidate in the family keeps at least 4 parity invariants; the best leave 4 non-interacting 12-channel subsystems on even L | `p4-screen` | min P = 4 (exact for the best) | exact algebra |
+| D4 | Conserving a translation-invariant momentum in this family always brings spurious charges (HPP pattern) | `p4-screen` | 48 with M = 1, all with S ≥ 2 | exact algebra |
+| D5 | The coupled candidates isotropise a response about twice as much as the current law *(post hoc)* | `p4-finalists` | δ\|A4\| −0.015 to −0.017 vs −0.009 | statistical, post hoc |
+
 ## Superseded claims (earlier laws; not valid for the current tensor)
 
 These come from laws that the current tensor replaced. They are listed so no
