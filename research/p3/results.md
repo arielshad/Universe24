@@ -105,11 +105,18 @@ sector-map oracle matched the Engine for all 28 updates of the first seed.
 **The isotropising effect is transient.** Primary test: |A4_law(28)| −
 |A4_law(7)| = +0.160 (95% CI +0.158 to +0.163), so the anisotropy *grows*
 and "keeps falling" is rejected. The response converges toward the
-body-diagonal value −4/15 of free transport, and the law's advantage shrinks
+body-diagonal value −4/15 of free transport. Under P3b's own rule (F3.2) the
+law is still significantly more isotropic than free transport at every t,
+including t = 28 (δ CI −0.0015 to −0.0008), but the advantage shrinks
 tenfold. Meanwhile the response radius keeps falling relative to free
-transport (0.75 → 0.60): the gate slows the bulk of the signal, but the outer
-front, which dominates the rank-4 moment, travels like free carriers.
+transport (0.75 → 0.60). *Hypothesis, not measured:* the gate slows the
+bulk, while an outer front that travels like free carriers dominates the
+rank-4 moment. Note (critique L3.2): the primary test is driven mostly by
+free-flight geometry (free transport shows the same growth), so its
+rejection says little about the law; the paired δ trend is the informative
+statistic.
 Predictions: "keeps falling" wrong; "A4_law(28) below −0.1" right.
 
 Revised reading of RQ3: under this law the response does not become isotropic
-over time; it becomes body-diagonal, like free transport (C25).
+over time. It approaches the free-transport body-diagonal shape, staying only
+marginally less anisotropic (C25).

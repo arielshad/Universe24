@@ -11,11 +11,12 @@ manager (G0–G3) and the PhD reviews named in each document.
 
 | Phase | Result | Evidence |
 | --- | --- | --- |
-| P0 Retrofit | 20/20 quantitative claims in README and `docs/` reproduce exactly; literature matrix (21 verified sources); methodology; ledger C1–C23; superseded claims X1–X6 | `evidence/p0-reproduction/` |
+| P0 Retrofit | 26/26 P0 claims reproduce exactly; RQ0 audit of 159 statements, 0 mismatches; literature matrix (21 verified sources); methodology; ledger C1–C25, D1–D10; superseded claims X1–X6 | `evidence/p0-reproduction/` |
 | P1 Load distribution | No dispersal advantage over free transport at any density (1,600 held-out cases); no band significant after Holm correction. The documented 13/16 sample is unrepresentative of its own protocol (post hoc) | `evidence/p1-sweep/`, `p1-effects/`, `p1/analysis.md` |
 | P2 Momentum | No translation-invariant linear vector charge (exact). One staggered vector charge on even L. The law is 2 non-interacting 24-channel sectors (cosets of 2T) on any L, and 8 subsystems on even L | `evidence/p2-*`, `p2/results.md` |
 | P3 Isotropy | P3 (ball into vacuum) measured only ballistic flight. P3b (collision-dominated): the law makes the response measurably less cubic than free transport in 4/4 cells, by a small amount over 12 updates | `evidence/p3-scale/`, `p3b-response/`, `p3/results.md` |
-| Critique | Independent critic: 4 S1, 17 S2, 9 S3. All S1 closed; S2 closed or recorded | `04-critique.md` (closure log at the end) |
+| Loops 1–4 | Coupled-law design screens (P4: 384 laws; P5: 24,576 laws) find no law without decoupled species; the best are still 8 non-interacting 6-channel species. P1b, P3c, other-L bounds, controls, RQ0 audit, CI check. The isotropy advantage of both the current law and the best candidate is transient | `p4/`, `p5/`, `loop3/`, `loop4/`, ledger D1–D10, C24, C25 |
+| Critiques | Two independent critic passes (P0–P3; loops 1–3). All 8 S1 threats closed; S2 closed or recorded | `04-critique.md`, `04b-critique-loops.md` (closure logs at the end) |
 
 ## Reproduction log (critique S1.4)
 
@@ -43,7 +44,10 @@ Each directory was regenerated from a clean committed tree with code hashes in
 | Review the P2 derivation and the decoupling result | PhD 3 | `p2/formulation.md`, `p2/results.md` |
 | Review the P1 analysis and the 13/16 finding before changing README wording | PhD 2 | `p1/analysis.md` |
 | Re-check literature entries extracted from abstracts only (HT91, KAR18) | Student A | `01-literature-matrix.md` |
-| Decide whether a coupled-sector law (edge root or turn outside 2T) is worth proposing | Research manager | `p2/results.md` → Consequences |
+| Waive or amend AGENTS.md rule 11 for candidate-law screens in `research/` | Research manager | `05-limitations-next-steps.md` |
+| Decide on loop 5 (face-edge gates on up to 16 slots) and conjecture C-P5 | Research manager + PhD | `p5/results.md`, `05-limitations-next-steps.md` |
+| Approve the CI step that verifies evidence | Maintainer | `.github/workflows/ci.yml` |
+| Allow installing a Lean toolchain (blocked by the session's permission policy) | Owner | `05-limitations-next-steps.md` S3 |
 
 ## Remaining work
 

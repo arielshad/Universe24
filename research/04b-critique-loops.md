@@ -431,3 +431,26 @@ face.
 | X.1 | S2 | RQ0, HANDOFF, 05 | Update the stale rows; map R21–R26 | No contradiction between ledger, 05 and HANDOFF |
 | X.2 | S2 | P4, P5 | Waiver or rule amendment by the research manager | Recorded human decision |
 | L1.5–L1.7, L2.4, L2.5, L3.5, L3.6, X.3–X.6 | S3 | various | As listed above | As listed above |
+
+---
+
+## Closure log (orchestrator response)
+
+The critique above is the critic agent's text, unchanged.
+
+| Threat | Action | Evidence | Status |
+| --- | --- | --- | --- |
+| L1.1 | Confirmed. The best candidates are 8 non-interacting species (6 channels per node) swapping pairwise each update, not 4 × 12. GF(2) certificate for all 384 (h, o): 224 have species, all 32 pairs behind the possible passers with v = (1,1,1); oracle check with 3 gates. The current law is not of this form. D3, D7, P4 result 2, "best proposal" and the P5 mechanism reworded; D10 added | `experiments/p5_species.py`, `evidence/p5-species/` | closed |
+| L1.2 | D2 narrowed to "exact k = 1 for all 32; sampled k ≤ 6 for 8 with h = 10; Stage B post hoc", and states that the sectors still do not interact | ledger D2 | closed |
+| L2.1 | D7 now cites the certificate evidence | `p5-species` | closed |
+| L3.1 | RQ3 and C25 now report P3b's F3.2 on the P3c data (law still more isotropic than free transport at every t, advantage shrinking tenfold). The outer-front explanation is labelled an unmeasured hypothesis | ledger RQ3, C25; `p3/results.md` | closed |
+| L1.3 | Exact P for all 384 P4 candidates committed; all equal the upper bound (min 4) | `evidence/p4-exact/` | closed |
+| L1.4 | D5 scoped (post hoc, unpaired, h = 10 only) and tied to D9 | ledger D5 | closed |
+| L2.2 | D6 reworded to what `p5-exact` proves | ledger D6 | closed |
+| L2.3 | The "why the template cannot break it" argument is withdrawn; the screen carries the claim. Face-edge gates on up to 16 slots named as the next family (loop 5, proposed) | `p5/results.md`, `05-limitations-next-steps.md` | closed |
+| L3.2 | Kinematic dominance of the P3c primary noted; paired δ trend named as the informative statistic | `p3/results.md` | closed |
+| L3.3 | C24 scoped to even L; odd-L rerun listed as optional | ledger C24, 05 | closed |
+| L3.4 | Planted-effect controls added (Holm sign-test pipeline detects a planted 60% band and keeps planted nulls; `candidates.rank_mod_p` recovers a planted dimension; screen builder reproduces U = 2). 17/17 pass | `evidence/p0-controls/` | closed |
+| X.1 | Stale "20/20" rows and loop outcomes updated in the ledger, 05 and HANDOFF | — | closed |
+| X.2 | Recorded as a research-manager decision (waiver or amendment of AGENTS.md rule 11) | 05, HANDOFF | needs human |
+| S3 items | Recorded in `05-limitations-next-steps.md` | — | recorded |

@@ -18,11 +18,14 @@ Three structural results:
 1. **The two-sector split can be removed.** 32 candidates (h and o both
    outside 2T, carrier turn s = h o⁻¹ still the 3-cycle) conserve only Q in
    the uniform family, exactly at k = 1 and by sampled bound for k = 2..6.
-2. **A checkerboard split always remains in this family.** The minimum
-   parity-invariant dimension over all 384 candidates is 4. For the 32 best
-   candidates it is exactly 4, as four 0/1 slot classes of 96: on even
-   lattices they are **4 non-interacting subsystems of 12 channels per node**,
-   versus 8 × 6 for the current law. At even k the sampled bound is 8.
+2. **A checkerboard split always remains in this family.** Every one of
+   the 384 candidates keeps at least 4 parity invariants at k = 1 (exact for
+   all 384, `p4-exact`). *Correction (critique L1.1):* an earlier draft read
+   P = 4 as "4 subsystems of 12 channels per node". That is wrong. The best
+   candidates are **8 non-interacting species of 6 channels per node** whose
+   slot classes swap pairwise every update (P = 4 at odd k, 8 at even k;
+   certificate in `p5-species`, ledger D10). That is the same number of
+   non-interacting subsystems as the current law.
 3. **Momentum only comes with spurious charges.** 48 candidates conserve a
    translation-invariant vector (M = 1). Every one also has 2 or 8 spurious
    scalar charges, and either straight-line carriers (velocity-set A4 = +2/5)
@@ -31,7 +34,7 @@ Three structural results:
 
 | U (uniform charges) | M | Spurious S | Parity P | Count |
 | --- | --- | --- | --- | --- |
-| 1 | 0 | 0 | 4 | 32 (drifting) |
+| 1 | 0 | 0 | 4 | 32 (drifting; 8 species, see D10) |
 | 1 | 0 | 0 | 8 | 32 (no drift) |
 | 2 | 0 | 1 | 8 | 64 (includes the current law) |
 | 3–6 | 0 | 2–5 | 8–48 | 208 |
@@ -71,14 +74,14 @@ candidates (U = 1, every channel drifting).
 The coupled candidates isotropise the response about twice as much as the
 current law over 12 updates, but stay strongly anisotropic.
 
-## Best proposal from loop 1
+## Best proposal from loop 1 (corrected)
 
-Any of the 32 (h ∉ 2T, o ∉ 2T, s = 3-cycle) candidates, for example
-(h, o) = (10, 13). Relative to the current law it keeps every contract
-property, removes the two-sector split, halves the number of parity
-subsystems and doubles the measured isotropisation. It does not conserve
-momentum and still has 4 checkerboard subsystems on even lattices. Loop 2
-(P5) asks whether a different edge gate removes those too.
+There is no candidate in this family worth proposing as a replacement law.
+The 32 U = 1 candidates (for example (h, o) = (10, 13)) keep every contract
+property and conserve no coset count, but their carriers still form 8
+non-interacting species of 6 channels per node (D10). Their early isotropy
+advantage over the current law is marginal and transient (D5, D9). Removing
+the decoupling needs a different architecture (see `p5/results.md`).
 
 ## Loop 4 follow-up
 

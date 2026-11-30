@@ -16,30 +16,28 @@ polynomials of degree ≤ 3).
   drifting carriers could pass (every candidate with M ≥ 1 has S ≥ 2). For
   all 1,504 of them the exact rational parity dimension is
   4 (1,472 candidates) or 36 (32 candidates), equal to the GF(p) upper bound in every case, so the minimum is exactly 4, never 1 (`p5-exact`).
-- **The best achievable structure is the P4 one.** 1,472 candidates over 46
-  gates reach U = 1 with drift and P = 4: two 2T sectors coupled, four
-  parity subsystems of 12 channels per node on even lattices.
+- **The best achievable structure is the P4 one.** All 1,504 possible
+  passers use 32 (h, o) pairs, and every one of those pairs is 8
+  non-interacting species of 6 channels per node for every gate (D10).
 - **Momentum still only comes with spurious charges.** 8,448 candidates
   conserve a translation-invariant vector (M ≥ 1); every one has S ≥ 2.
 
-## Mechanism: twisted parity
+## Mechanism: twisted parity (certificate in `p5-species`)
 
-For the best candidates the four invariant classes have an explicit form.
-Every carrier carries the label
+For 224 of the 384 (h, o) there is a map φ from the 48 channels to Z₂³ and a
+constant v such that λ = (x mod 2) + φ(channel) is the same for all four slots
+of every quartet and shifts by v under the onsite relabelling. This is an
+exact GF(2) certificate, independent of the gate, since every P5 gate only
+permutes slots inside a quartet. The 8 values of λ + t·v are then 8 species
+that never meet. All 32 (h, o) behind the possible passers have such a
+certificate with v = (1,1,1), so their species swap labels pairwise each
+update; this is why P is 4 at odd k and 8 at even k. The certificate was
+checked on the oracle with three different gates. The current law is *not*
+of this form; its 8 classes (P2) arise differently.
 
-λ = (x mod 2, y mod 2, z mod 2) ⊕ φ(channel)  (mod (1,1,1)),
-
-for a fixed map φ from the 48 channels to Z₂³. A hop along axis a flips bit a
-of the position parity, and the onsite relabelling flips φ by exactly the
-same bit. λ never changes, so the four values of Z₂³/⟨(1,1,1)⟩ are four
-conserved species that never meet in a quartet.
-
-Why the template cannot break it: an edge quartet's two slots at an endpoint
-are always g and g·h² = −g, which have the same direction. A gate can only
-move a carrier between those slots or across the edge, never into a channel
-with a different φ class. Under AGENTS.md (one update stage, degree ≤ 3, each
-monomial on one face edge), a word cannot include slots from two different
-edges, and two nonlinear stages cannot be composed within one update.
+Scope: this explains the best candidates. It is not a proof that the
+template as a whole cannot do better; that statement rests on the exhaustive
+screen (D6), not on this argument (critique L2.3).
 
 ## Conjecture for PhD review (C-P5)
 
@@ -48,7 +46,10 @@ conservative permutation of one-edge words conserves at least four
 twisted-parity charges on even lattices.* This screen proves it for the
 shift-commuting quartet template (exhaustively, exact). A general proof,
 or a counterexample outside the template (for example a non-permutation
-cubic law on a larger positive domain), is open.
+cubic law on a larger positive domain), is open. The most direct untested
+family is **face-edge gates on more than four slots**: one face edge carries
+8 channels per endpoint, so a gate on up to 16 slots stays within the
+one-edge support rule and could pair channels with different φ.
 
 ## Predictions scored
 

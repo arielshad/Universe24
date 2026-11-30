@@ -38,22 +38,23 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | C21 | In the proved domain, retained integers stay within 2 magnitude bits up to L = 63 | `p3-scale` (`max_ab_bits_observed`) | 2 bits, 24 runs | exhaustive on tested runs |
 | C22 | On even L the law conserves exactly one **staggered vector** charge (A1+A2+T1+T2 class space); each component flips sign under a unit translation along its axis, so it is not a momentum | `p2-representation` | P = C·N conserved 12 updates at L = 6, 8; 0 translation-invariant vector triples | exact algebra + Engine |
 | C23 | In a collision-dominated background the law makes the response to a local signal measurably less cubic than free transport, and slows its spread; the response is still strongly anisotropic after 12 updates | `p3b-response` | δ\|A4\| −0.009 to −0.016 in 4/4 cells, all 95% CIs < 0, Holm p ≈ 0; R_g ratio 0.67–0.77 | statistical, pre-registered |
-| C24 | On fresh pre-registered seeds on even lattices, no density band shows any dispersal effect after Holm correction; "hinders at p = 1/4" is not confirmed | `p1b-sweep` | p = 1/4: 201 better / 194 worse, Holm p = 1.0; all bands "no effect detected" | statistical, pre-registered |
-| C25 | The P3b isotropising effect is transient: over t = 7..28 the response's anisotropy grows toward the free-transport body-diagonal value, and the law's advantage shrinks tenfold | `p3c-long` | A4 law −0.084 → −0.244; δ −0.012 → −0.001; \|A4\|(28) − \|A4\|(7) = +0.160 (CI +0.158, +0.163) | statistical, pre-registered |
+| C24 | On fresh pre-registered seeds **on even lattices**, no density band shows a dispersal effect after Holm correction; "hinders at p = 1/4" (seen on odd lattices) is not confirmed there | `p1b-sweep` | p = 1/4: 201 better / 194 worse, Holm p = 1.0; all bands "no effect detected" | statistical, pre-registered |
+| C25 | Over t = 7..28 the response becomes more anisotropic, toward the free-transport body-diagonal value. The law stays more isotropic than free transport at every t (P3b's rule), but the advantage shrinks tenfold | `p3c-long` | A4 law −0.084 → −0.244; δ −0.012 → −0.0011 (CI −0.0015, −0.0008); \|A4\|(28) − \|A4\|(7) = +0.160 | statistical, pre-registered |
 
 ## Loop claims (design proposals; candidate laws, not the installed law)
 
 | ID | Claim | Evidence | Key result | Rung |
 | --- | --- | --- | --- | --- |
 | D1 | In the (h, o) family of the current template, no candidate is free of both spurious scalar charges and parity invariants | `p4-screen` | 0/384 pass; positive control reproduced exactly | exact algebra |
-| D2 | 32 candidates couple the two 2T sectors (only Q conserved, k ≤ 6) while keeping every contract property | `p4-screen`, `p4-finalists` | U = 1; Stage B 32/32 pass | exact algebra + Engine |
-| D3 | Every candidate in the family keeps at least 4 parity invariants; the best leave 4 non-interacting 12-channel subsystems on even L | `p4-screen` | min P = 4 (exact for the best) | exact algebra |
+| D2 | 32 candidates (h, o ∉ 2T) conserve only Q among uniform linear charges (exact at k = 1 for all 32; sampled k ≤ 6 for 8 with h = 10) and pass the contract checks *(Stage B post hoc)*. This does not make the sectors interact: see D10 | `p4-screen`, `p4-finalists` | U = 1; Stage B 32/32 | exact algebra + Engine |
+| D3 | Every one of the 384 candidates keeps at least 4 parity invariants at k = 1 (exact for all 384) | `p4-screen`, `p4-exact` | exact P ∈ {4, 8, 12, 16, 24, 48, 96}, equal to the upper bound everywhere | exact algebra |
 | D4 | Conserving a translation-invariant momentum in this family always brings spurious charges (HPP pattern) | `p4-screen` | 48 with M = 1, all with S ≥ 2 | exact algebra |
-| D5 | At T = 12 the coupled candidates isotropise a response about twice as much as the current law *(post hoc)*; the advantage is transient (D9) | `p4-finalists` | δ\|A4\| −0.015 to −0.017 vs −0.009 | statistical, post hoc |
-| D6 | In the full shift-commuting quartet template (64 gates × 384), no candidate is free of parity invariants | `p5-screen`, `p5-exact` | 0/24,576 pass; exact P ∈ {4, 36} for all 1,504 possible passers | exact algebra |
-| D7 | The invariants are a conserved twisted parity λ = x mod 2 ⊕ φ(channel), modulo (1,1,1): 4 species | `p5/results.md` | explicit for the best candidates | exact algebra |
+| D5 | At T = 12 the best coupled candidates' response is less anisotropic than the current law's *(post hoc, unpaired, h = 10 only)*; the advantage is transient and marginal (D9) | `p4-finalists` | δ\|A4\| −0.015 to −0.017 vs −0.009 | statistical, post hoc |
+| D6 | In the full shift-commuting quartet template (64 gates × 384), no candidate passes Stage A; every possible passer keeps exactly 4 (or 36) parity invariants at k = 1 | `p5-screen`, `p5-exact` | 0/24,576 pass; exact P ∈ {4, 36} for all 1,504 possible passers | exact algebra |
+| D7 | For 224 of the 384 (h, o), every carrier has a twisted parity λ = (x mod 2) + φ(channel) that is shared by all four slots of its quartet and shifted by a constant v each update; this holds for every P5 gate. The current law is not of this form (its 8 classes come from P2) | `p5-species` | GF(2) certificate; oracle check with 3 gates | exact algebra + oracle |
 | D8 | Momentum in the template always comes with ≥ 2 spurious charges | `p5-screen` | 8,448 with M ≥ 1, min S = 2 | exact algebra |
 | D9 | The best coupled candidate's isotropy advantage is transient: its response also converges to the body-diagonal free-transport value, staying only marginally less anisotropic than the current law | `p6-candidate-long` | \|A4\|(28) − \|A4\|(7) = +0.168 (CI +0.164, +0.171); paired gap to current law −0.009 (t = 7) → −0.0015 (t = 28), all CIs < 0 | statistical, pre-registered |
+| D10 | The best candidates (all 32 (h, o) pairs behind the 1,504 possible passers) are 8 non-interacting species of 6 channels per node on even lattices, swapping labels pairwise each update (v = (1,1,1)). They do not reduce the subsystem count below the current law's 8 | `p5-species` | 32/32 pairs have species with v = 111; P = 4 at odd k, 8 at even k | exact algebra + oracle |
 
 ## Superseded claims (earlier laws; not valid for the current tensor)
 
@@ -71,15 +72,16 @@ one cites them as current. None were re-verified.
 
 ## Answers to the research questions
 
-- **RQ0 (retrofit).** 20/20 quantitative claims in README and `docs/` reproduce
-  exactly; `results_digest` reproduces across two runs (C1–C12).
+- **RQ0 (retrofit).** 26/26 P0 claims (R1–R26) reproduce exactly; the RQ0 audit
+  maps all 159 checkable statements in README and `docs/` (0 mismatches); `results_digest` reproduces across two runs (C1–C12).
 - **RQ1 (load distribution).** No dispersal advantage at any density; no band
   significant after family-wise correction (C13, C14, `p1/analysis.md`).
 - **RQ2 (momentum).** No translation-invariant linear momentum-like charge.
   One staggered vector charge exists on even L. The law decouples into 2
   (any L) or 8 (even L) non-interacting subsystems (C15–C18, C22,
   `p2/results.md`).
-- **RQ3 (isotropy).** No. P3 only tested ballistic flight (C19, C20,
-  rescoped). In a collision-dominated background the law makes a response
-  slightly less cubic at early times (C23), but the effect is transient: by
-  t = 28 the response is body-diagonal like free transport (C25).
+- **RQ3 (isotropy).** Not toward isotropy. P3 only tested ballistic flight
+  (C19, C20, rescoped). In a collision-dominated background the law keeps the
+  response measurably less cubic than free transport at every time tested
+  (P3b's rule, C23, C25), but the response itself grows more anisotropic over
+  time and the advantage shrinks tenfold by t = 28.
