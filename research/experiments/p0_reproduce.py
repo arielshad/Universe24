@@ -167,6 +167,37 @@ def main():
           [[1, 3, 1], [-1, 3, -1]], [list(c.momentum_proxy(bits)), list(c.momentum_proxy(after))], 'PHYSICS.md')
     claim('R20', 'total occupation at that collision', 3, int(after.sum()), 'PHYSICS.md')
 
+    # R21-R26: statements the RQ0 audit (research/p0/rq0-audit.md) found uncovered.
+    sums = []
+    state = bundle.seed
+    for t in range(13):
+        sums.append(c.sum_squares(c.node_load(c.occupation(state))))
+        state = eng.step(state)
+    t_min = int(np.argmin(sums))
+    claim('R21', 'radius-1 burst concentration falls then rises (sum Q^2 at 0 > minimum < at 12)', True,
+          bool(sums[0] > sums[t_min] < sums[12] and 0 < t_min < 12), 'README.md')
+    from universe24.load import integer_work_profile
+    sched = integer_work_profile(bundle.seed, tensor)['canonical_scalar_schedule_per_node']
+    claim('R22', 'per-node schedule: monomials, factor reads, Rule3 divmods', [672, 1440, 48],
+          [sched['monomial_evaluations'], sched['factor_reads'], sched['rule3_divmod_calls']], 'README.md')
+    preps = [make_model_bundle(L=L, pattern='burst', radius=0), make_model_bundle(L=L, pattern='burst', radius=1),
+             make_model_bundle(L=L, pattern='burst', radius=1, halo=False), make_model_bundle(L=L, pattern='pulse'),
+             make_model_bundle(L=L, pattern='vacuum')]
+    claim('R23', 'every preparation uses the same tensor', 1, len({b.tensor.fingerprint for b in preps}), 'README.md')
+    claim('R24', 'default L=7 burst total 54; pulse 1; vacuum 0', [54, 1, 0],
+          [int(c.occupation(preps[0].seed).sum()), int(c.occupation(preps[3].seed).sum()),
+           int(c.occupation(preps[4].seed).sum())], 'README.md')
+    beyond = sum(len({f.offset for f in m.factors} - {(0, 0, 0)}) > 1 for m in tensor.monomials)
+    banks = sorted({f.field for m in tensor.monomials for f in m.factors})
+    claim('R25', 'monomials beyond target plus one face edge; banks read', [0, ['b']], [beyond, banks], 'AGENTS.md rule 4, MODEL.md')
+    state, ok = bundle.seed, True
+    for _ in range(24):
+        state = eng.inverse_step(state)
+        ok &= bool(np.isin(np.asarray(state.a), (1, 2)).all() and np.isin(np.asarray(state.b), (1, 2)).all()
+                   and ((np.asarray(state.r) >= 1) & (np.asarray(state.r) <= 5)).all())
+    claim('R26', 'running 24 updates backwards from the seed keeps a,b in {1,2} and carries in 1..5', True, bool(ok),
+          'README.md')
+
     summary = {'law': 'universe24/capacity-scatter48', 'claims': claims,
                'all_match': all(v['match'] for v in claims.values()),
                'mismatches': [k for k, v in claims.items() if not v['match']]}
