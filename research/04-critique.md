@@ -542,3 +542,41 @@ k maps slot (g, σ) to (TAB[k][g], |R_k|σ mod 2). Class labels come from
 For the uniform families, the same projector-trace method on
 `p2-exact/basis_uniform_k{1,3}.json`, with perm[k·g, g], gives k = 1: A1 + A2
 and k = 3: A1 + A2 + 2E. Both give T1 = 0, which agrees with the ledger.
+
+---
+
+## Closure log (orchestrator response, 2026-11-30)
+
+The critique above is the critic agent's text, unchanged. This section
+records what was done about it. The research manager decides whether each
+closure is sufficient.
+
+### S1 — all closed
+
+| Threat | What was done | Evidence | Status |
+| --- | --- | --- | --- |
+| S1.1 Staggered vector charge | Confirmed exactly by two independent methods: character decomposition (A1+A2+T1+T2) and a direct solve of the equivariance equations, with the proxy momentum as a positive control. The triple is conserved on the Engine at L = 6 and 8, and each component flips sign under a unit translation along its axis. No translation-invariant vector triple exists. C15 restricted to translation-invariant weights; C22 added; RQ2 answer reworded | `experiments/p2_representation.py`, `evidence/p2-representation/` | closed |
+| S1.2 Multiplicity in P1 | Exact sign tests with Holm correction over 4 bands; mean and median effects with CIs per band; ties-dropped per-cell table. No band is significant after correction (p = 1/4: 0.021 → 0.085). C13 and the RQ1 answer rescoped | `experiments/p1_effects.py`, `evidence/p1-effects/` | closed |
+| S1.3 P3 measured ballistic flight | Gate activity in the P3 design recorded per update (silent from update 6). C19/C20 rescoped to that regime. New pre-registered P3b (committed `262750b` before its run) in a collision-dominated background with T fixed independently of L, gate activity and conservation at every update, and paired statistics with Holm correction. Result: small isotropising effect in 4/4 cells (C23) | `p3/p3b-preregistration.md`, `experiments/p3b_response.py`, `evidence/p3b-response/` | closed |
+| S1.4 Provenance | `env.json` now records SHA256 of every experiment script, the control test file and `model.py`, and git state of `universe24/` and `research/experiments/`. p1-sweep (`7c991f01…`) and p3-scale (`c1767275…`) were rerun from the clean committed tree and reproduced bit for bit. P0 and P2 directories were also rerun for provenance (see the reproduction log in `HANDOFF.md`) | `evidence/*/env.json` | closed |
+
+### S2 — closed or recorded
+
+| Threat | Action |
+| --- | --- |
+| S2.1 k ≥ 2 counts proved on one L | Scope stated in `p2/results.md` and C15; repeating at other L remains open |
+| S2.2 Representation misstated | Corrected (A1+A2; A1+A2+2E), with an artefact and a positive control |
+| S2.3 Seam wording, undocumented decoupling | Reworded as coordinate-dependent; the argument is in `p2/results.md` items 1 and 3 |
+| S2.4 P2 deviations | Deviations section added to `p2/formulation.md` |
+| S2.5, S2.6 Tie rule, per-cell multiplicity | Ties-dropped table; per-cell decisions labelled uncorrected |
+| S2.8 Plug-in probability | Jeffreys predictive 0.006 and range 0.0035–0.027 reported; "highly" dropped |
+| S2.9 Unpaired P3 statistics | P3b uses paired t-intervals with Holm; P3 retained as is, rescoped |
+| S2.10 Pilot runs | `research/pilot-log.md` |
+| S2.11 Verifier | `harness.py verify` recomputes the digest and flags unlisted files |
+| S2.12 env.json | Code hashes and broader git state added |
+| S2.13 Control in the test package | Kept deliberately as the single definition; hashed in `env.json`; noted in the methodology |
+| S2.14 C4 coverage | C4 reworded; P3b asserts conservation at every update |
+| S2.15 Docs contradict ledger | Notes added to README, `docs/MODEL.md`, `docs/LOAD_DISTRIBUTION.md`, `docs/PHYSICS.md` |
+| S2.7, S2.16, S2.17 | Recorded in `05-limitations-next-steps.md` |
+
+S3 items are parked in `05-limitations-next-steps.md`.

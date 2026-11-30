@@ -11,11 +11,29 @@ manager (G0–G3) and the PhD reviews named in each document.
 
 | Phase | Result | Evidence |
 | --- | --- | --- |
-| P0 Retrofit | 20/20 quantitative claims in README and `docs/` reproduce exactly; digest reproduces across reruns; literature matrix (21 verified sources); methodology; ledger C1–C21; superseded claims X1–X6 | `evidence/p0-reproduction/` |
-| P1 Load distribution | No dispersal advantage over free transport at any density on 1,600 held-out cases; hinders at p = 1/4 (176/400). The documented 13/16 sample is unrepresentative (post hoc) | `evidence/p1-sweep/`, `p1/analysis.md` |
-| P2 Momentum | No linear charge with a vector component (exact, k = 1..6). The law is 2 non-interacting 24-channel sectors (cosets of 2T) on any L, and 8 subsystems on even L | `evidence/p2-charges/`, `p2-exact/`, `p2-structure/`, `p2/results.md` |
-| P3 Isotropy | The cloud is no more isotropic than free transport, and its cubic anisotropy does not shrink with L (15 → 63) | `evidence/p3-scale/`, `p3/results.md` |
-| Critique | Independent critic review and closure of its S1 threats | `04-critique.md` |
+| P0 Retrofit | 20/20 quantitative claims in README and `docs/` reproduce exactly; literature matrix (21 verified sources); methodology; ledger C1–C23; superseded claims X1–X6 | `evidence/p0-reproduction/` |
+| P1 Load distribution | No dispersal advantage over free transport at any density (1,600 held-out cases); no band significant after Holm correction. The documented 13/16 sample is unrepresentative of its own protocol (post hoc) | `evidence/p1-sweep/`, `p1-effects/`, `p1/analysis.md` |
+| P2 Momentum | No translation-invariant linear vector charge (exact). One staggered vector charge on even L. The law is 2 non-interacting 24-channel sectors (cosets of 2T) on any L, and 8 subsystems on even L | `evidence/p2-*`, `p2/results.md` |
+| P3 Isotropy | P3 (ball into vacuum) measured only ballistic flight. P3b (collision-dominated): the law makes the response measurably less cubic than free transport in 4/4 cells, by a small amount over 12 updates | `evidence/p3-scale/`, `p3b-response/`, `p3/results.md` |
+| Critique | Independent critic: 4 S1, 17 S2, 9 S3. All S1 closed; S2 closed or recorded | `04-critique.md` (closure log at the end) |
+
+## Reproduction log (critique S1.4)
+
+Each directory was regenerated from a clean committed tree with code hashes in
+`env.json`. "Same digest" means bit-for-bit identical results.
+
+| Evidence | First digest | Rerun from clean tree |
+| --- | --- | --- |
+| `p0-reproduction` | `f5956928…` | same digest; code hashes recorded |
+| `p1-dev` | `40250f39…` | same digest; no code hashes (pre-S1.4); not rerun (development seeds); reproduced by the critic |
+| `p1-sweep` | `7c991f01…` | same digest; code hashes recorded |
+| `p1-effects` | `78a28a57…` | same digest; code hashes recorded; first run had an uncommitted script; rerun from clean tree |
+| `p2-charges` | `f8babece…` | same digest; code hashes recorded |
+| `p2-exact` | `6b672718…` | same digest; code hashes recorded |
+| `p2-structure` | `cada753b…` | same digest; code hashes recorded |
+| `p2-representation` | `817ac7af…` | same digest; code hashes recorded; first run had an uncommitted script; rerun from clean tree |
+| `p3-scale` | `c1767275…` | same digest; code hashes recorded |
+| `p3b-response` | `ab58382a…` | same digest; code hashes recorded; first run was from the clean tree |
 
 ## Waiting on people
 
@@ -32,6 +50,8 @@ manager (G0–G3) and the PhD reviews named in each document.
 | Item | Type | Blocker | Est. time | Entry point |
 | --- | --- | --- | --- | --- |
 | P1 on even L (6, 8, 10) | S2 | none | 15 min compute | `experiments/p1_sweep.py` (`LS`) after a new pre-registration |
+| Long-time isotropy (P3c) | S2 | none | hours of compute | `experiments/p3b_response.py` with longer T, new pre-registration |
+| Confirm or drop "hinders at p = 1/4" | S2 | none | 15 min | fresh seeds, declared family-wise α |
 | Second platform (macOS arm64) digest check | S2 | needs a Mac | 30 min | commands below |
 | CI job verifying committed manifests | S2 | maintainer approval for CI change | 1 h | `.github/workflows/ci.yml` |
 | Lean formalisation (T2.5) | S3 | Lean toolchain | days | `p2/results.md` items 1 and 3 |
@@ -51,6 +71,9 @@ python research/experiments/p2_charges.py        # ~2 min
 python research/experiments/p2_exact.py          # ~5 min
 python research/experiments/p2_structure.py      # ~3 min
 python research/experiments/p3_scale.py          # ~15 min (L = 63 dominates)
+python research/experiments/p1_effects.py        # seconds (post hoc, reads p1-sweep)
+python research/experiments/p2_representation.py # ~3 min
+python research/experiments/p3b_response.py      # ~30-60 min
 python research/experiments/harness.py           # verify every manifest
 ```
 

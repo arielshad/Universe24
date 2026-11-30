@@ -7,7 +7,7 @@
 
 | Gate | Evidence complete | Human sign-off |
 | --- | --- | --- |
-| G0 Retrofit | yes: 20/20 documented claims reproduced, ledger, methodology, literature, critique | awaiting research manager |
+| G0 Retrofit | yes: 20/20 documented claims reproduced, ledger, methodology, literature, critique with all S1 closed | awaiting research manager |
 | G1 Load distribution | yes | awaiting research manager |
 | G2 Momentum account | yes | awaiting research manager |
 | G3 Propagation | yes | awaiting research manager |
@@ -22,9 +22,17 @@
    on committed manifests would make this permanent.
 3. **Alternative spreading metrics** (support, max load, Shannon entropy of
    Q) on the same P1 cases, pre-registered before computing them.
-4. **Docs alignment.** README and `docs/` still present the 13/16 sample as
-   the headline sparse result; the ledger marks it unrepresentative. A
-   human should decide the wording change.
+4. **Docs alignment.** Notes now point from README and `docs/` to C13/C14,
+   C16/C18 and C22. Whether to drop the 13/16 table entirely is a human
+   decision (AGENTS.md rule 9 asks to retain unfavourable comparisons).
+5. **Long-time isotropy (P3c).** P3b shows a small isotropising effect over
+   12 updates. Whether A4 → 0 needs longer windows on larger lattices with
+   the response method, pre-registered with an equivalence margin.
+6. **Confirm or drop "hinders at p = 1/4".** Fresh pre-registered seeds with
+   a declared family-wise α (critique S1.2).
+7. **Upper bounds at other L** for k ≥ 2 charges (critique S2.1), and P1 wrap
+   and recurrence separation (S2.7), RQ0 completeness audit (S2.16), and
+   positive controls for each test (S2.17).
 
 ## S3 — parked tangents
 
