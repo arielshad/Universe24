@@ -35,6 +35,81 @@ PRIME = 2_147_483_647
 CURRENT = (EDGE_ROOT, ONSITE)
 
 
+# ------------------------------------------------------------ edge gates ---
+# A gate is a spec (a1, a2adj, a2opp, a3): the sigma-power applied on each
+# sigma-orbit of words (P5). sigma^k moves the value at slot j to slot j+k,
+# so the current gate (hold three-occupied, rotate the rest) is (1, 1, 1, 0).
+BASE_GATE = (1, 1, 1, 0)
+
+
+def shift(w, k):
+    k %= 4
+    return tuple(w[(j - k) % 4] for j in range(4))
+
+
+def orbit_kind(w):
+    n = sum(w)
+    if n in (0, 4):
+        return None
+    if n == 1:
+        return 0
+    if n == 3:
+        return 3
+    return 2 if w in ((1, 0, 1, 0), (0, 1, 0, 1)) else 1
+
+
+@lru_cache(maxsize=None)
+def gate_table(spec):
+    table = {}
+    for w in WORDS:
+        kind = orbit_kind(w)
+        table[w] = w if kind is None else shift(w, spec[kind])
+    assert sorted(table.values()) == sorted(WORDS), 'gate is not a permutation'
+    return table
+
+
+@lru_cache(maxsize=None)
+def inverse_table(spec):
+    return {v: k for k, v in gate_table(spec).items()}
+
+
+def apply_gate(w, spec=BASE_GATE, inverse=False):
+    return (inverse_table(spec) if inverse else gate_table(spec))[tuple(w)]
+
+
+def multilinear(spec, inverse=False):
+    """Integer multilinear coefficients of output slot 0 (Moebius transform)."""
+    tab = inverse_table(spec) if inverse else gate_table(spec)
+    f = {}
+    for w in WORDS:
+        f[w] = tab[w][0]
+    coeff = {}
+    for S in range(16):
+        subset = tuple(k for k in range(4) if (S >> k) & 1)
+        total = 0
+        for T in range(16):
+            if T & ~S:
+                continue
+            sub = tuple((T >> k) & 1 for k in range(4))
+            total += (-1) ** (len(subset) - bin(T).count('1')) * f[sub]
+        if total:
+            coeff[subset] = total
+    return coeff
+
+
+def gate_degree(spec):
+    return max(max((len(k) for k in multilinear(spec, inv)), default=0) for inv in (False, True))
+
+
+def gate_commutes_with_shift(spec):
+    tab = gate_table(spec)
+    return all(tab[shift(w, 1)] == shift(tab[w], 1) for w in WORDS)
+
+
+def gate_family():
+    return [(a1, a2, b2, a3) for a1 in (1, 3) for a2 in range(4) for b2 in range(2) for a3 in range(4)]
+
+
 def edge_roots():
     return tuple(g for g in range(48) if G.power(g, 2) == G.central and FRAMES[g] == (-1, 0, 0))
 
@@ -55,13 +130,13 @@ def quartet_types(h):
     return types
 
 
-def uniform_rows(h, o):
+def uniform_rows(h, o, spec=BASE_GATE):
     """Exact local identities for conserved c in Q^48 (k = 1)."""
     oi = INV[o]
     rows = []
     for members in quartet_types(h):
         for w in WORDS:
-            e = edge_gate(w)
+            e = apply_gate(w, spec)
             row = [0] * 48
             for j, g in enumerate(members):
                 row[TAB[g][oi]] += e[j]
@@ -70,7 +145,7 @@ def uniform_rows(h, o):
     return rows
 
 
-def sublattice_rows(h, o):
+def sublattice_rows(h, o, spec=BASE_GATE):
     """Exact local identities for conserved c in Q^(48*8), parity classes x,y,z mod 2."""
     oi = INV[o]
     rows = []
@@ -86,7 +161,7 @@ def sublattice_rows(h, o):
                     b[ax] ^= 1
                     cls.append(b[0] * 4 + b[1] * 2 + b[2])
             for w in WORDS:
-                e = edge_gate(w)
+                e = apply_gate(w, spec)
                 row = [0] * 384
                 for j, g in enumerate(members):
                     row[TAB[g][oi] * 8 + cls[j]] += e[j]
@@ -151,9 +226,9 @@ def vector_charges(urows):
     return len(nullspace_exact(rows, len(B)))
 
 
-def drift(h, o):
-    """Carrier velocity over its cycle for every channel; s = h o^-1."""
-    s = TAB[h][INV[o]]
+def drift(h, o, spec=BASE_GATE):
+    """Carrier velocity over its cycle for every channel; s = h^a o^-1 with a the lone-carrier power."""
+    s = TAB[G.power(h, spec[0])][INV[o]]
     m = next(k for k in range(1, 13) if np.array_equal(np.linalg.matrix_power(R[s], k), np.eye(3, dtype=np.int64)))
     v = []
     for g in range(48):
@@ -184,8 +259,17 @@ def in_two_t():
 
 # ---------------------------------------------------------------- Stage B ---
 
-def candidate_tensor(h, o):
-    """The current template's 672-term cubic tensor with edge root h and onsite o."""
+def prototypes(spec):
+    fwd = tuple((c, k) for k, c in sorted(multilinear(spec).items()))
+    inv = tuple((c, k) for k, c in sorted(multilinear(spec, inverse=True).items()))
+    return fwd, inv
+
+
+def candidate_tensor(h, o, spec=BASE_GATE):
+    """The current template's cubic tensor with edge root h, onsite o and edge gate spec."""
+    FORWARD, INVERSE = prototypes(spec)
+    if max(len(m) for _, m in FORWARD + INVERSE) > 3:
+        raise ValueError('gate needs degree > 3')
     eps = powers(h)
     terms = []
     for target in range(48):
@@ -224,7 +308,16 @@ def candidate_quartets(h, L):
     return arr
 
 
-def candidate_sector_map(bits, L, h, o, inverse=False):
+@lru_cache(maxsize=None)
+def _lookup(spec, inverse):
+    tab = inverse_table(spec) if inverse else gate_table(spec)
+    arr = np.zeros((16, 4), dtype=np.int64)
+    for w, v in tab.items():
+        arr[w[0] + 2 * w[1] + 4 * w[2] + 8 * w[3]] = v
+    return arr
+
+
+def candidate_sector_map(bits, L, h, o, inverse=False, spec=BASE_GATE):
     """Independent oracle for the candidate on Boolean occupation (no tensor)."""
     q = candidate_quartets(h, L)
     ch, nd = q[:, :, 0], q[:, :, 1]
@@ -232,9 +325,8 @@ def candidate_sector_map(bits, L, h, o, inverse=False):
     if inverse:
         x = x[[TAB[g][INV[o]] for g in range(48)]]
     words = x[ch, nd]
-    held = words.sum(axis=1) == 3
-    rolled = np.roll(words, -1 if inverse else 1, axis=1)
-    new = np.where(held[:, None], words, rolled)
+    code = words[:, 0] + 2 * words[:, 1] + 4 * words[:, 2] + 8 * words[:, 3]
+    new = _lookup(spec, inverse)[code]
     out = x.copy()
     out[ch, nd] = new
     if not inverse:
@@ -242,17 +334,17 @@ def candidate_sector_map(bits, L, h, o, inverse=False):
     return out
 
 
-def candidate_prepare(bits, L, h, o):
+def candidate_prepare(bits, L, h, o, spec=BASE_GATE):
     values = np.asarray(bits, dtype=np.int64) + 1
-    a = candidate_sector_map(bits, L, h, o, inverse=True) + 1
+    a = candidate_sector_map(bits, L, h, o, inverse=True, spec=spec) + 1
     return State(L, a, values, np.ones((48, L**3), dtype=np.int64))
 
 
-def candidate_free_step(bits, L, h, o):
-    """Free transport for the candidate: same hops and relabelling, no hold."""
+def candidate_free_step(bits, L, h, o, spec=BASE_GATE):
+    """Free transport: every word moves like a lone carrier (sigma^a1); same relabelling."""
     q = candidate_quartets(h, L)
     ch, nd = q[:, :, 0], q[:, :, 1]
     x = np.asarray(bits, dtype=np.int64)
     out = x.copy()
-    out[ch, nd] = np.roll(x[ch, nd], 1, axis=1)
+    out[ch, nd] = np.roll(x[ch, nd], spec[0], axis=1)
     return out[[TAB[g][o] for g in range(48)]]
