@@ -1,0 +1,35 @@
+{
+  "default_burst": {
+    "L": 7,
+    "halo": true,
+    "radius": 1,
+    "root": 0
+  },
+  "dense": {
+    "cases": "integers(0,2,(48,8)) on the side-2 cube {1,2}^3 of a 5-cube",
+    "default_rng_per_case": [
+      9200,
+      9201,
+      9202,
+      9203,
+      9204,
+      9205,
+      9206,
+      9207,
+      9208,
+      9209,
+      9210,
+      9211,
+      9212,
+      9213,
+      9214,
+      9215
+    ]
+  },
+  "four_run_contrast": "deterministic (tests/test_model_contract.py)",
+  "sparse": {
+    "burn_in_draws": "4 x integers(0,2,(48,125))",
+    "cases": "16 x random((48,343)) < 0.25, kept on [2:5]^3 of a 7-cube",
+    "default_rng": 73613
+  }
+}

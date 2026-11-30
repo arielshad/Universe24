@@ -1,0 +1,21 @@
+claim,statement,stated,measured,match,doc_source
+R1,monomials in the fixed tensor,672,672,True,README.md
+R2,maximum monomial degree,3,3,True,AGENTS.md rule 4
+R3,edge gate is a permutation of the 16 quartet words,True,True,True,MODEL.md
+R4,edge gate conserves occupation on every word,True,True,True,MODEL.md
+R5,inverse gate undoes the gate on every word,True,True,True,MODEL.md
+R6,radius-1 burst total occupation,366,366,True,README.md
+R7,radius-1 burst halo occupants,30,30,True,MODEL.md
+R8,"support at updates 0, 5, 12","[25, 137, 32]","[25, 137, 32]",True,README.md
+R9,total occupation conserved over 24 updates,True,True,True,README.md
+R10,node change equals signed edge currents at every update,True,True,True,PHYSICS.md
+R11,24-update run rewinds exactly to the sealed seed,True,True,True,README.md
+R12,symmetric burst equals free transport for 24 updates (gate never fires),True,True,True,README.md
+R13,sparse comparison lower/higher concentration (update 8),"[13, 3]","[13, 3]",True,"README.md, MODEL.md"
+R14,dense comparison lower/higher integrated concentration (updates 1..30),"[5, 11]","[5, 11]",True,"README.md, MODEL.md"
+R15,four-run interaction contrast after one update: |sum| over nodes,2,2,True,MODEL.md
+R16,free-transport interaction contrast is zero,0,0,True,MODEL.md
+R17,isolated carrier moves one graph edge per update (all 48 channels),True,True,True,MODEL.md
+R18,"isolated carrier 3-update displacement equals R_g(1,1,1) (all 48)",True,True,True,MODEL.md
+R19,"momentum proxy before/after the (1,1,1,0) collision at channel 0","[[1, 3, 1], [-1, 3, -1]]","[[1, 3, 1], [-1, 3, -1]]",True,PHYSICS.md
+R20,total occupation at that collision,3,3,True,PHYSICS.md

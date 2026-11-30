@@ -1,0 +1,18 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json"
+  ],
+  "files": {
+    "claims.csv": "8d82c73604132132b5a99c6f4d771eebced74f9f944cf05a0fa99335b1554a68",
+    "command.txt": "dd389d7bf1910e51fc84ee753e5cdba6a2c58d9ed27cdbc5ee7a2bd27eb503c3",
+    "default_burst_trajectory.csv": "429965a5d8d04624879a5e76ed2a23ee19af8f469a17c4885ad3ae323fbfaead",
+    "dense_cases.csv": "37997fd04e29d7d0d5c4e9322ebbc448db7fee784393716e5ce1a54d4aeb9701",
+    "env.json": "baa1a0df8faceb3536f2ab5532dd30744650e26520eee18a1bbb825f47d7f279",
+    "seed.json": "3db72e98a0649c72ece9d040d7cf57a332732e3564ce57babef8b5b9c8a5a950",
+    "sparse_cases.csv": "f77c3cd36a0d82c81faa8a2c059e5eb37ba43104885e02622b9db03d7d89fe48",
+    "summary.json": "a543346afa1e0168bfd5c4b71d4d3bb3d1375227af2756f9277c4e3add677e3c"
+  },
+  "results_digest": "f5956928bf3aac9b48c001081c7a4679a5baca51b7808e8ca7d737f00acb154b",
+  "task": "T0.6"
+}
