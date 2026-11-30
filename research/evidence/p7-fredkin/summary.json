@@ -1,0 +1,63 @@
+{
+  "blocks": {
+    "H16": {
+      "P_distribution": {
+        "32": 896,
+        "48": 1120,
+        "96": 224
+      },
+      "U_distribution": {
+        "12": 560,
+        "24": 112,
+        "6": 672,
+        "8": 896
+      },
+      "admissible": 56,
+      "candidates": 2240,
+      "distinct_gates": 56,
+      "min_P": 32,
+      "min_U": 6,
+      "open_o": 40,
+      "pass_A": 0
+    },
+    "Q8_0": {
+      "P_distribution": {
+        "32": 192,
+        "48": 192,
+        "96": 48
+      },
+      "U_distribution": {
+        "12": 120,
+        "24": 24,
+        "6": 96,
+        "8": 192
+      },
+      "admissible": 12,
+      "candidates": 432,
+      "distinct_gates": 12,
+      "min_P": 32,
+      "min_U": 6,
+      "open_o": 36,
+      "pass_A": 0
+    },
+    "Q8_1": {
+      "P_distribution": {
+        "48": 192,
+        "96": 48
+      },
+      "U_distribution": {
+        "12": 120,
+        "24": 24,
+        "6": 96
+      },
+      "admissible": 12,
+      "candidates": 240,
+      "distinct_gates": 12,
+      "min_P": 48,
+      "min_U": 6,
+      "open_o": 20,
+      "pass_A": 0
+    }
+  },
+  "pass_A_list": []
+}

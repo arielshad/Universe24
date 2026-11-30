@@ -1,0 +1,17 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "b65dbf0e4a8ab2a9664bc35fc7401cd79364c0a8e6a68eeec47b074a0310be3f",
+    "env.json": "d302456ef6565a37946be4c1fb9ec5f2f41a1d26d8cebcb2fc152d7c8b0da5e1",
+    "gates.csv": "6873c0859d92aa00da5df4edfb13d626bdd1909571ecf4aa20f16f3a28edae3c",
+    "screen.csv": "f93ec4a18f24e8652cc7b115857711418099595e8b50bc4a45c72d3ef76b9908",
+    "seed.json": "9f4e349fe8732d9d1e884002c100f8708dd36703a57882dbce89fd122d5cbca9",
+    "summary.json": "c100455e7db805229bc426a982ae2ce24c70eacbae609f22a887dfd639a3e3a7"
+  },
+  "results_digest": "73a4c67db15b898da3b8555a75b6b83e8d0b5784cf61923ba157890490fd751b",
+  "task": "Loop 5 Stage 1 (Fredkin family)"
+}

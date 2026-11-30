@@ -292,3 +292,17 @@ also touches rule 9, and that Stage B (acyclicity) was never reached.
 | L5.9 | S3 | Stage 0/1 controls | Per-pair assert; planted high-degree negative control | Both in the scripts and the evidence summaries |
 | L5.10 | S3 | Protocol | Note P upper bound, budget meaning, rerun | Listed in deviations |
 | L5.11 | S3 | Adoption path | Note rule 9 and Stage B acyclicity | Stated in `results.md` or `05` |
+
+---
+
+## Closure log (orchestrator response)
+
+| Threat | Action | Evidence | Status |
+| --- | --- | --- | --- |
+| L5.1 | Confirmed. The "degree obstruction" text is retracted in `loop5/results.md` and `05`. The Fredkin family is screened in full: 80/80 gates admissible (degree 3), 0 of 2,912 candidates pass, min U = 6, min P = 32. Ledger D13 added | `experiments/p7_fredkin.py`, `evidence/p7-fredkin/` | closed |
+| L5.2 | Deviation disclosed: the pre-registered Fredkin family was run only after the critique | `loop5/results.md` | closed |
+| L5.3 | D12 restricted to octets; the 16-slot sample is stated to have no power | ledger D12 | closed |
+| L5.4 | "Exact generalisation" wording replaced: the right-multiplier family is a 32-gate subfamily on quartets | `loop5/results.md` | closed |
+| L5.5 | Failed prediction reported | `loop5/results.md` | closed |
+| L5.6 | Stale pre-loop text in `05` replaced by the current next steps | `05-limitations-next-steps.md` | closed |
+| S3 items | Recorded; the most useful next step (species-crossing gates) is listed first in `05` | — | recorded |

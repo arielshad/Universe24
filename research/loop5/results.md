@@ -4,12 +4,19 @@
 > `p7-octets/`, `p7-h16-sample/` (Stage 1). Protocol: `preregistration.md`.
 > Candidate laws only. **Awaiting owner sign-off.**
 
-## Answer to RQ6
+## Answer to RQ6 (revised after critique `04c-critique-loop5.md`)
 
-**No interacting larger-block gate was found that satisfies AGENTS.md
-rule 4 (degree ≤ 3).** The obstruction moves from the physics to the degree
-rule: bigger blocks could, in principle, break the species, but every
-interacting gate tried needs polynomials of degree > 3.
+**No law found that breaks the species, but the search is not exhaustive.**
+
+- *Retraction.* An earlier version of this file said that no interacting
+  larger-block gate meets degree ≤ 3, so the degree rule was the obstruction.
+  That was false. The critic built interacting Fredkin-type gates on octets and
+  on the full 16-slot block that are degree 3 both ways, and this loop
+  confirmed them (L5.1).
+- *Deviation.* The pre-registered Stage 1 family was "Fredkin-type controlled
+  exchanges". I first ran a different family (weight-indexed right
+  multipliers) and only ran the Fredkin family after the critique (L5.2).
+  Both are reported below.
 
 ## Stage 0 — certificates (gate-independent, exact)
 
@@ -29,41 +36,51 @@ Positive control: the quartet certificates reproduce `p5-species` (224 of
 blocks, of any degree, keeps 8 non-interacting species. For the others the
 door is open in principle.
 
-## Stage 1 — constructive search
+## Stage 1 — constructive searches
 
-Family: W(w) = w · t_|w|, one right multiplier per occupation weight. This
-is the exact generalisation of the P5 quartet gates; the same code finds all
-32 quartet gates of this form admissible (positive control).
+**A. Weight-indexed right multipliers** W(w) = w · t_|w| (run first; *not*
+the pre-registered family). On quartets this is a 32-gate subfamily of the 64
+P5 gates, not a full generalisation (critique L5.4); the code finds all 32
+admissible (positive control).
 
-| Block | Gates in family | Degree ≤ 3 (forward and inverse) | Which |
+| Block | Gates | Degree ≤ 3 | Note |
 | --- | --- | --- | --- |
-| Q8 (each) | 1,048,576 | 4 | the 4 uniform gates t_k = t, i.e. plain transport with no interaction |
-| H (seeded sample) | 300 of 8 × 16¹⁴ | 0 | uniform gates admissible as a control |
+| Q8 (each) | 1,048,576 | 4 | the 4 uniform gates, i.e. plain transport |
+| H | 300 sampled of ~5.8 × 10¹⁷ | 0 | the sample has no power (L5.3); uniform gates admissible as a control |
 
-The 4 admissible octet gates were screened against every onsite element
-without a certificate (224 candidates in all). As expected for gates with no
-interaction, none passes: they conserve 6 to 48 uniform charges (U) and at
-least 48 parity charges (P upper bound), and 0 pass Stage A
-(`p7-octets/summary.json`).
+**B. Fredkin-type controlled exchanges (pre-registered family).** Swap slots u
+and −u when the partner pair {u·m, −u·m} is equal (or unequal), then shift by
+a crossing element t. Every gate is checked exhaustively for bijectivity,
+count preservation, J-equivariance and degree (`p7-fredkin/gates.csv`).
 
-## Why, and what is left
+| Block | Distinct gates | Admissible (degree 3) | Candidates (× open o) | Pass A | Min U | Min P |
+| --- | --- | --- | --- | --- | --- | --- |
+| Q8 (first) | 12 | 12 | 432 | 0 | 6 | 32 |
+| Q8 (second) | 12 | 12 | 240 | 0 | 6 | 48 |
+| H | 56 | 56 | 2,240 | 0 | 6 (sampled) | 32 (sampled) |
 
-For quartets, behaviour that depends on how many slots are occupied can be
-written with cubic polynomials because a quartet has only four slots. With 8
-or 16 slots, the same dependence needs higher-degree terms, so the degree
-rule excludes it. A general exact search over all degree-≤3 octet gates
-(not just this family) is a finite integer-programming problem: 256 binary
-values of the slot rule, linear degree and count constraints, then a
-bijectivity check. Installing a solver was refused by the session's
-permission policy, and plain enumeration is infeasible (12,870 degree-≤3
-functions already at 4 variables). This is the precise next step.
+Octet U is exact and P is a GF(p) upper bound; H uses sampled-dynamics upper
+bounds (500 states per family, L = 6). No candidate has U = 1, so no exact P
+check was needed.
 
-## Consequence for the research programme
+Why this family fails: the exchange only moves carriers between u and −u,
+which share a direction and a twisted parity. It adds interaction without
+mixing species, and it adds conserved charges (U ≥ 6).
 
-Within AGENTS.md as written (one stage, degree ≤ 3, one face edge per
-monomial), loops 1, 2 and 5 found no law in which all channels interact.
-Either a law exists outside the searched families (the solver-based search
-above, or a non-permutation cubic law), or the contract itself has to change,
-for example allowing degree > 3 for a face-edge gate or two stages per
-update. Both are decisions for the owner and a PhD; they change what
-"the one law" may be.
+## Predictions scored (L5.5)
+
+- "Certificates exist for most (J, o)": wrong (12/48, 28/48, 8/48).
+- "For (J, o) without a certificate, a species-breaking degree-≤3 gate is hard
+  to find within the budget": consistent with the result: none found in either
+  family.
+
+## What is and is not shown
+
+- Shown: for the 48 larger-block (J, o) with a certificate, no gate of any kind breaks the
+  species (exact). In the two searched families, no candidate passes.
+- Not shown: that no admissible gate exists at all for the other (J, o). The
+  next step is a gate that exchanges carriers between slots of *different*
+  twisted parity at the same endpoint (for example u and u·a² inside K),
+  conditioned so that it stays bijective and cubic. A general exact search
+  over all degree-≤3 octet gates needs an integer-programming or SAT solver;
+  installing one was refused by this session's permission policy.

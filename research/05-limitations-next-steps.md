@@ -19,7 +19,7 @@
 | 1 (P4) | Can a different edge root / onsite element couple the law? | No: the best candidates conserve no coset count but are still 8 non-interacting species; momentum only with spurious charges | D1–D5, D10 |
 | 2 (P5) | Can a different edge gate remove the parity subsystems? | No: 0/24,576, exact. Twisted-parity certificate for the best candidates; conjecture C-P5; next family to test: face-edge gates on up to 16 slots | D6–D8, D10 |
 | 3 | Close the S2 backlog | P1b: no effect on even L; P3c: response grows more anisotropic, law's advantage shrinks tenfold; bounds L-independent; 17/17 controls incl. planted effects; RQ0 audit 159 statements, 0 mismatches; P0 now 26 claims; CI verifies evidence | C24, C25, C15 |
-| 5 | Can gates on larger face-edge blocks (8 or 16 slots) break the species? | Certificates leave room for some turns, but no interacting gate in the natural family meets degree ≤ 3. General search needs an ILP/SAT solver (install refused by session policy) | D11, D12 |
+| 5 | Can gates on larger face-edge blocks (8 or 16 slots) break the species? | Not in the two families searched (0 of ~3,100 candidates). Interacting degree-3 gates exist (Fredkin-type) but never cross twisted-parity classes | D11–D13 |
 | 4 | Is the coupled candidates' isotropy advantage also transient? | Yes: same convergence to body-diagonal; only a marginal, shrinking advantage over the current law | D9 |
 
 ## S2 — status
@@ -63,24 +63,16 @@
   reflections.
 - **Board view** for the P3 scale series.
 
-## Loop 5 (run; see `loop5/results.md`)
+## After loop 5 — open next steps
 
-**Face-edge gates on up to 16 slots.** The only remaining family that stays
-inside AGENTS.md rules 1–4 and could break the twisted parity: a gate acting
-on all 8 channels of a face at each endpoint of an edge, which can move a
-carrier into a channel with a different φ. The search space is far larger
-than P5 (count-preserving permutations of 2¹⁶ words with degree ≤ 3), so it
-needs a design decision on which symmetric sub-family to screen. This is the
-natural next research question, and it belongs to the research manager and a
-PhD, together with conjecture C-P5.
-
-## After loop 5 — what remains is a decision, not a computation
-
-1. **Exact search over all degree-≤3 octet gates** with an integer-programming
-   or SAT solver. Blocked: installing a solver (and Lean) was refused by the
-   session's permission policy. Owner action: allow `pip install` of a solver
-   (for example PuLP/CBC or python-sat) or pre-install it in the environment.
-2. **Change the contract.** If no admissible gate exists, a fully coupled law
-   needs AGENTS.md to allow degree > 3 for face-edge gates or two stages per
-   update. That redefines "the one law" and is the owner's decision.
-3. **Conjecture C-P5** for a PhD: prove that rules 1–4 force decoupled species.
+1. **Species-crossing gates.** Design and screen degree-≤3 gates that
+   exchange carriers between slots of different twisted parity at the same
+   endpoint (for example u ↔ u·a² inside the frame stabiliser K), kept
+   bijective by the same "condition unchanged by the move" trick that makes
+   the Fredkin gates involutions. This is a computation that can run now.
+2. **Exhaustive octet search** with an integer-programming or SAT solver.
+   Blocked: installing a solver (and Lean) was refused by the session's
+   permission policy. Owner action: allow `pip install` of a solver, or
+   pre-install it in the environment's setup script.
+3. **Conjecture C-P5** (PhD): do AGENTS.md rules 1–4 force decoupled species?
+   Loops 1, 2 and 5 are consistent with "yes" but do not prove it.

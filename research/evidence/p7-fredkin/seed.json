@@ -1,0 +1,3 @@
+{
+  "sampled_bounds": "10_100_000 + 1000*o + m; L = 6; 500 states per family"
+}
