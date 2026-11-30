@@ -1,0 +1,38 @@
+{
+  "bands": {
+    "1/2": {
+      "better": 200,
+      "decision": "no effect detected",
+      "p": 1.0,
+      "p_holm4": 1.0,
+      "ties": 0,
+      "worse": 200
+    },
+    "1/4": {
+      "better": 201,
+      "decision": "no effect detected",
+      "p": 0.7627781189518698,
+      "p_holm4": 1.0,
+      "ties": 5,
+      "worse": 194
+    },
+    "1/8": {
+      "better": 145,
+      "decision": "no effect detected",
+      "p": 0.19421859406572678,
+      "p_holm4": 0.7768743762629071,
+      "ties": 86,
+      "worse": 169
+    },
+    "3/4": {
+      "better": 199,
+      "decision": "no effect detected",
+      "p": 0.9601306980362071,
+      "p_holm4": 1.0,
+      "ties": 0,
+      "worse": 201
+    }
+  },
+  "hinders_at_quarter_confirmed": false,
+  "prediction_no_band_significant": true
+}

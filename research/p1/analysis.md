@@ -91,3 +91,11 @@ tree with code hashes recorded in `env.json` (critique S1.4).
 - One concentration metric (Σ Q²) and one window (1..30).
 - The control is free transport with the same turns; it is not an optimal
   router. "No advantage over free transport" is the claim, nothing stronger.
+
+## Follow-up: P1b (loop 3)
+
+Fresh pre-registered seeds on even lattices (L = 6, 8), exact sign test with
+Holm correction declared in advance (`research/loop3/preregistration.md`).
+No band shows an effect: 1/8 145 better / 169 worse (Holm 0.78), 1/4 201 /
+194 (1.0), 1/2 200 / 200 (1.0), 3/4 199 / 201 (1.0). The nominal "hinders at
+p = 1/4" from P1 is not confirmed and is dropped (ledger C24).

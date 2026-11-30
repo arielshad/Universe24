@@ -29,7 +29,7 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | C12 | Documented dense sample: 5 lower / 11 higher, integrated over updates 1..30 | `p0-reproduction` R14, `dense_cases.csv` | reproduced exactly | exhaustive (as a computation) |
 | C13 | On pre-registered held-out data no density band shows a dispersal advantage over free transport | `p1-sweep`, `p1-effects` | upper Wilson bounds 0.49–0.54; p = 1/4 is "hinders" per band (176/400) but not after Holm correction (0.085); mean effects indistinguishable from 0 | statistical, pre-registered (correction post hoc) |
 | C14 | The documented 13/16 sparse sample is unrepresentative of its own protocol *(post hoc)* | `p1-sweep/cases.csv`, cell L=7 s=3 p=1/4 | 45/100 at update 8; P(≥13/16) = 0.006 (Jeffreys predictive; 0.0035–0.027 across the plausible rate range) | statistical, post hoc |
-| C15 | No conserved linear **translation-invariant** charge has a vector component, for T^k, k = 1..6 | `p2-charges`, `p2-exact`, `p2-representation` | exact counts 2,2,6,2,2,6; T1 multiplicity 0 (A1+A2; A1+A2+2E). k = 1 on every L; k ≥ 2 upper bound proved on L = 5 | exact algebra |
+| C15 | No conserved linear **translation-invariant** charge has a vector component, for T^k, k = 1..6 | `p2-charges`, `p2-exact`, `p2-representation`, `p2-other-L` | exact counts 2,2,6,2,2,6; T1 multiplicity 0 (A1+A2; A1+A2+2E). Upper bounds equal at L = 3, 4, 5, 7 (uniform) and 4, 6, 8 (sublattice) | exact algebra |
 | C16 | The law is two non-interacting 24-channel copies (cosets of 2T), on any lattice | `p2-exact`, `p2-structure` | h, o, T ∈ 2T; coset trajectories independent | exact algebra + Engine |
 | C17 | The extra period-3 charges are occupation per (coset, frame axis) | `p2-structure` S2 | 6-dim, returns after 3 updates | exact algebra + Engine |
 | C18 | On even L the law is 8 non-interacting subsystems, 6 channels per node each; on odd L they meet only at the seam | `p2-exact`, `p2-structure` S3 | 8 classes × 48 slots; 20/20 seam changes at L = 7 | exact algebra + Engine |
@@ -38,6 +38,7 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | C21 | In the proved domain, retained integers stay within 2 magnitude bits up to L = 63 | `p3-scale` (`max_ab_bits_observed`) | 2 bits, 24 runs | exhaustive on tested runs |
 | C22 | On even L the law conserves exactly one **staggered vector** charge (A1+A2+T1+T2 class space); each component flips sign under a unit translation along its axis, so it is not a momentum | `p2-representation` | P = C·N conserved 12 updates at L = 6, 8; 0 translation-invariant vector triples | exact algebra + Engine |
 | C23 | In a collision-dominated background the law makes the response to a local signal measurably less cubic than free transport, and slows its spread; the response is still strongly anisotropic after 12 updates | `p3b-response` | δ\|A4\| −0.009 to −0.016 in 4/4 cells, all 95% CIs < 0, Holm p ≈ 0; R_g ratio 0.67–0.77 | statistical, pre-registered |
+| C24 | On fresh pre-registered seeds on even lattices, no density band shows any dispersal effect after Holm correction; "hinders at p = 1/4" is not confirmed | `p1b-sweep` | p = 1/4: 201 better / 194 worse, Holm p = 1.0; all bands "no effect detected" | statistical, pre-registered |
 
 ## Loop claims (design proposals; candidate laws, not the installed law)
 
