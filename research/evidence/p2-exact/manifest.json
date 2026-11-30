@@ -1,0 +1,22 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "basis_uniform_k1.json": "dc4d2f5ef645c753b64a1d80f0dc909dee066d5a8e283d81451719a51a59ddc0",
+    "basis_uniform_k2.json": "dc4d2f5ef645c753b64a1d80f0dc909dee066d5a8e283d81451719a51a59ddc0",
+    "basis_uniform_k3.json": "1e8357d73cf15e152568cc11cfaa08e6af6167cc23dfbb1c9f46ea7abdf4f845",
+    "basis_uniform_k4.json": "dc4d2f5ef645c753b64a1d80f0dc909dee066d5a8e283d81451719a51a59ddc0",
+    "basis_uniform_k5.json": "dc4d2f5ef645c753b64a1d80f0dc909dee066d5a8e283d81451719a51a59ddc0",
+    "basis_uniform_k6.json": "1e8357d73cf15e152568cc11cfaa08e6af6167cc23dfbb1c9f46ea7abdf4f845",
+    "charges.csv": "9a02cf7f6533de98c6ad3619cf7843bbb1b4ff3562fd96805b47166e34b1d12c",
+    "command.txt": "fd9fcc27353cf757b719a575c92bff8338654d50bd3b5f1bf007848394da9053",
+    "env.json": "8da73365afac2de966fb6743cc07277bc9ec95b083717d2fc3ffa0e67f29cbb6",
+    "seed.json": "edd4230554dd3d9a023a5a873ef63bf60259866ac2fc4b6aa3d8ee297e4ab5fe",
+    "summary.json": "5deee138d7a754819f678a68d83599d2b29a5eae655bc568890a1efc59188b84"
+  },
+  "results_digest": "6b672718caed4ea38e689a6c9ed858278432c3f3acbe30ab3f657d17020d3855",
+  "task": "T2.4"
+}

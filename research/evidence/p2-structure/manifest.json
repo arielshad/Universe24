@@ -1,0 +1,17 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "axis_counts.csv": "d769708528dc20d60f6ce407bedc80e88354eecc1cf850c8d2a10cd0bac14b03",
+    "command.txt": "1a35291f46e62b734a6801976be407d4ec7a6a59dcb77f7b8f138974eeaae0a2",
+    "env.json": "aa6c2e93b2015071668e769d4aa141d8ebb783d40ea37751e6b821a9aea67baf",
+    "seed.json": "b83db3bab5cdb3647fa07dd8c91386122a6aae4d99ebd5a6627f19fccddce631",
+    "slot_classes.csv": "598271357a8053bf6693ec579087faec8939d88267699c746f54eee3ec3bcf8a",
+    "summary.json": "4f95b969fbb875d6983fb5af9010068f9c83684cd99f48757c2b700e9aadb7d7"
+  },
+  "results_digest": "cada753beafabeb03349c7cac7b869dc70cb8a4f56d0d7e83ccb7ee5b4b4c2ac",
+  "task": "T2.4"
+}

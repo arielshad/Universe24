@@ -1,0 +1,25 @@
+{
+  "family_sublattice": {
+    "L": 6,
+    "default_rng": 5000002,
+    "densities": [
+      0.125,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "samples": 2000
+  },
+  "family_uniform": {
+    "L": 5,
+    "default_rng": 5000001,
+    "densities": [
+      0.125,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "samples": 2000
+  },
+  "prime": 2147483647
+}

@@ -1,0 +1,12 @@
+{
+  "verification_sublattice": {
+    "L": 6,
+    "default_rng": 5200000,
+    "samples": 100
+  },
+  "verification_uniform": {
+    "L": 7,
+    "default_rng": 5100000,
+    "samples": 200
+  }
+}

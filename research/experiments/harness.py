@@ -9,7 +9,8 @@ Every experiment writes one directory under ``research/evidence/<run>/``:
   summary.json  machine-readable results that claims in 03-results.md cite
   manifest.json SHA256 of every other file plus ``results_digest``
 
-``results_digest`` hashes every file except env.json and manifest.json. The
+``results_digest`` hashes every file except env.json, runtime.json (wall time)
+and manifest.json. The
 Engine is exact integer arithmetic, so a rerun on any platform must reproduce
 the same digest bit for bit. A mismatch is a reproducibility failure, not noise.
 
@@ -33,7 +34,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))  # always measure the checked-out source, not an installed copy
 EVIDENCE = ROOT / 'research' / 'evidence'
-EXCLUDED_FROM_DIGEST = {'env.json', 'manifest.json'}
+EXCLUDED_FROM_DIGEST = {'env.json', 'manifest.json', 'runtime.json'}  # machine-dependent
 MAX_COMMITTED_BYTES = 1_000_000
 
 

@@ -38,7 +38,9 @@ equations in 48 unknowns. Its exact rational null space is computed with
 sympy.
 
 Erratum (before any P2 run): the first committed draft stated the onsite
-relabelling in the inverse direction and wrote c'_g = c_{g·o}. Corrected here. Q must lie in it (sanity check).
+relabelling in the inverse direction and wrote c'_g = c_{g·o}. Corrected here.
+
+Q must lie in the null space (sanity check).
 
 ## Extensions (budgeted)
 

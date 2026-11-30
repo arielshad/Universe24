@@ -1,0 +1,19 @@
+{
+  "even_lattice": {
+    "L": 6,
+    "default_rng": 5300000,
+    "states": 20,
+    "updates": 30
+  },
+  "odd_lattice_bulk": {
+    "L": 9,
+    "default_rng": 5300001,
+    "states": 20
+  },
+  "odd_lattice_seam": {
+    "L": 7,
+    "default_rng": 5300002,
+    "states": 20,
+    "updates": 30
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "answer_RQ2_linear_charges": "see families",
+  "k_update_sublattice": {
+    "1": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 376,
+      "sampled_rows": 2000,
+      "unknowns": 384
+    },
+    "2": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 376,
+      "sampled_rows": 2000,
+      "unknowns": 384
+    },
+    "3": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 360,
+      "sampled_rows": 2000,
+      "unknowns": 384
+    },
+    "4": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 376,
+      "sampled_rows": 2000,
+      "unknowns": 384
+    },
+    "5": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 376,
+      "sampled_rows": 2000,
+      "unknowns": 384
+    },
+    "6": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 360,
+      "sampled_rows": 2000,
+      "unknowns": 384
+    }
+  },
+  "k_update_uniform": {
+    "1": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 46,
+      "sampled_rows": 2000,
+      "unknowns": 48
+    },
+    "2": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 46,
+      "sampled_rows": 2000,
+      "unknowns": 48
+    },
+    "3": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 42,
+      "sampled_rows": 2000,
+      "unknowns": 48
+    },
+    "4": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 46,
+      "sampled_rows": 2000,
+      "unknowns": 48
+    },
+    "5": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 46,
+      "sampled_rows": 2000,
+      "unknowns": 48
+    },
+    "6": {
+      "nullspace_is_Q_only": false,
+      "rank_mod_p": 42,
+      "sampled_rows": 2000,
+      "unknowns": 48
+    }
+  },
+  "natural_proxy_violates": true,
+  "single_update_bruteforce": {
+    "equations": 192,
+    "nullspace_dim": 2,
+    "rank": 46,
+    "row_spaces_identical_to_derived": true
+  },
+  "single_update_derived": {
+    "Q_in_nullspace": true,
+    "equations": 192,
+    "nullspace_basis": [
+      [
+        "1",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    ],
+    "nullspace_dim": 2,
+    "rank": 46,
+    "unknowns": 48
+  }
+}

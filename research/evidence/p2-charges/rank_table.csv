@@ -1,0 +1,13 @@
+family,L,k,unknowns,rows,rank_mod_p,nullspace_is_Q_only
+uniform,5,1,48,2000,46,False
+uniform,5,2,48,2000,46,False
+uniform,5,3,48,2000,42,False
+uniform,5,4,48,2000,46,False
+uniform,5,5,48,2000,46,False
+uniform,5,6,48,2000,42,False
+sublattice,6,1,384,2000,376,False
+sublattice,6,2,384,2000,376,False
+sublattice,6,3,384,2000,360,False
+sublattice,6,4,384,2000,376,False
+sublattice,6,5,384,2000,376,False
+sublattice,6,6,384,2000,360,False
