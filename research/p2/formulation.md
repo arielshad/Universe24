@@ -12,8 +12,8 @@ Occupation z_g(x) ∈ {0,1}, g = 0..47. One update T = (onsite permutation) ∘
 1. **Edge stage E.** Channels are partitioned into quartets
    (g h^j, x or x+n_g), j = 0..3, with h = `EDGE_ROOT`. A quartet word with
    exactly three ones is held; any other word rotates by one position.
-2. **Onsite turn.** The result is re-indexed: new channel g·o receives old
-   channel g, with o = `ONSITE` (`model.py:120`, `edge_stage(x,L)[[TAB[g][ONSITE] …]]`).
+2. **Onsite turn.** The result is re-indexed: new channel g receives old
+   channel g·o, with o = `ONSITE` (`model.py:100`, `edge_stage(x,L)[[TAB[g][ONSITE] …]]`).
 
 ## Candidate charges
 
@@ -26,16 +26,19 @@ are of this kind (the natural proxy c_g = R_g(1,1,1) fails, `PHYSICS.md`).
 
 F_c(Tz) = F_c(z) for every Boolean z. Both sides are sums over quartets of
 local terms, because the edge stage acts quartet by quartet and the onsite
-turn only relabels channels. Writing c'_g = c_{g·o}, conservation for all z is
-equivalent to: for every quartet type (12 types: 48 channels / 4) and every
-word w ∈ {0,1}^4,
+turn only relabels channels. Since z'_g = (Ez)_{g·o}, F_c(Tz) = Σ_h c'_h (Ez)_h
+with c'_h = c_{h·o⁻¹}. Conservation for all z is equivalent to: for every
+quartet type (12 types: 48 channels / 4) and every word w ∈ {0,1}^4,
 
 Σ_j c'_{g h^j} E(w)_j = Σ_j c_{g h^j} w_j.
 
 (Sufficiency: summing the local identity over quartets gives conservation.
 Necessity: choose z non-zero in a single quartet.) This gives 12 × 16 linear
 equations in 48 unknowns. Its exact rational null space is computed with
-sympy. Q must lie in it (sanity check).
+sympy.
+
+Erratum (before any P2 run): the first committed draft stated the onsite
+relabelling in the inverse direction and wrote c'_g = c_{g·o}. Corrected here. Q must lie in it (sanity check).
 
 ## Extensions (budgeted)
 
