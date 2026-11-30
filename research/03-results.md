@@ -33,9 +33,9 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | C16 | The law is two non-interacting 24-channel copies (cosets of 2T), on any lattice | `p2-exact`, `p2-structure` | h, o, T ∈ 2T; coset trajectories independent | exact algebra + Engine |
 | C17 | The extra period-3 charges are occupation per (coset, frame axis) | `p2-structure` S2 | 6-dim, returns after 3 updates | exact algebra + Engine |
 | C18 | On even L the law is 8 non-interacting subsystems, 6 channels per node each; on odd L they meet only at the seam | `p2-exact`, `p2-structure` S3 | 8 classes × 48 slots; 20/20 seam changes at L = 7 | exact algebra + Engine |
-| C19 | P3 — rank-4 anisotropy, law vs free transport | `p3-scale` | *pending* | statistical, pre-registered |
-| C20 | P3 — anisotropy vs lattice size | `p3-scale` | *pending* | statistical, pre-registered |
-| C21 | In the proved domain, retained integers stay within 2 magnitude bits up to L = 63 | `p3-scale` (`max_ab_bits_observed`) | *pending* | exhaustive on tested runs |
+| C19 | A spreading cloud (p = 1/2) is no more isotropic under the law than under free transport | `p3-scale` | \|A4\| law 0.16568 ± 0.00012 vs free 0.16558 ± 0.00016 at L = 63; same within 1 s.e. at L = 15, 31 | statistical, pre-registered |
+| C20 | The cloud's cubic (body-diagonal) anisotropy does not shrink with lattice size | `p3-scale` | \|A4\| law 0.142, 0.166, 0.166 at L = 15, 31, 63 | statistical, pre-registered |
+| C21 | In the proved domain, retained integers stay within 2 magnitude bits up to L = 63 | `p3-scale` (`max_ab_bits_observed`) | 2 bits, 24 runs | exhaustive on tested runs |
 
 ## Superseded claims (earlier laws; not valid for the current tensor)
 
@@ -59,4 +59,6 @@ one cites them as current. None were re-verified.
 - **RQ2 (momentum).** No linear momentum-like charge exists; the law
   decouples into 2 (any L) or 8 (even L) non-interacting subsystems (C15–C18,
   `p2/results.md`).
-- **RQ3 (isotropy).** *pending* (C19–C21, `p3/results.md`).
+- **RQ3 (isotropy).** No: the law is not measurably more isotropic than free
+  transport, and its cubic anisotropy does not shrink with scale (C19, C20,
+  `p3/results.md`).

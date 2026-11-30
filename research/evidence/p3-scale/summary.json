@@ -1,0 +1,49 @@
+{
+  "F3_2_law_more_isotropic_than_free_at_every_L": false,
+  "F3_3_abs_A4_law_decreases_with_L": false,
+  "max_ab_bits_observed": 2,
+  "per_L": {
+    "15": {
+      "A4_free_final_signed_mean": -0.14188108625,
+      "A4_initial_mean": 0.4,
+      "A4_law_final_signed_mean": -0.14188954125,
+      "R": 1,
+      "Rg_free_final_mean": 3.1283091250000004,
+      "Rg_law_final_mean": 3.12853825,
+      "T": 5,
+      "abs_A4_free_final_mean": 0.14188108625,
+      "abs_A4_free_final_se": 0.0011811193058492335,
+      "abs_A4_law_final_mean": 0.14188954125,
+      "abs_A4_law_final_se": 0.0013342568191017138,
+      "seeds": 8
+    },
+    "31": {
+      "A4_free_final_signed_mean": -0.1662049475,
+      "A4_initial_mean": -0.05733141125,
+      "A4_law_final_signed_mean": -0.1662568675,
+      "R": 3,
+      "Rg_free_final_mean": 6.834528499999999,
+      "Rg_law_final_mean": 6.83475725,
+      "T": 11,
+      "abs_A4_free_final_mean": 0.1662049475,
+      "abs_A4_free_final_se": 0.00031310759856836796,
+      "abs_A4_law_final_mean": 0.1662568675,
+      "abs_A4_law_final_se": 0.00020890540039307872,
+      "seeds": 8
+    },
+    "63": {
+      "A4_free_final_signed_mean": -0.165584375,
+      "A4_initial_mean": -0.0044018237500000005,
+      "A4_law_final_signed_mean": -0.1656848575,
+      "R": 7,
+      "Rg_free_final_mean": 14.361468499999999,
+      "Rg_law_final_mean": 14.362536625,
+      "T": 23,
+      "abs_A4_free_final_mean": 0.165584375,
+      "abs_A4_free_final_se": 0.0001568810700248546,
+      "abs_A4_law_final_mean": 0.1656848575,
+      "abs_A4_law_final_se": 0.00012104690907055815,
+      "seeds": 8
+    }
+  }
+}
