@@ -39,6 +39,7 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | C22 | On even L the law conserves exactly one **staggered vector** charge (A1+A2+T1+T2 class space); each component flips sign under a unit translation along its axis, so it is not a momentum | `p2-representation` | P = C·N conserved 12 updates at L = 6, 8; 0 translation-invariant vector triples | exact algebra + Engine |
 | C23 | In a collision-dominated background the law makes the response to a local signal measurably less cubic than free transport, and slows its spread; the response is still strongly anisotropic after 12 updates | `p3b-response` | δ\|A4\| −0.009 to −0.016 in 4/4 cells, all 95% CIs < 0, Holm p ≈ 0; R_g ratio 0.67–0.77 | statistical, pre-registered |
 | C24 | On fresh pre-registered seeds on even lattices, no density band shows any dispersal effect after Holm correction; "hinders at p = 1/4" is not confirmed | `p1b-sweep` | p = 1/4: 201 better / 194 worse, Holm p = 1.0; all bands "no effect detected" | statistical, pre-registered |
+| C25 | The P3b isotropising effect is transient: over t = 7..28 the response's anisotropy grows toward the free-transport body-diagonal value, and the law's advantage shrinks tenfold | `p3c-long` | A4 law −0.084 → −0.244; δ −0.012 → −0.001; \|A4\|(28) − \|A4\|(7) = +0.160 (CI +0.158, +0.163) | statistical, pre-registered |
 
 ## Loop claims (design proposals; candidate laws, not the installed law)
 
@@ -77,7 +78,7 @@ one cites them as current. None were re-verified.
   One staggered vector charge exists on even L. The law decouples into 2
   (any L) or 8 (even L) non-interacting subsystems (C15–C18, C22,
   `p2/results.md`).
-- **RQ3 (isotropy).** Partly yes. P3 only tested ballistic flight (C19, C20,
-  rescoped). In the collision-dominated regime the law isotropises the
-  response relative to free transport, by a small amount over 12 updates
-  (C23). Convergence to isotropy is untested.
+- **RQ3 (isotropy).** No. P3 only tested ballistic flight (C19, C20,
+  rescoped). In a collision-dominated background the law makes a response
+  slightly less cubic at early times (C23), but the effect is transient: by
+  t = 28 the response is body-diagonal like free transport (C25).

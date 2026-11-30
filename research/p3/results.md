@@ -88,3 +88,28 @@ Reading:
   does not change this result at T = 12.
 - The 1/4 background isotropises more than 1/2 per unit time, although the
   1/2 background slows the response more. Not interpreted further.
+
+## P3c — long-time behaviour (loop 3)
+
+Protocol: `research/loop3/preregistration.md`. Evidence:
+`research/evidence/p3c-long/`. L = 64, background p = 1/2, 16 seeds; the
+sector-map oracle matched the Engine for all 28 updates of the first seed.
+
+| t | A4 law | A4 free | δ\|A4\| (95% CI) | R_g law/free |
+| --- | --- | --- | --- | --- |
+| 7 | −0.084 | −0.096 | −0.0121 (−0.0141, −0.0102) | 0.748 |
+| 14 | −0.189 | −0.196 | −0.0066 (−0.0075, −0.0057) | 0.647 |
+| 21 | −0.233 | −0.236 | −0.0023 (−0.0029, −0.0018) | 0.615 |
+| 28 | −0.244 | −0.245 | −0.0011 (−0.0015, −0.0008) | 0.601 |
+
+**The isotropising effect is transient.** Primary test: |A4_law(28)| −
+|A4_law(7)| = +0.160 (95% CI +0.158 to +0.163), so the anisotropy *grows*
+and "keeps falling" is rejected. The response converges toward the
+body-diagonal value −4/15 of free transport, and the law's advantage shrinks
+tenfold. Meanwhile the response radius keeps falling relative to free
+transport (0.75 → 0.60): the gate slows the bulk of the signal, but the outer
+front, which dominates the rank-4 moment, travels like free carriers.
+Predictions: "keeps falling" wrong; "A4_law(28) below −0.1" right.
+
+Revised reading of RQ3: under this law the response does not become isotropic
+over time; it becomes body-diagonal, like free transport (C25).
