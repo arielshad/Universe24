@@ -48,6 +48,9 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | D3 | Every candidate in the family keeps at least 4 parity invariants; the best leave 4 non-interacting 12-channel subsystems on even L | `p4-screen` | min P = 4 (exact for the best) | exact algebra |
 | D4 | Conserving a translation-invariant momentum in this family always brings spurious charges (HPP pattern) | `p4-screen` | 48 with M = 1, all with S ≥ 2 | exact algebra |
 | D5 | The coupled candidates isotropise a response about twice as much as the current law *(post hoc)* | `p4-finalists` | δ\|A4\| −0.015 to −0.017 vs −0.009 | statistical, post hoc |
+| D6 | In the full shift-commuting quartet template (64 gates × 384), no candidate is free of parity invariants | `p5-screen`, `p5-exact` | 0/24,576 pass; exact P ∈ {4, 36} for all 1,504 possible passers | exact algebra |
+| D7 | The invariants are a conserved twisted parity λ = x mod 2 ⊕ φ(channel), modulo (1,1,1): 4 species | `p5/results.md` | explicit for the best candidates | exact algebra |
+| D8 | Momentum in the template always comes with ≥ 2 spurious charges | `p5-screen` | 8,448 with M ≥ 1, min S = 2 | exact algebra |
 
 ## Superseded claims (earlier laws; not valid for the current tensor)
 

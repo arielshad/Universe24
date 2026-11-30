@@ -1,0 +1,10 @@
+{
+  "P_exact_distribution": {
+    "36": 32,
+    "4": 1472
+  },
+  "all_equal_upper_bound": true,
+  "any_pass_A": false,
+  "candidates_checked": 1504,
+  "min_P_exact": 4
+}
