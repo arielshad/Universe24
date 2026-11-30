@@ -1,0 +1,18 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "ca0ab971aff451c421d277bf0029a5f4e7c85aa434b3b6c10792f83a1f1ec82b",
+    "env.json": "ff48c0a0a20197778af68a476146561580906b311eb19e850e73bd8c1848e71b",
+    "seed.json": "374b7f55800a5ff22a2002ae1f3f3296a9d26402fe83a42a9384a295aa50e40c",
+    "stage_b.csv": "e9f9d772191ecd21e9cda15364d748914a4f8a056a53a751aa100c54e34febd7",
+    "stage_c_bounds.csv": "102b1e7bfe3c5054c712238203b2a95b5d14d5e7e815eba96506b4cb060bf615",
+    "stage_c_response.csv": "14c34f99a402c25bfa7dd4e121b27d1ed73f4011aac7924442cc3dd95dcd7338",
+    "summary.json": "70bdbc798270bca92e098bf228f33fcec48c37d6ce2188e9016fede69b6de7f5"
+  },
+  "results_digest": "8414849d0a2f45f20f03bd03a678521dc580449f5f7baa78fbc2f9477f964f22",
+  "task": "P4 Stages B, C"
+}
