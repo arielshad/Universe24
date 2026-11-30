@@ -79,3 +79,13 @@ property, removes the two-sector split, halves the number of parity
 subsystems and doubles the measured isotropisation. It does not conserve
 momentum and still has 4 checkerboard subsystems on even lattices. Loop 2
 (P5) asks whether a different edge gate removes those too.
+
+## Loop 4 follow-up
+
+On the P3c protocol (L = 64, t = 7..28, the same 16 seeds), candidate
+(10, 13) behaves like the current law: its response grows more anisotropic
+(+0.168) and converges to the body-diagonal value. It stays marginally less
+anisotropic than the current law at every t, by 0.009 at t = 7 shrinking to
+0.0015 at t = 28 (`research/evidence/p6-candidate-long/`, ledger D9). Coupling
+the sectors does not change the long-time propagation geometry, which the
+3-cycle turn s fixes.

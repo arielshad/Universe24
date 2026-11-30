@@ -19,7 +19,7 @@
 | 1 (P4) | Can a different edge root / onsite element couple the law? | Two-sector split removable (32 candidates); 4 parity subsystems remain; momentum only with spurious charges | D1–D5 |
 | 2 (P5) | Can a different edge gate remove the parity subsystems? | No: 0/24,576, exact. Twisted-parity mechanism; conjecture C-P5 | D6–D8 |
 | 3 | Close the S2 backlog | P1b drops "hinders at p = 1/4"; P3c shows isotropy effect is transient; bounds L-independent; 14/14 positive controls; RQ0 audit 159 statements, 0 mismatches; P0 now 26 claims; CI verifies evidence | C24, C25, C15 |
-| 4 | Is the coupled candidates' isotropy advantage also transient? | see `loop4/` | D9 |
+| 4 | Is the coupled candidates' isotropy advantage also transient? | Yes: same convergence to body-diagonal; only a marginal, shrinking advantage over the current law | D9 |
 
 ## S2 — status
 
