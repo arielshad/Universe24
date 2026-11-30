@@ -78,6 +78,16 @@ def main():
     vec = common.carrier_vectors()
     check('proxy R_g(1,1,1) is a vector', True,
           all(np.array_equal(vec[C.TAB[m][g]], C.R[m] @ vec[g]) for m in range(48) for g in range(48)))
+    # Planted-effect controls (critique L3.4): each pipeline must detect a known effect.
+    from p1_effects import holm
+    planted = {d: sign_test_two_sided(k, 400) for d, k in (('a', 200), ('b', 195), ('c', 205), ('d', 240))}
+    adj = holm(planted)
+    check('Holm sign-test pipeline detects a planted 60% band among nulls', True, adj['d'] < 0.05)
+    nulls = [adj[k] >= 0.05 for k in ('a', 'b', 'c')]
+    check('Holm sign-test pipeline keeps planted null bands non-significant', True, all(nulls))
+    check('candidates.rank_mod_p recovers planted dimension 2', 2, n - C.rank_mod_p(rows))
+    # Planted conserved charge in the screen's own constraint builder: the current law must give U = 2, M = 0.
+    check('screen constraint builder: current law U = 2', 2, len(C.nullspace_exact(C.uniform_rows(*C.CURRENT), 48)))
     manifest = ev.finalize({'controls': results, 'all_pass': all(results.values())})
     print(results, 'all pass', all(results.values()), 'digest', manifest['results_digest'])
     return 0 if all(results.values()) else 1
