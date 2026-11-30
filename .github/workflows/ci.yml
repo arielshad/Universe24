@@ -33,6 +33,13 @@ jobs:
           python -m universe24.system.checks --out runs/system-smoke
           python -m universe24 verify --run runs/system-smoke/run
           python -m universe24 status
+      - name: Research evidence integrity and P0 reproduction
+        run: |
+          python research/experiments/harness.py
+          expected=$(python -c "import json;print(json.load(open('research/evidence/p0-reproduction/manifest.json'))['results_digest'])")
+          python research/experiments/p0_reproduce.py
+          actual=$(python -c "import json;print(json.load(open('research/evidence/p0-reproduction/manifest.json'))['results_digest'])")
+          test "$expected" = "$actual"
       - name: Physical acceptance cannot be inferred from mechanical success
         run: |
           if python -m universe24 verify --run runs/system-smoke/run --require-physics; then
