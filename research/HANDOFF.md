@@ -17,7 +17,8 @@ welcome; later loops need their own sign-off.
 | P2 Momentum | No translation-invariant linear vector charge (exact). One staggered vector charge on even L. The law is 2 non-interacting 24-channel sectors (cosets of 2T) on any L, and 8 subsystems on even L | `evidence/p2-*`, `p2/results.md` |
 | P3 Isotropy | P3 (ball into vacuum) measured only ballistic flight. P3b (collision-dominated): the law makes the response measurably less cubic than free transport in 4/4 cells, by a small amount over 12 updates | `evidence/p3-scale/`, `p3b-response/`, `p3/results.md` |
 | Loops 1–4 | Coupled-law design screens (P4: 384 laws; P5: 24,576 laws) find no law without decoupled species; the best are still 8 non-interacting 6-channel species. P1b, P3c, other-L bounds, controls, RQ0 audit, CI check. The isotropy advantage of both the current law and the best candidate is transient | `p4/`, `p5/`, `loop3/`, `loop4/`, ledger D1–D10, C24, C25 |
-| Critiques | Two independent critic passes (P0–P3; loops 1–3). All 8 S1 threats closed; S2 closed or recorded | `04-critique.md`, `04b-critique-loops.md` (closure logs at the end) |
+| Loop 5 | Larger face-edge gates (8 and 16 slots): certificates leave room for some onsite turns; interacting degree-3 gates exist (Fredkin-type) but none of ~3,100 candidates breaks the species. Next: species-crossing gates | `loop5/`, ledger D11–D13 |
+| Critiques | Three independent critic passes (P0–P3; loops 1–3). All 8 S1 threats closed; S2 closed or recorded | `04-critique.md`, `04b-critique-loops.md` (closure logs at the end) |
 
 ## Reproduction log (critique S1.4)
 
@@ -46,7 +47,8 @@ Each directory was regenerated from a clean committed tree with code hashes in
 | Review the P1 analysis and the 13/16 finding before changing README wording | PhD 2 | `p1/analysis.md` |
 | Re-check literature entries extracted from abstracts only (HT91, KAR18) | Student A | `01-literature-matrix.md` |
 | Waive or amend AGENTS.md rule 11 for candidate-law screens in `research/` | Research manager | `05-limitations-next-steps.md` |
-| Decide on loop 5 (face-edge gates on up to 16 slots) and conjecture C-P5 | Research manager + PhD | `p5/results.md`, `05-limitations-next-steps.md` |
+| Conjecture C-P5 and the species-crossing gate design | PhD | `loop5/results.md`, `05-limitations-next-steps.md` |
+| Allow installing a solver (PuLP/CBC or python-sat) for an exhaustive octet search (blocked by the session's permission policy) | Owner | `05-limitations-next-steps.md` |
 | Approve the CI step that verifies evidence | Maintainer | `.github/workflows/ci.yml` |
 | Allow installing a Lean toolchain (blocked by the session's permission policy) | Owner | `05-limitations-next-steps.md` S3 |
 
