@@ -37,7 +37,7 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | C20 | *Rescoped (S1.3).* In the same ballistic regime the cloud keeps a body-diagonal anisotropy near −0.166 at L = 31 and 63. The pre-registered F3.3 failure rests on the degenerate L = 15 point (R = 1); T/R ≈ 3 is fixed by design, so scale independence is expected | `p3-scale` | \|A4\| law 0.142, 0.16626, 0.16568 at L = 15, 31, 63 | statistical, pre-registered |
 | C21 | In the proved domain, retained integers stay within 2 magnitude bits up to L = 63 | `p3-scale` (`max_ab_bits_observed`) | 2 bits, 24 runs | exhaustive on tested runs |
 | C22 | On even L the law conserves exactly one **staggered vector** charge (A1+A2+T1+T2 class space); each component flips sign under a unit translation along its axis, so it is not a momentum | `p2-representation` | P = C·N conserved 12 updates at L = 6, 8; 0 translation-invariant vector triples | exact algebra + Engine |
-| C23 | P3b — isotropy of the response in a collision-dominated background | `p3b-response` | *pending* | statistical, pre-registered |
+| C23 | In a collision-dominated background the law makes the response to a local signal measurably less cubic than free transport, and slows its spread; the response is still strongly anisotropic after 12 updates | `p3b-response` | δ\|A4\| −0.009 to −0.016 in 4/4 cells, all 95% CIs < 0, Holm p ≈ 0; R_g ratio 0.67–0.77 | statistical, pre-registered |
 
 ## Superseded claims (earlier laws; not valid for the current tensor)
 
@@ -63,5 +63,7 @@ one cites them as current. None were re-verified.
   One staggered vector charge exists on even L. The law decouples into 2
   (any L) or 8 (even L) non-interacting subsystems (C15–C18, C22,
   `p2/results.md`).
-- **RQ3 (isotropy).** P3 only tested ballistic flight (C19, C20, rescoped).
-  P3b tests the collision-dominated regime (C23, `p3/results.md`).
+- **RQ3 (isotropy).** Partly yes. P3 only tested ballistic flight (C19, C20,
+  rescoped). In the collision-dominated regime the law isotropises the
+  response relative to free transport, by a small amount over 12 updates
+  (C23). Convergence to isotropy is untested.

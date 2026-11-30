@@ -4,12 +4,17 @@
 > wall times in `runtime.json`, excluded from the digest). Protocol:
 > `observables.md`. **Awaiting research-manager review and gate G3.**
 
-## Answer to RQ3
+## Answer to RQ3 (revised after critique S1.3)
 
-**No, on both counts.** At density 1/2 the spreading cloud's rank-4
-anisotropy under the law is statistically indistinguishable from free
-transport. Under both it settles near A4 ≈ −0.166, a body-diagonal (cubic)
-anisotropy that does not shrink as the lattice grows from L = 15 to 63.
+- **P3 (ball into vacuum) measured ballistic flight, not isotropisation.**
+  The gate stops firing after about six updates (mean blocked quartets at
+  L = 31: 272, 180, 180, 82, 16, 18, then 0 from update 6 on;
+  `p3b-response/p3_regime_check.csv`). Law and free transport then coincide.
+  T/R ≈ 3 is fixed by design, so scale independence of A4 was expected, and
+  the F3.3 failure rests on the degenerate L = 15 point (R = 1). The P3
+  numbers below stand only for that regime.
+- **P3b (signal in a uniform background, gate active throughout) finds a
+  small but clear isotropising effect.** See the P3b section.
 
 | L | Ball R | Final T | A4 at t = 0 | \|A4\| law at T (± s.e.) | \|A4\| free at T (± s.e.) | R_g law | R_g free |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20,7 +25,7 @@ anisotropy that does not shrink as the lattice grows from L = 15 to 63.
 Eight seeds per L. The isotropic value is 0; mass on the body diagonals gives
 −4/15 ≈ −0.267.
 
-## Decision rules
+## P3 decision rules (ballistic regime only)
 
 - **F3.2 triggered.** Mean |A4_law(T)| ≥ mean |A4_free(T)| at every L. The
   differences (1×10⁻⁵ to 1×10⁻⁴) are smaller than one standard error, so the
@@ -53,3 +58,33 @@ proved positive domain predicts.
   scatter even less; a denser or longer run might differ (S2).
 - Eight seeds per L; the decision rule compares means, not a formal test.
 - Odd L only. On even L the 8 parity subsystems never mix (C18).
+
+## P3b — collision-dominated regime
+
+Protocol: `p3b-preregistration.md` (committed before the run). Evidence:
+`research/evidence/p3b-response/` (`cells.csv`, `series.csv`, gate activity
+at every update). 16 seeds per cell, window T = 12, response to a filled
+ball of radius 3 in a uniform background.
+
+| Background p | L | Mean δ = \|A4\|law − \|A4\|free (95% CI) | A4 law / free at T | R_g law / free | Decision (Holm p) |
+| --- | --- | --- | --- | --- | --- |
+| 1/4 | 31 | −0.0164 (−0.0170, −0.0159) | −0.173 / −0.189 | 0.770 | law isotropises (≈0) |
+| 1/4 | 32 | −0.0162 (−0.0168, −0.0155) | −0.173 / −0.189 | 0.771 | law isotropises (≈0) |
+| 1/2 | 31 | −0.0098 (−0.0107, −0.0089) | −0.179 / −0.189 | 0.666 | law isotropises (≈0) |
+| 1/2 | 32 | −0.0087 (−0.0096, −0.0079) | −0.180 / −0.189 | 0.666 | law isotropises (≈0) |
+
+Reading:
+
+- The gate fires throughout (about 17,000–19,000 blocked quartets per update
+  at p = 1/4 and 89,000–98,000 at p = 1/2), unlike P3.
+- In every cell the response is measurably **less** cubic than under free
+  transport, and it spreads to only 67–77% of the free-transport radius:
+  scattering slows and partly randomises the signal.
+- The effect is small. After 12 updates the response is still strongly
+  anisotropic (A4 ≈ −0.17 to −0.18; isotropic is 0, pure body-diagonal
+  −0.267). Whether A4 → 0 at long times is not tested; that needs longer
+  windows on larger lattices (next steps).
+- Odd and even L agree closely, so the even-L decoupling into 8 subsystems
+  does not change this result at T = 12.
+- The 1/4 background isotropises more than 1/2 per unit time, although the
+  1/2 background slows the response more. Not interpreted further.

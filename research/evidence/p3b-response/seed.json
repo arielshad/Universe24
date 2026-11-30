@@ -1,0 +1,14 @@
+{
+  "ball_radius": 3,
+  "densities": [
+    "1/4",
+    "1/2"
+  ],
+  "regime_check": "3_000_000 + 1000*31 + i, i=0..7 (P3 L=31 seeds)",
+  "seed_rule": "6_000_000 + 1000*cell + i, i=0..15; cell = 2*density_index + size_index",
+  "sizes": [
+    31,
+    32
+  ],
+  "window": 12
+}
