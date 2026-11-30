@@ -1,0 +1,16 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "398f30042c38e267696004abd2be5e0ff495fae8f50adf657263bc172bb13208",
+    "env.json": "7a5c5dc62179278952b7b3e64fbc61fd5f253387f85c094276dd9d2078a1bfd8",
+    "sample.csv": "f40a2c367a133d479890df990b2876a121fb9b58e207e510e6049af652eef37a",
+    "seed.json": "769e8f8af23366fe88ad7942f08242803ffb2c942410068fff86df9a2316c222",
+    "summary.json": "d183a64d74f51fd3ea55069347d1914cc713b03a617fa9e4bde97f2e35e59ec0"
+  },
+  "results_digest": "daf8da3033dbe9a2dcb9a978eaf25eb70f8b7475fff0046820f18ff43ca99e1e",
+  "task": "Loop 5 Stage 1 (16-slot sample)"
+}
