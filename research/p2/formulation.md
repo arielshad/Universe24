@@ -68,3 +68,22 @@ A second implementation builds the single-update constraints by brute force
 from `model.edge_gate` and the Engine's own update on minimal one-quartet
 configurations at L = 3, without using the derivation above. Both null spaces
 must agree exactly.
+
+## Deviations (logged after the run; critique S2.4)
+
+1. **Decision rule.** F2.1 ("null space spanned by Q alone") never applies:
+   every family has extra charges. The answer to RQ2 was therefore given by
+   an added, unregistered criterion (the vector-representation test in
+   `p2_exact.py` and `p2_representation.py`). That criterion is post hoc.
+2. **Confirmation route.** Extra dimensions were confirmed by an exact
+   invariant-subspace lower bound (`p2_exact.py`), not by the pre-registered
+   "200 fresh configurations at L = 7". Lattice spot checks used 200
+   configurations for k ∈ {1, 3, 6}, 20 for k ∈ {2, 4, 5} (uniform, L = 7) and
+   100 (sublattice, L = 6).
+3. **Bound used.** The sampled matrix gives dim(conserved) ≤ n − rank_p. The
+   pre-registered shortcut (rank_p = n − 1 ⇒ only Q) was never triggered; the
+   docstring of `p2_charges.py` describes that shortcut, and the general
+   bound is what the results use.
+4. **Bases.** Uniform-family bases are in `p2-exact/basis_uniform_k*.json`;
+   sublattice classes are in `p2-structure/slot_classes.csv`, and their
+   representation content in `p2-representation/`.

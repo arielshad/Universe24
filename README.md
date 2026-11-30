@@ -102,7 +102,7 @@ onsite turning expose the limits:
 
 | Preparation and window | Lower concentration | Higher concentration |
 | --- | --- | --- |
-| 16 sparse side-3 cubes, size 7, update 8 | 13 | 3 |
+| 16 sparse side-3 cubes, size 7, update 8 (unrepresentative; see C14) | 13 | 3 |
 | 16 denser side-2 cubes, size 5, integrated updates 1..30 | 5 | 11 |
 
 The detailed domains and equations are in [MODEL.md](docs/MODEL.md).

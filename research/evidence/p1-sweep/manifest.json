@@ -1,13 +1,14 @@
 {
   "digest_excludes": [
     "env.json",
-    "manifest.json"
+    "manifest.json",
+    "runtime.json"
   ],
   "files": {
     "cases.csv": "83bd376747bf549117ffef98c3da1d641afd606b32fcef5ce7481f88db4f1d11",
     "cells.csv": "6995f83ef88e296db856dd3ac2cf20456f23128985870708a43398618589ceb5",
     "command.txt": "aaab6f604fa98aa7acc7658707f26eff137e23d9e67d8227c485766b7ca19429",
-    "env.json": "69dc62a59ad94dc3098e2723e551a13f52fe35fd0646f9580e9e916a5a8b4cce",
+    "env.json": "320da81c1832eb8ae0652d001a8ee066cbd357a813db418908747c3089e74184",
     "seed.json": "bfdc6a35ddc2bca30610bbacd1ac8548dc5467f2952eefcf622dd881947d65f0",
     "summary.json": "24ab943d2491e096d1c045807bca7c3083124367453e9e664dfb957fdc4cbd6e"
   },

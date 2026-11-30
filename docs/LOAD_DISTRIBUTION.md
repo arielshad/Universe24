@@ -67,7 +67,13 @@ transport in 13 cases and higher in 3 at update 8. A different, denser 16-case
 sample on a 5-cube, compared over the entire update window 1..30, had lower
 time-summed concentration in only 5 cases and higher in 11. The global
 improvement claim fails for that second sample; neither the initial states nor
-the measurement time may be selected after seeing favorable outcomes. Exact
+the measurement time may be selected after seeing favorable outcomes.
+
+A pre-registered follow-up on 1,600 held-out cases found no density band in
+which the gate disperses load better than free transport, and the held-out
+cell that reproduces the sparse protocol improves in only 45 of 100 cases.
+The 13/16 sample is therefore not representative of its own protocol
+(`research/03-results.md` C13, C14). Exact
 preparation domains are listed in [MODEL.md](MODEL.md).
 
 A full 48-channel single-node burst never activates the three-occupation gate:

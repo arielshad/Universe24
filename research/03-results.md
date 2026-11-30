@@ -18,7 +18,7 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | C1 | The law is a fixed 672-monomial cubic tensor | `p0-reproduction` R1, R2 | 672 monomials, degree ≤ 3 | exhaustive |
 | C2 | The edge gate is a conservative, invertible permutation of all 16 quartet words | `p0-reproduction` R3–R5 | 16/16 words | exhaustive |
 | C3 | The law is exactly 2O-covariant and matches an independent scalar oracle | `tests/test_model_contract.py`, `tests/test_2o_contract.py` | all 48 group elements | unit test (CI) |
-| C4 | Total occupation is conserved and node change equals signed edge currents | `p0-reproduction` R9, R10; every P1/P3 run | 366/366 over 24 updates; 1,600 P1 cases; 24 P3 runs | exhaustive on tested runs |
+| C4 | Total occupation is conserved and node change equals signed edge currents | `p0-reproduction` R9, R10; P1, P3b | continuity checked in P0 (24 updates); total occupation every update in 1,600 P1 cases and every P3b run; at 3 marks only in P3 (S2.14) | exhaustive on tested runs |
 | C5 | Every run rewinds exactly to its sealed seed | `p0-reproduction` R11; every P1 case | 1,600 + reproduction runs | exhaustive on tested runs |
 | C6 | Radius-1 burst: total 366, 30 halo slots, support 25 → 137 → 32 at updates 0, 5, 12 | `p0-reproduction` R6–R8, `default_burst_trajectory.csv` | exact match | exhaustive |
 | C7 | Without the halo, the burst is exactly free transport (gate never fires) | `p0-reproduction` R12 | 24/24 updates identical | exhaustive |
@@ -27,15 +27,17 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | C10 | The natural momentum proxy fails at a capacity collision | `p0-reproduction` R19, R20 | (1,3,1) → (−1,3,−1), Q = 3 | exhaustive |
 | C11 | Documented sparse sample: 13 lower / 3 higher concentration at update 8 | `p0-reproduction` R13, `sparse_cases.csv` | reproduced exactly; see C14 | exhaustive (as a computation) |
 | C12 | Documented dense sample: 5 lower / 11 higher, integrated over updates 1..30 | `p0-reproduction` R14, `dense_cases.csv` | reproduced exactly | exhaustive (as a computation) |
-| C13 | On pre-registered held-out data the gate shows no dispersal advantage at any density, and hinders it at p = 1/4 | `p1-sweep` | 176/400 at p = 1/4 (Wilson 0.392–0.489); other bands inconclusive | statistical, pre-registered |
-| C14 | The documented 13/16 sparse sample is unrepresentative of its own protocol *(post hoc)* | `p1-sweep/cases.csv`, cell L=7 s=3 p=1/4 | 45/100 at update 8; P(≥13/16) = 0.0035 | statistical, post hoc |
-| C15 | No conserved linear translation-invariant charge has a vector component, for T^k, k = 1..6 | `p2-charges`, `p2-exact` | exact counts 2,2,6,2,2,6; vector multiplicity 0 | exact algebra |
+| C13 | On pre-registered held-out data no density band shows a dispersal advantage over free transport | `p1-sweep`, `p1-effects` | upper Wilson bounds 0.49–0.54; p = 1/4 is "hinders" per band (176/400) but not after Holm correction (0.085); mean effects indistinguishable from 0 | statistical, pre-registered (correction post hoc) |
+| C14 | The documented 13/16 sparse sample is unrepresentative of its own protocol *(post hoc)* | `p1-sweep/cases.csv`, cell L=7 s=3 p=1/4 | 45/100 at update 8; P(≥13/16) = 0.006 (Jeffreys predictive; 0.0035–0.027 across the plausible rate range) | statistical, post hoc |
+| C15 | No conserved linear **translation-invariant** charge has a vector component, for T^k, k = 1..6 | `p2-charges`, `p2-exact`, `p2-representation` | exact counts 2,2,6,2,2,6; T1 multiplicity 0 (A1+A2; A1+A2+2E). k = 1 on every L; k ≥ 2 upper bound proved on L = 5 | exact algebra |
 | C16 | The law is two non-interacting 24-channel copies (cosets of 2T), on any lattice | `p2-exact`, `p2-structure` | h, o, T ∈ 2T; coset trajectories independent | exact algebra + Engine |
 | C17 | The extra period-3 charges are occupation per (coset, frame axis) | `p2-structure` S2 | 6-dim, returns after 3 updates | exact algebra + Engine |
 | C18 | On even L the law is 8 non-interacting subsystems, 6 channels per node each; on odd L they meet only at the seam | `p2-exact`, `p2-structure` S3 | 8 classes × 48 slots; 20/20 seam changes at L = 7 | exact algebra + Engine |
-| C19 | A spreading cloud (p = 1/2) is no more isotropic under the law than under free transport | `p3-scale` | \|A4\| law 0.16568 ± 0.00012 vs free 0.16558 ± 0.00016 at L = 63; same within 1 s.e. at L = 15, 31 | statistical, pre-registered |
-| C20 | The cloud's cubic (body-diagonal) anisotropy does not shrink with lattice size | `p3-scale` | \|A4\| law 0.142, 0.166, 0.166 at L = 15, 31, 63 | statistical, pre-registered |
+| C19 | *Rescoped (S1.3).* For a p = 1/2 ball expanding into vacuum (R = L//8, t ≤ L//2 − R − 1), the cloud is no more isotropic under the law than under free transport. In this regime the gate stops firing after about 6 updates, so it is mostly a ballistic-flight measurement | `p3-scale`, `p3b-response/p3_regime_check.csv` | \|A4\| law 0.16568 ± 0.00012 vs free 0.16558 ± 0.00016 at L = 63; same within 1 s.e. at L = 15, 31 | statistical, pre-registered |
+| C20 | *Rescoped (S1.3).* In the same ballistic regime the cloud keeps a body-diagonal anisotropy near −0.166 at L = 31 and 63. The pre-registered F3.3 failure rests on the degenerate L = 15 point (R = 1); T/R ≈ 3 is fixed by design, so scale independence is expected | `p3-scale` | \|A4\| law 0.142, 0.16626, 0.16568 at L = 15, 31, 63 | statistical, pre-registered |
 | C21 | In the proved domain, retained integers stay within 2 magnitude bits up to L = 63 | `p3-scale` (`max_ab_bits_observed`) | 2 bits, 24 runs | exhaustive on tested runs |
+| C22 | On even L the law conserves exactly one **staggered vector** charge (A1+A2+T1+T2 class space); each component flips sign under a unit translation along its axis, so it is not a momentum | `p2-representation` | P = C·N conserved 12 updates at L = 6, 8; 0 translation-invariant vector triples | exact algebra + Engine |
+| C23 | P3b — isotropy of the response in a collision-dominated background | `p3b-response` | *pending* | statistical, pre-registered |
 
 ## Superseded claims (earlier laws; not valid for the current tensor)
 
@@ -55,10 +57,11 @@ one cites them as current. None were re-verified.
 
 - **RQ0 (retrofit).** 20/20 quantitative claims in README and `docs/` reproduce
   exactly; `results_digest` reproduces across two runs (C1–C12).
-- **RQ1 (load distribution).** No: see C13, C14 and `p1/analysis.md`.
-- **RQ2 (momentum).** No linear momentum-like charge exists; the law
-  decouples into 2 (any L) or 8 (even L) non-interacting subsystems (C15–C18,
+- **RQ1 (load distribution).** No dispersal advantage at any density; no band
+  significant after family-wise correction (C13, C14, `p1/analysis.md`).
+- **RQ2 (momentum).** No translation-invariant linear momentum-like charge.
+  One staggered vector charge exists on even L. The law decouples into 2
+  (any L) or 8 (even L) non-interacting subsystems (C15–C18, C22,
   `p2/results.md`).
-- **RQ3 (isotropy).** No: the law is not measurably more isotropic than free
-  transport, and its cubic anisotropy does not shrink with scale (C19, C20,
-  `p3/results.md`).
+- **RQ3 (isotropy).** P3 only tested ballistic flight (C19, C20, rescoped).
+  P3b tests the collision-dominated regime (C23, `p3/results.md`).

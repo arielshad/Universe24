@@ -149,6 +149,12 @@ with the same unconditional-flow/turning control give different outcomes:
 All cases are retained, including the unfavorable outcomes. The second
 comparison uses fixed seeds 9200..9215. These samples establish some finite
 improvements and failures, not an improved global load-balancing theorem.
+
+A pre-registered follow-up on 1,600 held-out cases found no density band in
+which the gate disperses load better than free transport, and the held-out
+cell that reproduces the sparse protocol improves in only 45 of 100 cases.
+The 13/16 sample is therefore not representative of its own protocol
+(`research/03-results.md` C13, C14).
 Concentration can increase again, and the finite closed reversible sector
 recurs. Failure cases must remain visible in measurements.
 

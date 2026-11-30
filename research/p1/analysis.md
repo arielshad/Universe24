@@ -8,14 +8,17 @@
 ## Answer to RQ1
 
 **The capacity gate shows no reliable dispersal advantage over free
-transport at any pre-registered density. At p = 1/4 it slightly but
-significantly hinders dispersal.** All four pre-registered predictions were
-wrong.
+transport at any pre-registered density.** No band "favours dispersal"
+(Wilson upper bounds 0.49–0.54). Under the pre-registered per-band rule,
+p = 1/4 is classed "hinders", but that does not survive family-wise
+correction across the four bands (exact sign test p = 0.021, Holm-adjusted
+0.085; critique S1.2), and its mean effect is indistinguishable from zero.
+All four pre-registered predictions were wrong.
 
 | Density p | Improved / n | Fraction | Wilson 95% | Decision | Ties | Mean blocked quartet-updates |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1/8 | 185 / 400 | 0.463 | 0.414–0.512 | inconclusive | 56 | 8.4 |
-| 1/4 | 176 / 400 | 0.440 | 0.392–0.489 | **hinders dispersal** | 1 | 56.9 |
+| 1/4 | 176 / 400 | 0.440 | 0.392–0.489 | hinders (per band, not significant after Holm) | 1 | 56.9 |
 | 1/2 | 198 / 400 | 0.495 | 0.446–0.544 | inconclusive | 1 | 311.0 |
 | 3/4 | 196 / 400 | 0.490 | 0.441–0.539 | inconclusive | 1 | 526.1 |
 
@@ -28,10 +31,13 @@ inconclusive, inconclusive. 0 of 4 correct.
 
 ## Per-cell detail
 
-Three of the 16 cells are individually decisive, all "hinders": (L=7, s=2,
-p=1/8), (L=9, s=2, p=1/8) and (L=9, s=2, p=1/4). No cell is decisively
-"favours". The two s=2, p=1/8 cells contain 26 and 27 ties: in those
-sparse patches the gate often never fires, so D = 0.
+Under the pre-registered rule (ties count as non-improvement), three of the 16
+cells are individually "hinders": (L=7, s=2, p=1/8), (L=9, s=2, p=1/8) and
+(L=9, s=2, p=1/4). No cell is decisively "favours". The two p = 1/8 cells are
+artefacts of tie handling: they contain 26 and 27 ties (the gate never fires,
+so D = 0), and among non-ties they split 39/35 and 38/35. With ties dropped
+only (L=9, s=2, p=1/4) remains "hinders" (40/60), one cell of 16 with no
+multiplicity correction (`p1-effects/cells_ties_dropped.csv`).
 
 ## Secondary analyses (not pre-registered; labelled post hoc)
 
@@ -44,19 +50,38 @@ sparse patches the gate often never fires, so D = 0.
 3. **Representativeness of the documented 13/16 sample.** The held-out cell
    (L=7, s=3, p=1/4) has exactly the distribution used for the documented
    sparse comparison: the same lattice, patch [2..4]³, Bernoulli 1/4, update 8
-   and the same control. In that cell 45/100 cases improve at update 8. If the
-   true rate were 0.45, a 16-case sample with ≥ 13 improvements has
-   probability 0.0035. The documented sample is therefore highly
-   unrepresentative. The repository does not show whether that is chance or
+   and the same control. In that cell 45/100 cases improve at update 8 (2 ties
+   counted as non-improvement). The probability of a 16-case sample with ≥ 13
+   improvements is 0.0060 under the Jeffreys posterior predictive from 45/100,
+   0.0035 at the point estimate 0.45, and 0.027 at the cell's upper Wilson
+   bound 0.548 (critique S2.8). The documented sample is therefore
+   unrepresentative of its own protocol. The repository does not show whether that is chance or
    selection, and the P0 reproduction confirms the 13/16 count itself is
    computed correctly.
+
+4. **Effect sizes and multiplicity (critique S1.2).** From
+   `research/evidence/p1-effects/` (post hoc; D > 0 means the law is *more*
+   concentrated than free transport):
+
+   | p | improved / worse / ties | mean D ± s.e. | median D (95% CI) | sign test p | Holm (4 bands) |
+   | --- | --- | --- | --- | --- | --- |
+   | 1/8 | 185 / 159 / 56 | −0.5 ± 2.8 | 0 (−2, 0) | 0.178 | 0.533 |
+   | 1/4 | 176 / 223 / 1 | +9.7 ± 10.9 | 17 (4, 34) | 0.021 | 0.085 |
+   | 1/2 | 198 / 201 / 1 | +12.6 ± 39.1 | 3 (−62, 54) | 0.920 | 1.000 |
+   | 3/4 | 196 / 203 / 1 | −16.0 ± 63.0 | 17 (−108, 138) | 0.764 | 1.000 |
+
+   No band is significant after Holm correction. The median at p = 1/4 leans
+   toward "more concentrated" but is itself uncorrected and post hoc. A
+   confirmatory "hinders" claim would need fresh pre-registered seeds with a
+   declared family-wise α.
 
 ## Integrity
 
 Every case conserved total occupation at every update under both
 evolutions, and every law run rewound exactly to its sealed seed
 (`summary.json` → `all_integrity_checks_passed`). `results_digest`
-`7c991f01…aece`.
+`7c991f01…aece`, reproduced bit for bit by a rerun from the clean committed
+tree with code hashes recorded in `env.json` (critique S1.4).
 
 ## Threats specific to P1
 

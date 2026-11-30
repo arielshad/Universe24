@@ -1,0 +1,17 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "bands.csv": "b753d455642f71a35ee93644c3af716310d9599e3da057546be7c1fb16fe4b98",
+    "cells_ties_dropped.csv": "49855e8889a83651f1240269511562782d648a8e577e9a70b9105c531f69a75c",
+    "command.txt": "8cc7e53d1ae3531d5631fd098bf3c0ba2caf3e080ebfbf9827c6745179b6e73f",
+    "env.json": "5b34d3807dc379baeb8835f37539496304c3283916f5b93d4e0638ff0f6d35f2",
+    "seed.json": "be8dbbcb76b2ba1c2722f5f531b334edadeed0af934c91f07ea19bb2bc668f76",
+    "summary.json": "8c10181e274b847c6f3e3b1a6d6ada1e6ae96fe54baa2ef19af428ffc228f782"
+  },
+  "results_digest": "78a28a576f7f288a567e9017397f069788ac1a47683ec00a7a772d3bc6b82bc5",
+  "task": "S1.2 (post hoc)"
+}
