@@ -166,7 +166,7 @@ def main():
         for r in pool.imap(screen, jobs, chunksize=8):
             ev.row('screen.csv', r)
             results.append(r)
-    for name in summary:
+    for name in [n for n, _ in octets]:
         rs = [r for r in results if r['block'] == name]
         summary[name].update({'screened_candidates': len(rs), 'pass_A': sum(r['pass_A'] for r in rs),
                               'min_P_upper': min((r['P_upper'] for r in rs), default=None),
