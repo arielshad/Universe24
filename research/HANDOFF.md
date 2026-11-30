@@ -4,8 +4,9 @@
 `universe24/capacity-scatter48`, tensor SHA256 `4dc70b58…b711`
 
 All four phases ran end to end in one session, driven by the orchestrator
-agent. **No gate is signed.** Every result below waits for the research
-manager (G0–G3) and the PhD reviews named in each document.
+agent. **Gates G0–G3 and loops 1–4 were approved by the project owner on
+2026-11-30** (`approvals.md`). PhD reviews named in each document remain
+welcome; later loops need their own sign-off.
 
 ## Completed
 

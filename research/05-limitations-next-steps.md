@@ -7,10 +7,10 @@
 
 | Gate | Evidence complete | Human sign-off |
 | --- | --- | --- |
-| G0 Retrofit | yes: 26/26 P0 claims reproduced, RQ0 audit (159 statements, 0 mismatches), ledger, methodology, literature, critique with all S1 closed | awaiting research manager |
-| G1 Load distribution | yes | awaiting research manager |
-| G2 Momentum account | yes | awaiting research manager |
-| G3 Propagation | yes | awaiting research manager |
+| G0 Retrofit | yes: 26/26 P0 claims reproduced, RQ0 audit (159 statements, 0 mismatches), ledger, methodology, literature, critique with all S1 closed | **approved by owner 2026-11-30** (`approvals.md`) |
+| G1 Load distribution | yes | **approved by owner 2026-11-30** (`approvals.md`) |
+| G2 Momentum account | yes | **approved by owner 2026-11-30** (`approvals.md`) |
+| G3 Propagation | yes | **approved by owner 2026-11-30** (`approvals.md`) |
 
 ## Loop log (design → run → critique → record)
 
@@ -31,12 +31,12 @@
 | Upper bounds at other L (S2.1) | done: L-independent |
 | Positive controls (S2.17) | done: 14/14 |
 | RQ0 completeness (S2.16) | done: `p0/rq0-audit.md`, R21–R26 added |
-| CI manifest verification | done on the branch; **needs maintainer review** of `.github/workflows/ci.yml` |
+| CI manifest verification | done and **approved** |
 | Second platform (macOS arm64) | **blocked: needs a Mac** |
 | Alternative spreading metrics | open (low priority after C13/C24) |
 | P1 wrap and recurrence separation (S2.7) | partly addressed by even-L P1b; open |
 | Docs alignment (13/16 table) | **human decision** |
-| Research-manager waiver for candidate laws in `research/experiments/candidates.py` (AGENTS.md rule 11 says scripts measure the one law) | **human decision** (critique X.2) |
+| Research-manager waiver for candidate laws in `research/experiments/candidates.py` | **approved**; AGENTS.md rule 11 amended |
 | Planted-effect controls (L3.4) | done: 17/17 |
 
 ## S3 — parked tangents

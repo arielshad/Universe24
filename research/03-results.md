@@ -5,7 +5,8 @@
 > domain → exact algebra → Lean). Nothing appears here without an artefact.
 > Law for every current claim: `universe24/capacity-scatter48`, tensor SHA256
 > `4dc70b5842f91ea8a08e99e6b1c5a045ba642105417f4c77d41ccd56a205b711`.
-> Status: **awaiting research-manager sign-off (G0–G3).**
+> Status: **G0–G3 and loops 1–4 approved by the project owner on 2026-11-30**
+> (`approvals.md`). Later claims need their own sign-off.
 
 Reproduce any evidence directory with its `command.txt`, then check it with
 `python research/experiments/harness.py research/evidence/<run>`. The

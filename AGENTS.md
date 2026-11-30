@@ -35,7 +35,11 @@ Do not restore an experiment menu or present separate laws as one universe.
     `research/03-results.md` tied to the law ID and tensor SHA256; evidence
     lives in `research/evidence/<run>/` as small CSV/JSON plus a SHA256
     manifest (full traces stay in ignored runs/); experiment scripts only
-    prepare inputs and measure the one law. Agents never sign a gate.
+    prepare inputs and measure the one law, except that design screens may
+    build and measure *candidate* laws inside research/ (owner approval,
+    research/approvals.md). Candidates are never installed, never added to
+    the CLI, and never pooled with claims about the one law; adopting one
+    follows CONTRIBUTING.md with a new law ID. Agents never sign a gate.
 
 For structural changes run full unittest discovery and the independent scalar
 forward/replay smoke in README. Keep tests for the Engine, algebra, supported
