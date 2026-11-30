@@ -53,6 +53,26 @@ def law_fingerprint():
             'monomials': len(tensor.monomials), 'channels': tensor.G}
 
 
+def code_hashes():
+    """SHA256 of every script that can affect results (S1.4 provenance).
+
+    Recorded in env.json, which is outside the results digest: the digest
+    binds the data, env.json binds the data to the code that produced it.
+    """
+    files = sorted((ROOT / 'research' / 'experiments').glob('*.py'))
+    files.append(ROOT / 'universe24' / 'tests' / 'test_model_contract.py')  # the free-transport control
+    files.append(ROOT / 'universe24' / 'model.py')
+    return {str(f.relative_to(ROOT)): sha256(f) for f in files}
+
+
+def results_digest(hashes: dict) -> str:
+    digest = hashlib.sha256()
+    for name in sorted(hashes):
+        if name not in EXCLUDED_FROM_DIGEST:
+            digest.update(f'{name}\0{hashes[name]}\n'.encode())
+    return digest.hexdigest()
+
+
 def _plain(value):
     if isinstance(value, dict):
         return {str(k): _plain(v) for k, v in value.items()}
@@ -103,7 +123,8 @@ class Evidence:
             'universe24_package': getattr(universe24, '__version__', 'see pyproject.toml'),
             'universe24_source': str(Path(universe24.__file__).resolve().parent.relative_to(ROOT)),
             'git_head': _git('rev-parse', 'HEAD'),
-            'git_dirty': bool(_git('status', '--porcelain', '--', 'universe24')),
+            'git_dirty': bool(_git('status', '--porcelain', '--', 'universe24', 'research/experiments')),
+            'code_sha256': code_hashes(),
             'task': task,
             **law_fingerprint(),
         }
@@ -135,11 +156,7 @@ class Evidence:
         if oversized:
             raise RuntimeError(f'evidence files exceed {MAX_COMMITTED_BYTES} bytes; move to runs/: {oversized}')
         hashes = {p.name: sha256(p) for p in files}
-        digest = hashlib.sha256()
-        for name in sorted(hashes):
-            if name not in EXCLUDED_FROM_DIGEST:
-                digest.update(f'{name}\0{hashes[name]}\n'.encode())
-        manifest = {'files': hashes, 'results_digest': digest.hexdigest(),
+        manifest = {'files': hashes, 'results_digest': results_digest(hashes),
                     'digest_excludes': sorted(EXCLUDED_FROM_DIGEST), 'task': self.task}
         self.write_json('manifest.json', manifest)
         return manifest
@@ -151,9 +168,13 @@ def verify(directory: Path) -> dict:
     manifest = json.loads((directory / 'manifest.json').read_text())
     problems = [name for name, value in manifest['files'].items()
                 if not (directory / name).exists() or sha256(directory / name) != value]
+    present = {p.name for p in directory.iterdir() if p.is_file() and p.name != 'manifest.json'}
+    unlisted = sorted(present - set(manifest['files']))
+    digest_ok = results_digest(manifest['files']) == manifest['results_digest']
     return {'directory': str(directory.relative_to(ROOT)) if directory.is_relative_to(ROOT) else str(directory),
-            'files': len(manifest['files']), 'mismatches': problems,
-            'results_digest': manifest['results_digest'], 'passed': not problems}
+            'files': len(manifest['files']), 'mismatches': problems, 'unlisted_files': unlisted,
+            'digest_recomputed_matches': digest_ok,
+            'results_digest': manifest['results_digest'], 'passed': not problems and not unlisted and digest_ok}
 
 
 if __name__ == '__main__':
