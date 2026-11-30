@@ -113,6 +113,68 @@
       "stated": 3,
       "statement": "total occupation at that collision"
     },
+    "R21": {
+      "match": true,
+      "measured": true,
+      "stated": true,
+      "statement": "radius-1 burst concentration falls then rises (sum Q^2 at 0 > minimum < at 12)"
+    },
+    "R22": {
+      "match": true,
+      "measured": [
+        672,
+        1440,
+        48
+      ],
+      "stated": [
+        672,
+        1440,
+        48
+      ],
+      "statement": "per-node schedule: monomials, factor reads, Rule3 divmods"
+    },
+    "R23": {
+      "match": true,
+      "measured": 1,
+      "stated": 1,
+      "statement": "every preparation uses the same tensor"
+    },
+    "R24": {
+      "match": true,
+      "measured": [
+        54,
+        1,
+        0
+      ],
+      "stated": [
+        54,
+        1,
+        0
+      ],
+      "statement": "default L=7 burst total 54; pulse 1; vacuum 0"
+    },
+    "R25": {
+      "match": true,
+      "measured": [
+        0,
+        [
+          "b"
+        ]
+      ],
+      "stated": [
+        0,
+        [
+          "b"
+        ]
+      ],
+      "statement": "monomials beyond target plus one face edge; banks read"
+    },
+    "R26": {
+      "match": true,
+      "measured": true,
+      "stated": true,
+      "statement": "running 24 updates backwards from the seed keeps a,b in {1,2} and carries in 1..5"
+    },
     "R3": {
       "match": true,
       "measured": true,
