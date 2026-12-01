@@ -166,6 +166,8 @@ def main():
     ap.add_argument('--family', choices=['octets', 'onsite-face'], default='octets')
     args = ap.parse_args()
     cp_model = _cp_model()
+    if args.family == 'onsite-face':
+        return main_onsite(args)      # before any Evidence(...) so no other evidence directory is touched
     cert = {(r['block'], int(r['o'])): r['certificate'] == 'True'
             for r in csv.DictReader(open(EVIDENCE / 'p7-certificates' / 'certificates.csv'))}
     ev = Evidence('p9-octet-cpsat', task='Loop 5 follow-up: exhaustive octet search',
@@ -173,8 +175,6 @@ def main():
                   seeds={'solver': 'ortools CP-SAT, enumerate_all_solutions, single worker (deterministic)',
                          'max_solutions': args.max_solutions})
     summary = {}
-    if args.family == 'onsite-face':
-        return main_onsite(args)
     for name, J in octets():
         model, y, lt = build_model(J)
         solver = cp_model.CpSolver()
@@ -208,8 +208,11 @@ def main():
         found = {sol.tobytes() for sol in col.solutions}
         fred = {(fredkin_table(J, mm, cond, t) & 1).astype(np.int64).tobytes()
                 for mm in J if mm not in (IDENT, CENTRAL) for cond in ('eq', 'ne') for t in J if t not in K}
-        control = fred <= found if complete else None
-        if complete and not control:
+        if not complete:
+            raise SystemExit(f'{name}: enumeration incomplete (status {solver.StatusName(status)}, '
+                             f'{len(col.solutions)} solutions, cap {args.max_solutions}); no evidence written')
+        control = fred <= found
+        if not control:
             raise SystemExit(f'positive control failed for {name}: a Fredkin gate is missing from the enumeration')
         summary[name] = {'fredkin_gates_found_control': control, 'solver_status': solver.StatusName(status), 'enumeration_complete': complete,
                          'solutions': len(col.solutions), 'admissible': admissible,
@@ -236,8 +239,10 @@ def main_onsite(args):
     # Positive control: the 128 loop-6 onsite quartet gates are K-equivariant and must all be found.
     idx = {g: i for i, g in enumerate(J)}
     found = {sol.tobytes() for sol in col.solutions}
-    control = None
-    if complete:
+    if not complete:
+        raise SystemExit(f'onsite face: enumeration incomplete (status {solver.StatusName(status)}, '
+                         f'{len(col.solutions)} solutions, cap {args.max_solutions}); no evidence written')
+    if True:
         from p8_crossing import A2
         A2POW = [C.G.power(A2, k) for k in range(4)]
         ctrl = set()

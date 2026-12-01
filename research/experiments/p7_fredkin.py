@@ -72,7 +72,7 @@ def verify_gate(J, table):
     count = bool(np.all(pop[table] == pop))
     idx = {g: i for i, g in enumerate(J)}
     eq = True
-    for k in J[:4]:
+    for k in J:  # every element of J (critique L6: a partial check let a planted non-equivariant gate pass)
         perm = [idx[TAB[k][j]] for j in J]
         def act(ws):
             b = (ws[:, None] >> np.arange(n)) & 1
