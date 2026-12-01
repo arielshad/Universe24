@@ -54,6 +54,40 @@ def octets():
     return [(names[J], sorted(J, key=lambda g: (g not in K, g))) for J in straddle if len(J) == 8]
 
 
+def onsite_face():
+    """The 8 channels of one face at one node: the cyclic frame stabiliser K (contains a, outside 2T)."""
+    return [('K_onsite', sorted(K, key=lambda g: (g != IDENT, g)))]
+
+
+def onsite_rows(J, tab, t, o, classes):
+    """Conservation rows for: onsite K-block gate, then crossing shift by t, then relabelling by o."""
+    oi = INV[o]
+    seen, roots = set(), []
+    for c in range(48):
+        if c in seen:
+            continue
+        seen.update(TAB[c][k] for k in J)
+        roots.append(c)
+    rows = []
+    for c in roots:
+        ax = next(i for i, v in enumerate(C.FRAMES[c]) if v)
+        for base in range(classes):
+            moved = base
+            if classes == 8:
+                b = [(base >> 2) & 1, (base >> 1) & 1, base & 1]
+                b[ax] ^= 1
+                moved = b[0] * 4 + b[1] * 2 + b[2]
+            for w in range(1 << len(J)):
+                img = int(tab[w])
+                row = [0] * (48 * classes)
+                for i, k in enumerate(J):
+                    ch = TAB[c][k]
+                    row[TAB[TAB[ch][t]][oi] * classes + moved] += (img >> i) & 1
+                    row[ch * classes + base] -= (w >> i) & 1
+                rows.append(row)
+    return rows
+
+
 def translate_tables(J):
     """lt[s][w] = s^-1 . w as a word index, for every slot s."""
     idx = {g: i for i, g in enumerate(J)}
@@ -71,7 +105,7 @@ def translate_tables(J):
     return lt
 
 
-def build_model(J):
+def build_model(J, require_crossing=True):
     cp_model = _cp_model()
     n = len(J)
     lt = translate_tables(J)
@@ -97,9 +131,9 @@ def build_model(J):
                 m.Add(y[lt[s, w1]] == y[lt[s, w2]]).OnlyEnforceIf(d.Not())
                 diffs.append(d)
             m.AddBoolOr(diffs)
-    crossing = [si for si, s in enumerate(J) if s not in K]
-    single = [1 << 0]
-    m.AddBoolOr([y[lt[si, single[0]]] for si in crossing])
+    if require_crossing:
+        crossing = [si for si, s in enumerate(J) if s not in K]
+        m.AddBoolOr([y[lt[si, 1]] for si in crossing])
     return m, y, lt
 
 
@@ -129,6 +163,7 @@ def table_from_f(f, lt):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--max-solutions', type=int, default=100_000)
+    ap.add_argument('--family', choices=['octets', 'onsite-face'], default='octets')
     args = ap.parse_args()
     cp_model = _cp_model()
     cert = {(r['block'], int(r['o'])): r['certificate'] == 'True'
@@ -138,6 +173,8 @@ def main():
                   seeds={'solver': 'ortools CP-SAT, enumerate_all_solutions, single worker (deterministic)',
                          'max_solutions': args.max_solutions})
     summary = {}
+    if args.family == 'onsite-face':
+        return main_onsite(args)
     for name, J in octets():
         model, y, lt = build_model(J)
         solver = cp_model.CpSolver()
@@ -179,6 +216,63 @@ def main():
                          'interacting_admissible': interacting, 'candidates_passing_A': passing}
         print(name, summary[name], flush=True)
     print('digest', ev.finalize(summary)['results_digest'])
+
+
+def main_onsite(args):
+    """Onsite face gates (K-equivariant, degree <= 3), each composed with every crossing t and onsite o."""
+    cp_model = _cp_model()
+    from p8_crossing import CROSS, SPECS, onsite_quartets  # noqa: F401
+    ev = Evidence('p9-onsite-face-cpsat', task='Loop 6 follow-up: exhaustive onsite face search',
+                  command='python research/experiments/p9_octet_cpsat.py --family onsite-face',
+                  seeds={'solver': 'ortools CP-SAT, enumerate_all_solutions, single worker', 'max_solutions': args.max_solutions})
+    (name, J), = onsite_face()
+    model, y, lt = build_model(J, require_crossing=False)
+    solver = cp_model.CpSolver()
+    solver.parameters.enumerate_all_solutions = True
+    solver.parameters.num_workers = 1
+    col = make_collector(y, args.max_solutions)
+    status = solver.Solve(model, col)
+    complete = solver.StatusName(status) in ('OPTIMAL', 'INFEASIBLE') and len(col.solutions) < args.max_solutions
+    # Positive control: the 128 loop-6 onsite quartet gates are K-equivariant and must all be found.
+    idx = {g: i for i, g in enumerate(J)}
+    found = {sol.tobytes() for sol in col.solutions}
+    control = None
+    if complete:
+        from p8_crossing import A2
+        A2POW = [C.G.power(A2, k) for k in range(4)]
+        ctrl = set()
+        for spec in SPECS:
+            f = np.zeros(1 << len(J), dtype=np.int64)
+            for w in range(1 << len(J)):
+                q = [(w >> idx[g]) & 1 for g in A2POW]          # the quartet through the identity slot
+                f[w] = C.apply_gate(tuple(q), spec)[0]
+            ctrl.add(f.tobytes())
+        control = ctrl <= found
+        if not control:
+            raise SystemExit('positive control failed: a loop-6 onsite gate is missing from the enumeration')
+    interacting, passing = 0, 0
+    for i, f in enumerate(col.solutions):
+        tab = table_from_f(f, lt)
+        v = verify_gate(J, tab)
+        ok = v['bijective'] and v['count_preserving'] and v['equivariant'] and v['inverse_degree'] <= 3
+        linear = v['degree'] <= 1
+        ev.row('solutions.csv', {'solution': i, **v, 'admissible': ok, 'plain_relabel': linear})
+        if not ok or linear:
+            continue
+        interacting += 1
+        for t in CROSS:
+            for o in range(48):
+                urows = onsite_rows(J, tab, t, o, 1)
+                U = len(C.nullspace_exact(urows, 48))
+                if U != 1:
+                    continue
+                P = 384 - C.rank_mod_p(onsite_rows(J, tab, t, o, 8))
+                passing += int(P == 1)
+                ev.row('U1_candidates.csv', {'solution': i, 't': t, 'o': o, 'U': U, 'P_upper': P})
+    summary = {'solver_status': solver.StatusName(status), 'enumeration_complete': complete,
+               'solutions': len(col.solutions), 'loop6_gates_found_control': control,
+               'interacting_admissible': interacting, 'candidates_with_U1_and_P1': passing}
+    print(summary, 'digest', ev.finalize(summary)['results_digest'])
 
 
 if __name__ == '__main__':
