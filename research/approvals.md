@@ -17,3 +17,12 @@ reply to a summary that listed five pending items. Recorded as:
 | Installing a Lean toolchain for formal verification | **Approved by the owner**; still subject to the session's own permission policy |
 
 Approval covers the evidence as committed. Later loops need their own sign-off.
+
+## 2026-12-01 — project owner, in the Claude Code session chat
+
+Decision, verbatim: "Merge , rub loop 6, when ready start working on lean and
+puzzle solver". Recorded as: merge the research branch (done: PR #2, CI green
+on Python 3.11 and 3.12); run loop 6 (done, `loop6/`); prepare and run the
+Lean formalisation and the exhaustive solver search. Running both is blocked
+by the session's permission policy on installing tools; the owner has been
+told how to allow it.

@@ -1,0 +1,4 @@
+{
+  "controls": "default_rng(11_000_000) picks 12 candidates; sampled bounds 11_100_000+i",
+  "randomness_in_screen": "none (exact algebra)"
+}

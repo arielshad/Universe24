@@ -1,0 +1,12 @@
+{
+  "consequence": "U >= 2 for every loop-6 candidate: Pass A was impossible by construction",
+  "index_values": {
+    "12": 32,
+    "2": 128,
+    "3": 128,
+    "6": 96
+  },
+  "min_U_equals_index_for_all": true,
+  "min_index": 2,
+  "pairs": 384
+}

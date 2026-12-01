@@ -186,6 +186,10 @@ def screen(args):
             'P_exact': P_exact, 'drift': d, 'pass_A': passA}
 
 
+def X_A2_IN_2T():
+    return A2 in C.in_two_t()
+
+
 def main():
     ev = Evidence('p8-crossing', task='Loop 6 Stage A', command='python research/experiments/p8_crossing.py',
                   seeds={'controls': 'default_rng(11_000_000) picks 12 candidates; sampled bounds 11_100_000+i',
@@ -212,13 +216,33 @@ def main():
             ev.row('certificates.csv', {'t': t, 'o': o, 'certificate': certs[(t, o)]})
     jobs = [(spec, t, o) for spec in SPECS for t in CROSS for o in range(48)]
     results = []
-    with Pool(4) as pool:
+    # The full table (49,152 rows, ~2 MB) exceeds the committed-evidence limit (AGENTS.md rule 10):
+    # it goes to ignored runs/, and its SHA256 is recorded in summary.json so a rerun can be checked.
+    import csv as _csv
+    import hashlib
+    full = Path(__file__).resolve().parents[2] / 'runs' / 'p8-crossing' / 'screen.csv'
+    full.parent.mkdir(parents=True, exist_ok=True)
+    two_t = C.in_two_t()
+    with Pool(4) as pool, open(full, 'w', newline='') as fh:
+        writer = None
         for r in pool.imap(screen, jobs, chunksize=32):
             r['certificate'] = certs[(r['t'], r['o'])]
-            ev.row('screen.csv', r)
+            if writer is None:
+                writer = _csv.DictWriter(fh, fieldnames=list(r), lineterminator='\n')
+                writer.writeheader()
+            writer.writerow(r)
             results.append(r)
+            if r['U'] <= 2 and r['drift']:
+                ev.row('low_U_candidates.csv', r)
+    agg = Counter((r['U'], r['M'], r['S'], r['P_upper'], r['drift'], r['t'] in two_t, r['o'] in two_t) for r in results)
+    for (U, M, S, P, d, t2, o2), n in sorted(agg.items()):
+        ev.row('aggregate.csv', {'U': U, 'M': M, 'S': S, 'P_upper': P, 'drift': d, 't_in_2T': t2, 'o_in_2T': o2,
+                                 'count': n})
     passing = [r for r in results if r['pass_A']]
-    summary = {'candidates': len(results), 'controls_ok': ctrl_ok,
+    summary = {'full_table': 'runs/p8-crossing/screen.csv (regenerate with command.txt)',
+               'full_table_sha256': hashlib.sha256(full.read_bytes()).hexdigest(),
+               'a2_in_2T': X_A2_IN_2T(), 'min_U': min(r['U'] for r in results),
+               'candidates': len(results), 'controls_ok': ctrl_ok,
                'certificates': sum(certs.values()), 'pass_A': len(passing),
                'pass_A_list': [[r['spec'], r['t'], r['o']] for r in passing][:500],
                'U1_drifting': sum(1 for r in results if r['U'] == 1 and r['drift']),
