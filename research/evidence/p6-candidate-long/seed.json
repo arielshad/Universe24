@@ -1,0 +1,7 @@
+{
+  "candidate": [
+    10,
+    13
+  ],
+  "seed_rule": "9_000_000 + i, i=0..15 (same as P3c)"
+}

@@ -1,0 +1,5 @@
+family,space,dim,A1,A2,E,T1,T2,spinor_dim,vector_triples
+uniform,k1,2,1,1,0,0,0,0,0
+uniform,k3,6,1,1,2,0,0,0,0
+sublattice,k1,8,1,1,0,1,1,0,1
+sublattice,k3,24,1,1,2,3,3,0,3

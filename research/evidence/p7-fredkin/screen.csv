@@ -1,0 +1,2913 @@
+block,m,cond,t,o,U,M,S,P,drift,method,pass_A
+Q8_0,3,eq,6,2,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,6,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,6,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,8,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,9,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,6,11,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,13,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,6,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,17,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,21,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,24,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,6,25,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,27,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,28,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,29,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,6,30,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,6,32,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,36,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,44,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,6,45,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,6,46,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,6,47,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,2,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,6,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,8,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,17,9,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,11,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,17,13,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,17,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,21,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,24,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,25,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,17,27,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,17,28,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,17,29,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,30,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,32,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,17,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,36,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,44,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,45,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,17,46,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,17,47,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,21,2,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,6,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,8,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,21,9,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,11,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,21,13,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,17,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,21,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,24,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,25,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,21,27,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,21,28,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,21,29,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,30,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,32,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,21,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,36,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,44,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,45,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,21,46,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,21,47,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,36,2,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,36,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,6,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,8,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,9,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,36,11,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,13,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,36,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,17,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,21,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,24,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,36,25,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,27,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,28,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,29,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,36,30,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,36,32,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,36,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,44,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,36,45,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,3,eq,36,46,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,3,eq,36,47,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,2,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,6,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,6,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,8,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,9,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,6,11,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,13,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,6,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,17,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,21,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,24,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,6,25,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,27,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,28,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,29,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,6,30,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,6,32,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,36,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,44,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,6,45,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,6,46,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,6,47,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,2,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,6,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,8,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,17,9,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,11,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,17,13,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,17,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,21,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,24,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,25,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,17,27,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,17,28,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,17,29,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,30,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,32,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,17,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,36,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,44,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,45,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,17,46,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,17,47,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,21,2,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,6,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,8,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,21,9,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,11,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,21,13,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,17,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,21,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,24,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,25,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,21,27,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,21,28,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,21,29,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,30,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,32,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,21,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,36,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,44,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,45,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,21,46,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,21,47,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,36,2,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,36,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,6,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,8,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,9,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,36,11,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,13,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,36,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,17,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,21,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,24,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,36,25,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,27,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,28,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,29,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,36,30,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,36,32,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,36,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,44,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,36,45,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,6,eq,36,46,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,6,eq,36,47,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,2,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,6,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,6,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,8,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,9,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,6,11,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,13,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,6,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,17,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,21,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,24,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,6,25,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,27,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,28,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,29,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,6,30,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,6,32,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,36,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,44,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,6,45,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,6,46,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,6,47,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,2,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,6,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,8,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,17,9,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,11,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,17,13,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,17,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,21,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,24,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,25,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,17,27,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,17,28,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,17,29,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,30,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,32,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,17,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,36,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,44,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,45,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,17,46,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,17,47,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,21,2,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,6,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,8,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,21,9,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,11,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,21,13,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,17,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,21,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,24,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,25,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,21,27,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,21,28,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,21,29,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,30,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,32,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,21,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,36,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,44,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,45,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,21,46,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,21,47,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,36,2,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,36,4,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,5,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,6,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,8,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,9,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,36,11,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,13,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,36,15,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,16,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,17,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,18,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,19,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,20,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,21,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,22,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,24,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,36,25,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,27,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,28,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,29,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,36,30,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,36,32,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,34,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,35,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,36,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,37,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,38,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,39,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,40,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,41,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,42,8,1,4,32,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,44,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,36,45,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_0,17,eq,36,46,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_0,17,eq,36,47,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,4,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,10,5,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,10,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,12,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,15,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,16,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,10,18,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,19,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,10,20,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,10,22,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,26,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,31,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,34,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,10,35,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,37,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,38,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,10,39,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,40,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,10,41,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,10,42,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,12,4,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,12,5,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,12,10,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,12,12,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,12,15,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,12,16,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,12,18,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,12,19,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,12,20,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,12,22,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,12,26,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,12,31,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,12,34,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,12,35,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,12,37,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,12,38,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,12,39,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,12,40,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,12,41,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,12,42,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,4,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,5,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,26,10,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,12,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,15,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,26,16,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,18,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,26,19,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,20,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,22,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,26,26,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,31,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,34,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,35,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,26,37,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,26,38,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,39,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,26,40,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,26,41,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,26,42,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,4,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,31,5,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,10,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,12,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,15,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,16,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,31,18,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,19,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,31,20,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,31,22,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,26,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,31,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,34,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,31,35,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,37,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,38,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,31,39,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,40,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,3,eq,31,41,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,3,eq,31,42,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,10,4,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,10,5,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,10,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,12,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,15,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,16,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,10,18,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,19,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,10,20,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,10,22,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,26,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,31,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,34,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,10,35,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,37,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,38,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,10,39,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,40,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,10,41,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,10,42,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,12,4,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,12,5,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,12,10,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,12,12,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,12,15,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,12,16,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,12,18,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,12,19,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,12,20,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,12,22,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,12,26,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,12,31,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,12,34,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,12,35,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,12,37,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,12,38,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,12,39,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,12,40,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,12,41,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,12,42,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,4,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,5,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,26,10,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,12,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,15,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,26,16,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,18,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,26,19,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,20,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,22,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,26,26,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,31,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,34,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,35,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,26,37,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,26,38,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,39,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,26,40,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,26,41,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,26,42,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,4,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,31,5,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,10,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,12,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,15,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,16,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,31,18,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,19,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,31,20,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,31,22,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,26,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,31,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,34,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,31,35,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,37,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,38,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,31,39,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,40,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,10,eq,31,41,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,10,eq,31,42,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,10,4,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,10,5,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,10,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,12,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,15,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,16,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,10,18,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,19,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,10,20,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,10,22,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,26,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,31,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,34,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,10,35,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,37,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,38,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,10,39,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,40,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,10,41,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,10,42,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,12,4,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,12,5,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,12,10,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,12,12,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,12,15,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,12,16,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,12,18,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,12,19,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,12,20,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,12,22,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,12,26,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,12,31,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,12,34,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,12,35,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,12,37,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,12,38,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,12,39,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,12,40,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,12,41,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,12,42,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,4,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,5,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,26,10,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,12,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,15,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,26,16,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,18,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,26,19,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,20,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,22,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,26,26,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,31,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,34,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,35,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,26,37,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,26,38,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,39,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,26,40,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,26,41,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,26,42,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,4,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,31,5,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,10,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,12,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,15,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,16,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,31,18,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,19,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,31,20,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,31,22,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,26,12,1,8,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,31,24,3,14,96,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,34,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,31,35,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,37,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,38,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,31,39,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,40,12,1,8,48,True,"exact U, GF(p) P",False
+Q8_1,12,eq,31,41,6,1,2,48,False,"exact U, GF(p) P",False
+Q8_1,12,eq,31,42,6,1,2,48,False,"exact U, GF(p) P",False
+H16,1,eq,6,2,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,6,4,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,5,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,6,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,6,8,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,6,9,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,6,10,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,6,11,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,6,12,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,6,13,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,6,15,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,16,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,17,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,6,18,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,19,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,20,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,21,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,6,22,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,24,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,6,25,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,6,26,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,6,27,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,6,28,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,6,29,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,6,30,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,6,31,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,6,32,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,6,34,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,35,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,36,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,6,37,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,38,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,39,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,40,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,41,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,42,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,6,44,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,6,45,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,6,46,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,6,47,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,10,2,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,4,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,10,5,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,10,6,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,10,8,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,9,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,10,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,10,11,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,12,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,10,13,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,15,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,10,16,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,10,17,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,10,18,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,10,19,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,10,20,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,10,21,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,10,22,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,10,24,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,25,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,26,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,10,27,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,28,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,29,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,30,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,31,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,10,32,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,34,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,10,35,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,10,36,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,10,37,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,10,38,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,10,39,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,10,40,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,10,41,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,10,42,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,10,44,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,45,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,46,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,10,47,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,2,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,4,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,12,5,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,12,6,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,12,8,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,9,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,10,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,12,11,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,12,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,12,13,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,15,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,12,16,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,12,17,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,12,18,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,12,19,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,12,20,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,12,21,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,12,22,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,12,24,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,25,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,26,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,12,27,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,28,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,29,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,30,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,31,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,12,32,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,34,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,12,35,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,12,36,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,12,37,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,12,38,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,12,39,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,12,40,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,12,41,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,12,42,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,12,44,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,45,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,46,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,12,47,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,2,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,17,4,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,5,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,6,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,17,8,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,17,9,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,17,10,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,17,11,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,17,12,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,17,13,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,17,15,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,16,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,17,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,17,18,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,19,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,20,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,21,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,17,22,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,24,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,17,25,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,17,26,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,17,27,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,17,28,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,17,29,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,17,30,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,17,31,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,17,32,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,17,34,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,35,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,36,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,17,37,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,38,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,39,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,40,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,41,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,42,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,17,44,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,17,45,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,17,46,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,17,47,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,21,2,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,21,4,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,5,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,6,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,21,8,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,21,9,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,21,10,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,21,11,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,21,12,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,21,13,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,21,15,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,16,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,17,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,21,18,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,19,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,20,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,21,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,21,22,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,24,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,21,25,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,21,26,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,21,27,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,21,28,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,21,29,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,21,30,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,21,31,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,21,32,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,21,34,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,35,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,36,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,21,37,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,38,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,39,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,40,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,41,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,42,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,21,44,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,21,45,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,21,46,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,21,47,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,26,2,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,4,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,26,5,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,26,6,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,26,8,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,9,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,10,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,26,11,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,12,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,26,13,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,15,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,26,16,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,26,17,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,26,18,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,26,19,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,26,20,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,26,21,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,26,22,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,26,24,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,25,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,26,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,26,27,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,28,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,29,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,30,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,31,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,26,32,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,34,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,26,35,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,26,36,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,26,37,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,26,38,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,26,39,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,26,40,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,26,41,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,26,42,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,26,44,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,45,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,46,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,26,47,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,2,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,4,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,31,5,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,31,6,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,31,8,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,9,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,10,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,31,11,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,12,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,31,13,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,15,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,31,16,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,31,17,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,31,18,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,31,19,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,31,20,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,31,21,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,31,22,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,31,24,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,25,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,26,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,31,27,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,28,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,29,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,30,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,31,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,31,32,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,34,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,31,35,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,31,36,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,31,37,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,31,38,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,31,39,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,31,40,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,31,41,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,31,42,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,31,44,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,45,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,46,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,31,47,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,2,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,36,4,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,5,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,6,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,36,8,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,36,9,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,36,10,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,36,11,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,36,12,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,36,13,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,36,15,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,16,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,17,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,36,18,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,19,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,20,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,21,12,-1,11,96,True,sampled upper bounds,False
+H16,1,eq,36,22,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,24,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,36,25,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,36,26,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,36,27,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,36,28,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,36,29,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,36,30,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,36,31,6,-1,5,48,True,sampled upper bounds,False
+H16,1,eq,36,32,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,36,34,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,35,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,36,24,-1,23,96,True,sampled upper bounds,False
+H16,1,eq,36,37,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,38,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,39,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,40,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,41,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,42,8,-1,7,32,True,sampled upper bounds,False
+H16,1,eq,36,44,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,36,45,6,-1,5,48,False,sampled upper bounds,False
+H16,1,eq,36,46,12,-1,11,48,True,sampled upper bounds,False
+H16,1,eq,36,47,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,6,2,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,6,4,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,5,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,6,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,6,8,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,6,9,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,6,10,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,6,11,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,6,12,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,6,13,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,6,15,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,16,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,17,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,6,18,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,19,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,20,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,21,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,6,22,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,24,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,6,25,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,6,26,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,6,27,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,6,28,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,6,29,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,6,30,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,6,31,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,6,32,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,6,34,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,35,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,36,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,6,37,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,38,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,39,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,40,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,41,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,42,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,6,44,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,6,45,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,6,46,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,6,47,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,10,2,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,4,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,10,5,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,10,6,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,10,8,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,9,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,10,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,10,11,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,12,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,10,13,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,15,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,10,16,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,10,17,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,10,18,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,10,19,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,10,20,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,10,21,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,10,22,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,10,24,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,25,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,26,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,10,27,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,28,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,29,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,30,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,31,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,10,32,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,34,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,10,35,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,10,36,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,10,37,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,10,38,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,10,39,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,10,40,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,10,41,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,10,42,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,10,44,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,45,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,46,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,10,47,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,2,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,4,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,12,5,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,12,6,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,12,8,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,9,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,10,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,12,11,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,12,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,12,13,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,15,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,12,16,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,12,17,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,12,18,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,12,19,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,12,20,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,12,21,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,12,22,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,12,24,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,25,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,26,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,12,27,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,28,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,29,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,30,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,31,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,12,32,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,34,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,12,35,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,12,36,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,12,37,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,12,38,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,12,39,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,12,40,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,12,41,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,12,42,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,12,44,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,45,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,46,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,12,47,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,2,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,17,4,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,5,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,6,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,17,8,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,17,9,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,17,10,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,17,11,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,17,12,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,17,13,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,17,15,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,16,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,17,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,17,18,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,19,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,20,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,21,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,17,22,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,24,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,17,25,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,17,26,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,17,27,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,17,28,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,17,29,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,17,30,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,17,31,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,17,32,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,17,34,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,35,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,36,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,17,37,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,38,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,39,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,40,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,41,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,42,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,17,44,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,17,45,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,17,46,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,17,47,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,21,2,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,21,4,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,5,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,6,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,21,8,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,21,9,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,21,10,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,21,11,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,21,12,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,21,13,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,21,15,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,16,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,17,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,21,18,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,19,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,20,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,21,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,21,22,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,24,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,21,25,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,21,26,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,21,27,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,21,28,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,21,29,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,21,30,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,21,31,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,21,32,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,21,34,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,35,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,36,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,21,37,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,38,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,39,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,40,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,41,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,42,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,21,44,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,21,45,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,21,46,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,21,47,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,26,2,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,4,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,26,5,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,26,6,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,26,8,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,9,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,10,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,26,11,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,12,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,26,13,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,15,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,26,16,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,26,17,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,26,18,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,26,19,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,26,20,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,26,21,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,26,22,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,26,24,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,25,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,26,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,26,27,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,28,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,29,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,30,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,31,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,26,32,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,34,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,26,35,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,26,36,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,26,37,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,26,38,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,26,39,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,26,40,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,26,41,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,26,42,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,26,44,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,45,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,46,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,26,47,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,2,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,4,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,31,5,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,31,6,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,31,8,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,9,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,10,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,31,11,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,12,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,31,13,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,15,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,31,16,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,31,17,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,31,18,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,31,19,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,31,20,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,31,21,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,31,22,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,31,24,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,25,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,26,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,31,27,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,28,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,29,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,30,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,31,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,31,32,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,34,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,31,35,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,31,36,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,31,37,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,31,38,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,31,39,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,31,40,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,31,41,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,31,42,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,31,44,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,45,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,46,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,31,47,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,2,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,36,4,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,5,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,6,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,36,8,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,36,9,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,36,10,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,36,11,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,36,12,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,36,13,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,36,15,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,16,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,17,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,36,18,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,19,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,20,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,21,12,-1,11,96,True,sampled upper bounds,False
+H16,3,eq,36,22,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,24,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,36,25,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,36,26,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,36,27,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,36,28,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,36,29,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,36,30,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,36,31,6,-1,5,48,True,sampled upper bounds,False
+H16,3,eq,36,32,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,36,34,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,35,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,36,24,-1,23,96,True,sampled upper bounds,False
+H16,3,eq,36,37,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,38,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,39,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,40,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,41,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,42,8,-1,7,32,True,sampled upper bounds,False
+H16,3,eq,36,44,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,36,45,6,-1,5,48,False,sampled upper bounds,False
+H16,3,eq,36,46,12,-1,11,48,True,sampled upper bounds,False
+H16,3,eq,36,47,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,6,2,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,6,4,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,5,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,6,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,6,8,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,6,9,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,6,10,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,6,11,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,6,12,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,6,13,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,6,15,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,16,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,17,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,6,18,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,19,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,20,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,21,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,6,22,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,24,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,6,25,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,6,26,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,6,27,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,6,28,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,6,29,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,6,30,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,6,31,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,6,32,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,6,34,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,35,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,36,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,6,37,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,38,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,39,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,40,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,41,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,42,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,6,44,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,6,45,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,6,46,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,6,47,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,10,2,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,4,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,10,5,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,10,6,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,10,8,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,9,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,10,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,10,11,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,12,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,10,13,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,15,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,10,16,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,10,17,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,10,18,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,10,19,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,10,20,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,10,21,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,10,22,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,10,24,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,25,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,26,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,10,27,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,28,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,29,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,30,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,31,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,10,32,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,34,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,10,35,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,10,36,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,10,37,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,10,38,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,10,39,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,10,40,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,10,41,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,10,42,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,10,44,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,45,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,46,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,10,47,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,2,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,4,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,12,5,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,12,6,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,12,8,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,9,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,10,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,12,11,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,12,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,12,13,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,15,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,12,16,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,12,17,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,12,18,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,12,19,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,12,20,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,12,21,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,12,22,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,12,24,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,25,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,26,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,12,27,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,28,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,29,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,30,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,31,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,12,32,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,34,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,12,35,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,12,36,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,12,37,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,12,38,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,12,39,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,12,40,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,12,41,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,12,42,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,12,44,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,45,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,46,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,12,47,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,2,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,17,4,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,5,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,6,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,17,8,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,17,9,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,17,10,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,17,11,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,17,12,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,17,13,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,17,15,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,16,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,17,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,17,18,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,19,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,20,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,21,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,17,22,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,24,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,17,25,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,17,26,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,17,27,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,17,28,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,17,29,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,17,30,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,17,31,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,17,32,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,17,34,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,35,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,36,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,17,37,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,38,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,39,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,40,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,41,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,42,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,17,44,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,17,45,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,17,46,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,17,47,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,21,2,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,21,4,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,5,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,6,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,21,8,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,21,9,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,21,10,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,21,11,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,21,12,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,21,13,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,21,15,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,16,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,17,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,21,18,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,19,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,20,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,21,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,21,22,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,24,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,21,25,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,21,26,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,21,27,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,21,28,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,21,29,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,21,30,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,21,31,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,21,32,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,21,34,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,35,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,36,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,21,37,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,38,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,39,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,40,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,41,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,42,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,21,44,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,21,45,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,21,46,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,21,47,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,26,2,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,4,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,26,5,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,26,6,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,26,8,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,9,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,10,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,26,11,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,12,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,26,13,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,15,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,26,16,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,26,17,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,26,18,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,26,19,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,26,20,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,26,21,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,26,22,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,26,24,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,25,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,26,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,26,27,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,28,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,29,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,30,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,31,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,26,32,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,34,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,26,35,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,26,36,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,26,37,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,26,38,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,26,39,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,26,40,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,26,41,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,26,42,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,26,44,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,45,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,46,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,26,47,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,2,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,4,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,31,5,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,31,6,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,31,8,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,9,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,10,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,31,11,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,12,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,31,13,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,15,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,31,16,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,31,17,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,31,18,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,31,19,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,31,20,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,31,21,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,31,22,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,31,24,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,25,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,26,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,31,27,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,28,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,29,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,30,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,31,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,31,32,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,34,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,31,35,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,31,36,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,31,37,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,31,38,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,31,39,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,31,40,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,31,41,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,31,42,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,31,44,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,45,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,46,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,31,47,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,2,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,36,4,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,5,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,6,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,36,8,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,36,9,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,36,10,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,36,11,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,36,12,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,36,13,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,36,15,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,16,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,17,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,36,18,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,19,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,20,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,21,12,-1,11,96,True,sampled upper bounds,False
+H16,7,eq,36,22,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,24,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,36,25,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,36,26,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,36,27,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,36,28,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,36,29,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,36,30,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,36,31,6,-1,5,48,True,sampled upper bounds,False
+H16,7,eq,36,32,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,36,34,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,35,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,36,24,-1,23,96,True,sampled upper bounds,False
+H16,7,eq,36,37,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,38,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,39,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,40,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,41,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,42,8,-1,7,32,True,sampled upper bounds,False
+H16,7,eq,36,44,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,36,45,6,-1,5,48,False,sampled upper bounds,False
+H16,7,eq,36,46,12,-1,11,48,True,sampled upper bounds,False
+H16,7,eq,36,47,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,6,2,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,6,4,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,5,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,6,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,6,8,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,6,9,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,6,10,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,6,11,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,6,12,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,6,13,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,6,15,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,16,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,17,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,6,18,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,19,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,20,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,21,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,6,22,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,24,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,6,25,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,6,26,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,6,27,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,6,28,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,6,29,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,6,30,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,6,31,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,6,32,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,6,34,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,35,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,36,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,6,37,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,38,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,39,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,40,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,41,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,42,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,6,44,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,6,45,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,6,46,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,6,47,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,10,2,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,4,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,10,5,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,10,6,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,10,8,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,9,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,10,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,10,11,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,12,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,10,13,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,15,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,10,16,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,10,17,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,10,18,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,10,19,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,10,20,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,10,21,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,10,22,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,10,24,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,25,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,26,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,10,27,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,28,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,29,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,30,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,31,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,10,32,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,34,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,10,35,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,10,36,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,10,37,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,10,38,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,10,39,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,10,40,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,10,41,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,10,42,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,10,44,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,45,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,46,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,10,47,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,2,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,4,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,12,5,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,12,6,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,12,8,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,9,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,10,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,12,11,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,12,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,12,13,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,15,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,12,16,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,12,17,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,12,18,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,12,19,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,12,20,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,12,21,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,12,22,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,12,24,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,25,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,26,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,12,27,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,28,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,29,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,30,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,31,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,12,32,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,34,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,12,35,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,12,36,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,12,37,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,12,38,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,12,39,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,12,40,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,12,41,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,12,42,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,12,44,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,45,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,46,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,12,47,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,2,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,17,4,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,5,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,6,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,17,8,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,17,9,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,17,10,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,17,11,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,17,12,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,17,13,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,17,15,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,16,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,17,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,17,18,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,19,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,20,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,21,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,17,22,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,24,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,17,25,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,17,26,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,17,27,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,17,28,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,17,29,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,17,30,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,17,31,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,17,32,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,17,34,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,35,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,36,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,17,37,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,38,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,39,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,40,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,41,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,42,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,17,44,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,17,45,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,17,46,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,17,47,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,21,2,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,21,4,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,5,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,6,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,21,8,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,21,9,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,21,10,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,21,11,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,21,12,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,21,13,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,21,15,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,16,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,17,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,21,18,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,19,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,20,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,21,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,21,22,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,24,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,21,25,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,21,26,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,21,27,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,21,28,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,21,29,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,21,30,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,21,31,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,21,32,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,21,34,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,35,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,36,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,21,37,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,38,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,39,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,40,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,41,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,42,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,21,44,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,21,45,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,21,46,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,21,47,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,26,2,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,4,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,26,5,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,26,6,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,26,8,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,9,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,10,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,26,11,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,12,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,26,13,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,15,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,26,16,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,26,17,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,26,18,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,26,19,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,26,20,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,26,21,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,26,22,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,26,24,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,25,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,26,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,26,27,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,28,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,29,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,30,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,31,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,26,32,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,34,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,26,35,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,26,36,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,26,37,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,26,38,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,26,39,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,26,40,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,26,41,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,26,42,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,26,44,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,45,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,46,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,26,47,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,2,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,4,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,31,5,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,31,6,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,31,8,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,9,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,10,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,31,11,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,12,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,31,13,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,15,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,31,16,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,31,17,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,31,18,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,31,19,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,31,20,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,31,21,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,31,22,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,31,24,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,25,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,26,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,31,27,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,28,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,29,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,30,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,31,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,31,32,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,34,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,31,35,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,31,36,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,31,37,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,31,38,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,31,39,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,31,40,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,31,41,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,31,42,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,31,44,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,45,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,46,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,31,47,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,2,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,36,4,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,5,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,6,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,36,8,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,36,9,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,36,10,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,36,11,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,36,12,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,36,13,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,36,15,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,16,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,17,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,36,18,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,19,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,20,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,21,12,-1,11,96,True,sampled upper bounds,False
+H16,6,eq,36,22,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,24,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,36,25,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,36,26,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,36,27,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,36,28,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,36,29,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,36,30,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,36,31,6,-1,5,48,True,sampled upper bounds,False
+H16,6,eq,36,32,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,36,34,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,35,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,36,24,-1,23,96,True,sampled upper bounds,False
+H16,6,eq,36,37,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,38,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,39,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,40,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,41,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,42,8,-1,7,32,True,sampled upper bounds,False
+H16,6,eq,36,44,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,36,45,6,-1,5,48,False,sampled upper bounds,False
+H16,6,eq,36,46,12,-1,11,48,True,sampled upper bounds,False
+H16,6,eq,36,47,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,6,2,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,6,4,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,5,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,6,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,6,8,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,6,9,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,6,10,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,6,11,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,6,12,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,6,13,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,6,15,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,16,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,17,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,6,18,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,19,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,20,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,21,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,6,22,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,24,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,6,25,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,6,26,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,6,27,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,6,28,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,6,29,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,6,30,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,6,31,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,6,32,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,6,34,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,35,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,36,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,6,37,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,38,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,39,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,40,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,41,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,42,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,6,44,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,6,45,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,6,46,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,6,47,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,10,2,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,4,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,10,5,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,10,6,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,10,8,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,9,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,10,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,10,11,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,12,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,10,13,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,15,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,10,16,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,10,17,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,10,18,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,10,19,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,10,20,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,10,21,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,10,22,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,10,24,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,25,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,26,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,10,27,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,28,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,29,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,30,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,31,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,10,32,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,34,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,10,35,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,10,36,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,10,37,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,10,38,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,10,39,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,10,40,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,10,41,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,10,42,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,10,44,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,45,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,46,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,10,47,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,2,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,4,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,12,5,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,12,6,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,12,8,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,9,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,10,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,12,11,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,12,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,12,13,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,15,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,12,16,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,12,17,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,12,18,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,12,19,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,12,20,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,12,21,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,12,22,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,12,24,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,25,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,26,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,12,27,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,28,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,29,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,30,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,31,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,12,32,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,34,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,12,35,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,12,36,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,12,37,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,12,38,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,12,39,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,12,40,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,12,41,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,12,42,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,12,44,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,45,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,46,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,12,47,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,2,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,17,4,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,5,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,6,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,17,8,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,17,9,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,17,10,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,17,11,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,17,12,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,17,13,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,17,15,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,16,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,17,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,17,18,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,19,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,20,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,21,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,17,22,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,24,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,17,25,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,17,26,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,17,27,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,17,28,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,17,29,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,17,30,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,17,31,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,17,32,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,17,34,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,35,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,36,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,17,37,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,38,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,39,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,40,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,41,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,42,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,17,44,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,17,45,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,17,46,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,17,47,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,21,2,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,21,4,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,5,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,6,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,21,8,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,21,9,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,21,10,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,21,11,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,21,12,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,21,13,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,21,15,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,16,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,17,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,21,18,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,19,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,20,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,21,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,21,22,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,24,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,21,25,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,21,26,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,21,27,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,21,28,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,21,29,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,21,30,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,21,31,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,21,32,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,21,34,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,35,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,36,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,21,37,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,38,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,39,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,40,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,41,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,42,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,21,44,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,21,45,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,21,46,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,21,47,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,26,2,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,4,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,26,5,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,26,6,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,26,8,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,9,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,10,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,26,11,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,12,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,26,13,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,15,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,26,16,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,26,17,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,26,18,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,26,19,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,26,20,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,26,21,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,26,22,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,26,24,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,25,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,26,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,26,27,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,28,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,29,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,30,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,31,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,26,32,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,34,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,26,35,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,26,36,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,26,37,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,26,38,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,26,39,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,26,40,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,26,41,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,26,42,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,26,44,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,45,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,46,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,26,47,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,2,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,4,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,31,5,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,31,6,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,31,8,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,9,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,10,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,31,11,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,12,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,31,13,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,15,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,31,16,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,31,17,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,31,18,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,31,19,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,31,20,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,31,21,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,31,22,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,31,24,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,25,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,26,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,31,27,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,28,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,29,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,30,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,31,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,31,32,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,34,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,31,35,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,31,36,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,31,37,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,31,38,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,31,39,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,31,40,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,31,41,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,31,42,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,31,44,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,45,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,46,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,31,47,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,2,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,36,4,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,5,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,6,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,36,8,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,36,9,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,36,10,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,36,11,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,36,12,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,36,13,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,36,15,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,16,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,17,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,36,18,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,19,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,20,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,21,12,-1,11,96,True,sampled upper bounds,False
+H16,10,eq,36,22,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,24,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,36,25,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,36,26,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,36,27,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,36,28,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,36,29,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,36,30,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,36,31,6,-1,5,48,True,sampled upper bounds,False
+H16,10,eq,36,32,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,36,34,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,35,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,36,24,-1,23,96,True,sampled upper bounds,False
+H16,10,eq,36,37,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,38,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,39,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,40,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,41,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,42,8,-1,7,32,True,sampled upper bounds,False
+H16,10,eq,36,44,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,36,45,6,-1,5,48,False,sampled upper bounds,False
+H16,10,eq,36,46,12,-1,11,48,True,sampled upper bounds,False
+H16,10,eq,36,47,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,6,2,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,6,4,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,5,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,6,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,6,8,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,6,9,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,6,10,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,6,11,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,6,12,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,6,13,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,6,15,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,16,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,17,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,6,18,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,19,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,20,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,21,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,6,22,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,24,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,6,25,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,6,26,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,6,27,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,6,28,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,6,29,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,6,30,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,6,31,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,6,32,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,6,34,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,35,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,36,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,6,37,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,38,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,39,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,40,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,41,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,42,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,6,44,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,6,45,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,6,46,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,6,47,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,10,2,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,4,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,10,5,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,10,6,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,10,8,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,9,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,10,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,10,11,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,12,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,10,13,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,15,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,10,16,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,10,17,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,10,18,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,10,19,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,10,20,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,10,21,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,10,22,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,10,24,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,25,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,26,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,10,27,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,28,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,29,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,30,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,31,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,10,32,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,34,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,10,35,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,10,36,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,10,37,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,10,38,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,10,39,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,10,40,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,10,41,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,10,42,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,10,44,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,45,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,46,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,10,47,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,2,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,4,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,12,5,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,12,6,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,12,8,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,9,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,10,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,12,11,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,12,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,12,13,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,15,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,12,16,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,12,17,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,12,18,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,12,19,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,12,20,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,12,21,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,12,22,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,12,24,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,25,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,26,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,12,27,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,28,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,29,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,30,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,31,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,12,32,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,34,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,12,35,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,12,36,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,12,37,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,12,38,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,12,39,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,12,40,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,12,41,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,12,42,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,12,44,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,45,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,46,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,12,47,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,2,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,17,4,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,5,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,6,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,17,8,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,17,9,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,17,10,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,17,11,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,17,12,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,17,13,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,17,15,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,16,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,17,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,17,18,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,19,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,20,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,21,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,17,22,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,24,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,17,25,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,17,26,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,17,27,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,17,28,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,17,29,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,17,30,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,17,31,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,17,32,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,17,34,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,35,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,36,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,17,37,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,38,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,39,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,40,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,41,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,42,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,17,44,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,17,45,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,17,46,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,17,47,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,21,2,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,21,4,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,5,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,6,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,21,8,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,21,9,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,21,10,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,21,11,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,21,12,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,21,13,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,21,15,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,16,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,17,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,21,18,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,19,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,20,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,21,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,21,22,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,24,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,21,25,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,21,26,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,21,27,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,21,28,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,21,29,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,21,30,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,21,31,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,21,32,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,21,34,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,35,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,36,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,21,37,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,38,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,39,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,40,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,41,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,42,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,21,44,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,21,45,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,21,46,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,21,47,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,26,2,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,4,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,26,5,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,26,6,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,26,8,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,9,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,10,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,26,11,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,12,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,26,13,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,15,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,26,16,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,26,17,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,26,18,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,26,19,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,26,20,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,26,21,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,26,22,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,26,24,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,25,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,26,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,26,27,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,28,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,29,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,30,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,31,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,26,32,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,34,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,26,35,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,26,36,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,26,37,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,26,38,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,26,39,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,26,40,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,26,41,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,26,42,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,26,44,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,45,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,46,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,26,47,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,2,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,4,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,31,5,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,31,6,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,31,8,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,9,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,10,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,31,11,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,12,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,31,13,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,15,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,31,16,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,31,17,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,31,18,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,31,19,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,31,20,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,31,21,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,31,22,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,31,24,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,25,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,26,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,31,27,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,28,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,29,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,30,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,31,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,31,32,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,34,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,31,35,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,31,36,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,31,37,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,31,38,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,31,39,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,31,40,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,31,41,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,31,42,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,31,44,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,45,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,46,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,31,47,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,2,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,36,4,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,5,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,6,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,36,8,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,36,9,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,36,10,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,36,11,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,36,12,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,36,13,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,36,15,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,16,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,17,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,36,18,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,19,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,20,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,21,12,-1,11,96,True,sampled upper bounds,False
+H16,12,eq,36,22,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,24,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,36,25,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,36,26,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,36,27,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,36,28,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,36,29,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,36,30,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,36,31,6,-1,5,48,True,sampled upper bounds,False
+H16,12,eq,36,32,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,36,34,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,35,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,36,24,-1,23,96,True,sampled upper bounds,False
+H16,12,eq,36,37,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,38,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,39,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,40,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,41,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,42,8,-1,7,32,True,sampled upper bounds,False
+H16,12,eq,36,44,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,36,45,6,-1,5,48,False,sampled upper bounds,False
+H16,12,eq,36,46,12,-1,11,48,True,sampled upper bounds,False
+H16,12,eq,36,47,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,6,2,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,6,4,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,5,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,6,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,6,8,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,6,9,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,6,10,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,6,11,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,6,12,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,6,13,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,6,15,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,16,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,17,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,6,18,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,19,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,20,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,21,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,6,22,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,24,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,6,25,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,6,26,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,6,27,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,6,28,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,6,29,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,6,30,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,6,31,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,6,32,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,6,34,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,35,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,36,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,6,37,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,38,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,39,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,40,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,41,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,42,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,6,44,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,6,45,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,6,46,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,6,47,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,10,2,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,4,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,10,5,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,10,6,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,10,8,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,9,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,10,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,10,11,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,12,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,10,13,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,15,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,10,16,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,10,17,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,10,18,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,10,19,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,10,20,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,10,21,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,10,22,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,10,24,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,25,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,26,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,10,27,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,28,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,29,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,30,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,31,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,10,32,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,34,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,10,35,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,10,36,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,10,37,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,10,38,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,10,39,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,10,40,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,10,41,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,10,42,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,10,44,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,45,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,46,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,10,47,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,2,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,4,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,12,5,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,12,6,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,12,8,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,9,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,10,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,12,11,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,12,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,12,13,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,15,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,12,16,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,12,17,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,12,18,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,12,19,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,12,20,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,12,21,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,12,22,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,12,24,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,25,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,26,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,12,27,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,28,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,29,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,30,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,31,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,12,32,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,34,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,12,35,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,12,36,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,12,37,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,12,38,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,12,39,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,12,40,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,12,41,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,12,42,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,12,44,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,45,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,46,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,12,47,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,2,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,17,4,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,5,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,6,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,17,8,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,17,9,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,17,10,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,17,11,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,17,12,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,17,13,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,17,15,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,16,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,17,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,17,18,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,19,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,20,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,21,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,17,22,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,24,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,17,25,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,17,26,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,17,27,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,17,28,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,17,29,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,17,30,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,17,31,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,17,32,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,17,34,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,35,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,36,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,17,37,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,38,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,39,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,40,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,41,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,42,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,17,44,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,17,45,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,17,46,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,17,47,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,21,2,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,21,4,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,5,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,6,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,21,8,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,21,9,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,21,10,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,21,11,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,21,12,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,21,13,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,21,15,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,16,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,17,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,21,18,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,19,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,20,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,21,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,21,22,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,24,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,21,25,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,21,26,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,21,27,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,21,28,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,21,29,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,21,30,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,21,31,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,21,32,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,21,34,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,35,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,36,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,21,37,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,38,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,39,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,40,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,41,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,42,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,21,44,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,21,45,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,21,46,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,21,47,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,26,2,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,4,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,26,5,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,26,6,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,26,8,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,9,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,10,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,26,11,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,12,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,26,13,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,15,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,26,16,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,26,17,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,26,18,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,26,19,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,26,20,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,26,21,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,26,22,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,26,24,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,25,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,26,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,26,27,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,28,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,29,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,30,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,31,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,26,32,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,34,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,26,35,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,26,36,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,26,37,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,26,38,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,26,39,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,26,40,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,26,41,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,26,42,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,26,44,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,45,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,46,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,26,47,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,2,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,4,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,31,5,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,31,6,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,31,8,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,9,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,10,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,31,11,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,12,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,31,13,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,15,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,31,16,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,31,17,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,31,18,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,31,19,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,31,20,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,31,21,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,31,22,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,31,24,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,25,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,26,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,31,27,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,28,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,29,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,30,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,31,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,31,32,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,34,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,31,35,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,31,36,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,31,37,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,31,38,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,31,39,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,31,40,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,31,41,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,31,42,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,31,44,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,45,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,46,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,31,47,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,2,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,36,4,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,5,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,6,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,36,8,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,36,9,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,36,10,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,36,11,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,36,12,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,36,13,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,36,15,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,16,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,17,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,36,18,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,19,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,20,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,21,12,-1,11,96,True,sampled upper bounds,False
+H16,17,eq,36,22,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,24,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,36,25,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,36,26,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,36,27,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,36,28,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,36,29,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,36,30,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,36,31,6,-1,5,48,True,sampled upper bounds,False
+H16,17,eq,36,32,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,36,34,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,35,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,36,24,-1,23,96,True,sampled upper bounds,False
+H16,17,eq,36,37,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,38,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,39,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,40,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,41,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,42,8,-1,7,32,True,sampled upper bounds,False
+H16,17,eq,36,44,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,36,45,6,-1,5,48,False,sampled upper bounds,False
+H16,17,eq,36,46,12,-1,11,48,True,sampled upper bounds,False
+H16,17,eq,36,47,12,-1,11,48,True,sampled upper bounds,False

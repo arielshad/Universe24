@@ -1,0 +1,14 @@
+{
+  "P_exact_distribution": {
+    "12": 32,
+    "16": 32,
+    "24": 96,
+    "4": 32,
+    "48": 48,
+    "8": 128,
+    "96": 16
+  },
+  "all_equal_upper_bound": true,
+  "candidates": 384,
+  "min_P_exact": 4
+}

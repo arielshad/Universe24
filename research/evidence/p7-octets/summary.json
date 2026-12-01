@@ -1,0 +1,47 @@
+{
+  "Q8_0": {
+    "P_distribution": {
+      "192": 8,
+      "48": 32,
+      "64": 64,
+      "96": 40
+    },
+    "U_distribution": {
+      "12": 40,
+      "16": 32,
+      "24": 4,
+      "48": 4,
+      "6": 32,
+      "8": 32
+    },
+    "degree_admissible": 4,
+    "family_size": 1048576,
+    "min_P_upper": 48,
+    "open_o": 36,
+    "pass_A": 0,
+    "screened_candidates": 144,
+    "screened_gates": 4
+  },
+  "Q8_1": {
+    "P_distribution": {
+      "192": 8,
+      "48": 32,
+      "96": 40
+    },
+    "U_distribution": {
+      "12": 40,
+      "24": 4,
+      "48": 4,
+      "6": 32
+    },
+    "degree_admissible": 4,
+    "family_size": 1048576,
+    "min_P_upper": 48,
+    "open_o": 20,
+    "pass_A": 0,
+    "screened_candidates": 80,
+    "screened_gates": 4
+  },
+  "pass_A_list": [],
+  "positive_control_quartet_admissible": "32/32"
+}

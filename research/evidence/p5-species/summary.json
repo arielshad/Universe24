@@ -1,0 +1,18 @@
+{
+  "all_possible_passer_pairs_have_species": true,
+  "by_v": {
+    "False_": 160,
+    "True_000": 160,
+    "True_111": 64
+  },
+  "candidates": 384,
+  "consequence": "for every (h, o) with species and every P5 gate, the 8 values of lambda + t v are 8 non-interacting species of 6 channels per node on even lattices",
+  "current_law_has_this_form": false,
+  "oracle_checks": {
+    "10_13_1003": true,
+    "10_13_1110": true,
+    "10_13_3212": true
+  },
+  "possible_passer_pairs": 32,
+  "with_species": 224
+}

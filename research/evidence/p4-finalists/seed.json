@@ -1,0 +1,6 @@
+{
+  "selection": "post hoc: U=1 and all channels drift",
+  "stage_B": "7_000_000 + 100*h + o",
+  "stage_C_bounds": "7_100_000 + 100*h + o (+50 sublattice)",
+  "stage_C_response": "7_200_000 + 10_000*h + 1000*o + i, i=0..15"
+}

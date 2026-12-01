@@ -102,7 +102,7 @@ onsite turning expose the limits:
 
 | Preparation and window | Lower concentration | Higher concentration |
 | --- | --- | --- |
-| 16 sparse side-3 cubes, size 7, update 8 | 13 | 3 |
+| 16 sparse side-3 cubes, size 7, update 8 (unrepresentative; see C14) | 13 | 3 |
 | 16 denser side-2 cubes, size 5, integrated updates 1..30 | 5 | 11 |
 
 The detailed domains and equations are in [MODEL.md](docs/MODEL.md).
@@ -113,6 +113,16 @@ Scalar Q conservation does not establish momentum or stress-energy
 conservation; a natural free-carrier momentum proxy fails at a blocked
 collision. An isolated carrier takes one edge per update but follows a
 three-axis microscopic turning path. It is not yet a Maxwell photon.
+
+## Research programme and claims ledger
+
+[`research/`](research/) holds the pre-registered research questions, a
+numbered claims ledger ([`research/03-results.md`](research/03-results.md))
+and SHA256-manifested evidence for every claim. Two results there qualify the
+statements above: on 1,600 pre-registered held-out cases the capacity gate
+shows no dispersal advantage over free transport at any tested density (C13),
+and the law decouples exactly into two non-interacting 24-channel sectors on
+any lattice, and eight on even lattices (C16, C18). Gate sign-off is pending.
 
 ## The observer sees clicks
 

@@ -1,0 +1,106 @@
+{
+  "answer": "no translation-invariant vector charge; a staggered (sublattice) vector charge exists on even L",
+  "positive_control_proxy_is_vector": true,
+  "sublattice_k1": {
+    "classes": 8,
+    "component_sign_flip_under_unit_translation": {
+      "x": [
+        true,
+        false,
+        false
+      ],
+      "y": [
+        false,
+        true,
+        false
+      ],
+      "z": [
+        false,
+        false,
+        true
+      ]
+    },
+    "decomposition": {
+      "A1": "1",
+      "A2": "1",
+      "E": "0",
+      "T1": "1",
+      "T2": "1"
+    },
+    "spinor_dim": "0",
+    "staggered_vector_conserved_engine": true,
+    "staggered_vector_weights": [
+      [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "translation_invariant_dim": 2,
+    "vector_triples": 1,
+    "vector_triples_translation_invariant": 0
+  },
+  "sublattice_k3": {
+    "classes": 24,
+    "decomposition": {
+      "A1": "1",
+      "A2": "1",
+      "E": "2",
+      "T1": "3",
+      "T2": "3"
+    },
+    "spinor_dim": "0",
+    "translation_invariant_dim": 6,
+    "vector_triples": 3,
+    "vector_triples_translation_invariant": 0
+  },
+  "uniform_k1": {
+    "decomposition": {
+      "A1": "1",
+      "A2": "1",
+      "E": "0",
+      "T1": "0",
+      "T2": "0"
+    },
+    "dim": 2,
+    "spinor_dim": "0",
+    "vector_triples": 0
+  },
+  "uniform_k3": {
+    "decomposition": {
+      "A1": "1",
+      "A2": "1",
+      "E": "2",
+      "T1": "0",
+      "T2": "0"
+    },
+    "dim": 6,
+    "spinor_dim": "0",
+    "vector_triples": 0
+  }
+}

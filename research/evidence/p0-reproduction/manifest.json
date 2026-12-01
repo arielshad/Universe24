@@ -1,0 +1,19 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "claims.csv": "c3ac225695778fbe573ee5681efc7dc4987b47e2c6e6bbcffc6ef3796a80e0e1",
+    "command.txt": "dd389d7bf1910e51fc84ee753e5cdba6a2c58d9ed27cdbc5ee7a2bd27eb503c3",
+    "default_burst_trajectory.csv": "429965a5d8d04624879a5e76ed2a23ee19af8f469a17c4885ad3ae323fbfaead",
+    "dense_cases.csv": "37997fd04e29d7d0d5c4e9322ebbc448db7fee784393716e5ce1a54d4aeb9701",
+    "env.json": "4f3e6213f5142d5e6865111a02a7aa8bf8daaeb0fd2127cab2139568c07cd50c",
+    "seed.json": "3db72e98a0649c72ece9d040d7cf57a332732e3564ce57babef8b5b9c8a5a950",
+    "sparse_cases.csv": "f77c3cd36a0d82c81faa8a2c059e5eb37ba43104885e02622b9db03d7d89fe48",
+    "summary.json": "8d0a0718c9f40febbcf51d26e1009e4bb07f517393c533ecd2b746e710a3d8ee"
+  },
+  "results_digest": "a88a1fff1635a65eb0046eb3b4dd91909d619085d497437666a79a456379d99f",
+  "task": "T0.6"
+}

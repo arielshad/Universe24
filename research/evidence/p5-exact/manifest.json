@@ -1,0 +1,16 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "2853ed725b20f937f9f3ebf95f0e4f6f9bcf5c67c779d54d126b6b45fea0d12d",
+    "env.json": "bd073bfefac8bcbbf973ea5d1bdfc7f058476458713d98bd778da0586e783cf1",
+    "exact_P.csv": "ff7e35d8651d05cbaa19d6811fe667e4976af88d7b58e5ef4cf773149b4dcb4a",
+    "seed.json": "9fd18dcfdd033ccf2cbc6dbd13a08f95db6e7f8d676e3c320246ab35d321de16",
+    "summary.json": "9f4d9c830171819053710dd1589777ae5b182b6ffe2018c51d5d5653eeafa861"
+  },
+  "results_digest": "76b636603d2be0ab6413b7a818e24c4713acbf66a60323d8aba5e74ff168c504",
+  "task": "P5 exact P"
+}

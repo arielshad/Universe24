@@ -1,0 +1,17 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "bands.csv": "52ca0afc2b37b22e83760cbd2a909b8fa3112b3e1c6f61b0d293530ea2e12b8d",
+    "cases.csv": "32e2818b925743c28154de27e4002ec46c84df9f719e4062f6eb9b4db64517d1",
+    "command.txt": "e2d8b602f27085b9d639d650d0d64b948523b66990f4537d9f432820438b3225",
+    "env.json": "8d09960ed20e7cb24ccadbb05a530a21795044332ecc6f5690a6f9e4224b9954",
+    "seed.json": "201f16773a530628747c3af56732cdd2f391e6b84a7d8d03ccea265e79edc8e0",
+    "summary.json": "9424ca0c94ff6cec2ea871f051679f235418e3cc403fc3b70ab9d6863344061a"
+  },
+  "results_digest": "95179d360eae1c6083e963fd592ac8ba9b5e98c5bbf1365db58bd1fbd8db0886",
+  "task": "Loop 3 P1b"
+}

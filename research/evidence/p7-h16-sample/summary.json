@@ -1,0 +1,5 @@
+{
+  "admissible": 0,
+  "samples": 300,
+  "uniform_gates_admissible_control": true
+}

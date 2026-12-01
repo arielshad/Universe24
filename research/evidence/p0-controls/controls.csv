@@ -1,0 +1,19 @@
+control,expected,got,pass
+concentration single node = N,"{'num': 27, 'den': 1}","{'num': 27, 'den': 1}",True
+concentration uniform = 1,"{'num': 1, 'den': 1}","{'num': 1, 'den': 1}",True
+concentration translation invariant,"{'num': 27, 'den': 1}","{'num': 27, 'den': 1}",True
+A4 axes = 2/5,2/5,2/5,True
+A4 body diagonals = -4/15,-4/15,-4/15,True
+A4 face diagonals = -1/10,-1/10,-1/10,True
+Wilson 50/100 inconclusive,inconclusive,inconclusive,True
+Wilson 80/100 favours,favours dispersal,favours dispersal,True
+sign test 50/100 not significant,True,True,True
+sign test 80/100 significant,True,True,True
+rank method recovers planted dimension 2,2,2,True
+vector-triple space of 48 channels has dimension 3,3,3,True
+no constraints -> 3 vector triples,3,3,True
+"proxy R_g(1,1,1) is a vector",True,True,True
+Holm sign-test pipeline detects a planted 60% band among nulls,True,True,True
+Holm sign-test pipeline keeps planted null bands non-significant,True,True,True
+candidates.rank_mod_p recovers planted dimension 2,2,2,True
+screen constraint builder: current law U = 2,2,2,True

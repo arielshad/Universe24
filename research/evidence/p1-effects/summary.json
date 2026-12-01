@@ -1,0 +1,122 @@
+{
+  "any_band_significant_after_holm": false,
+  "bands": {
+    "1/2": {
+      "improved": 198,
+      "mean_D": 12.575,
+      "mean_D_ci95": [
+        -64.09784137678395,
+        89.24784137678395
+      ],
+      "median_D": 3.0,
+      "median_D_ci95": [
+        -62,
+        54
+      ],
+      "n": 400,
+      "sd_D": 782.3759324161628,
+      "se_D": 39.11879662080814,
+      "sign_test_p_holm4": 1.0,
+      "sign_test_p_ties_dropped": 0.9202613960724142,
+      "significant_after_holm": false,
+      "ties": 1,
+      "wilson95_ties_as_nonimprovement": [
+        0.44628448078239025,
+        0.5438106421609528
+      ],
+      "wilson_bonferroni8_ties_as_nonimprovement": [
+        0.4331185142552006,
+        0.5570350539538974
+      ],
+      "worse": 201
+    },
+    "1/4": {
+      "improved": 176,
+      "mean_D": 9.74,
+      "mean_D_ci95": [
+        -11.645824255973123,
+        31.12582425597312
+      ],
+      "median_D": 17.0,
+      "median_D_ci95": [
+        4,
+        34
+      ],
+      "n": 400,
+      "sd_D": 218.22269648952167,
+      "se_D": 10.911134824476083,
+      "sign_test_p_holm4": 0.08467545083050985,
+      "sign_test_p_ties_dropped": 0.021168862707627464,
+      "significant_after_holm": false,
+      "ties": 1,
+      "wilson95_ties_as_nonimprovement": [
+        0.39215426251525537,
+        0.4889872128048602
+      ],
+      "wilson_bonferroni8_ties_as_nonimprovement": [
+        0.3794009275660647,
+        0.5024418909431106
+      ],
+      "worse": 223
+    },
+    "1/8": {
+      "improved": 185,
+      "mean_D": -0.535,
+      "mean_D_ci95": [
+        -5.939455120822307,
+        4.869455120822307
+      ],
+      "median_D": 0.0,
+      "median_D_ci95": [
+        -2,
+        0
+      ],
+      "n": 400,
+      "sd_D": 55.147501232880686,
+      "se_D": 2.7573750616440345,
+      "sign_test_p_holm4": 0.5328055801418936,
+      "sign_test_p_ties_dropped": 0.1776018600472979,
+      "significant_after_holm": false,
+      "ties": 56,
+      "wilson95_ties_as_nonimprovement": [
+        0.41422725327343163,
+        0.5114861688016406
+      ],
+      "wilson_bonferroni8_ties_as_nonimprovement": [
+        0.4012863886618978,
+        0.5248653729063368
+      ],
+      "worse": 159
+    },
+    "3/4": {
+      "improved": 196,
+      "mean_D": -16.015,
+      "mean_D_ci95": [
+        -139.5326172632677,
+        107.5026172632677
+      ],
+      "median_D": 17.0,
+      "median_D_ci95": [
+        -108,
+        138
+      ],
+      "n": 400,
+      "sd_D": 1260.3838496251806,
+      "se_D": 63.019192481259026,
+      "sign_test_p_holm4": 1.0,
+      "sign_test_p_ties_dropped": 0.7639342970961116,
+      "significant_after_holm": false,
+      "ties": 1,
+      "wilson95_ties_as_nonimprovement": [
+        0.441339288394901,
+        0.5388509574917849
+      ],
+      "wilson_bonferroni8_ties_as_nonimprovement": [
+        0.42820445095507587,
+        0.55210268546312
+      ],
+      "worse": 203
+    }
+  },
+  "post_hoc": true
+}

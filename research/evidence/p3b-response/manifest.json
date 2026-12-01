@@ -1,0 +1,18 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "cells.csv": "645ecdcf20069100abe432b1aa8cadeffbd01813803a2346dc769e92d7fac519",
+    "command.txt": "91e1a092a3430a10d27c3f30731516cf9d934ba0a982ef10126b8602d9b5e6b7",
+    "env.json": "46e72de2dd437a6274a81309223c2a03ca9c213c77a3d7c5fe1cd05d384fe489",
+    "p3_regime_check.csv": "866d9a129e650d3a50b0f08da04a58cb1f309a54f3f6ad6ddac6279aa980da14",
+    "seed.json": "3352e19038d93870f1ad639acb40c093d749ba4b33d884da50bd94e6ade779d7",
+    "series.csv": "1f0227efc3d7a36dd77ec960c9d1dafc87a416e0becf648c277e090027b4dee9",
+    "summary.json": "18d56372da1c898c1582850b1bc7a9eda48e61b6fb21ea08d1dd084f25d95442"
+  },
+  "results_digest": "ab58382a1e147d113a359cf08ad05b7d53d79eb61c9d012c3ddc5fd084773761",
+  "task": "S1.3 / P3b"
+}

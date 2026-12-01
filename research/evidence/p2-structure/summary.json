@@ -1,0 +1,94 @@
+{
+  "S1_two_decoupled_sectors": {
+    "coset_totals_conserved_engine_L6": true,
+    "coset_trajectory_independent_of_other_coset_L7": true,
+    "edge_root_in_2T": true,
+    "onsite_in_2T": true,
+    "quartets_stay_in_coset": true,
+    "turn_in_2T": true,
+    "two_t_is_subgroup": true,
+    "two_t_order": 24
+  },
+  "S2_axis_counts_period_3": {
+    "counts": [
+      [
+        492,
+        457,
+        460,
+        503,
+        528,
+        493
+      ],
+      [
+        460,
+        492,
+        457,
+        528,
+        493,
+        503
+      ],
+      [
+        457,
+        460,
+        492,
+        493,
+        503,
+        528
+      ],
+      [
+        492,
+        457,
+        460,
+        503,
+        528,
+        493
+      ],
+      [
+        460,
+        492,
+        457,
+        528,
+        493,
+        503
+      ],
+      [
+        457,
+        460,
+        492,
+        493,
+        503,
+        528
+      ],
+      [
+        492,
+        457,
+        460,
+        503,
+        528,
+        493
+      ]
+    ],
+    "permuted_every_update_and_return_after_3": true
+  },
+  "S3_eight_parity_subsystems": {
+    "channels_per_node_per_class": [
+      6
+    ],
+    "class_counts_conserved_even_L6_engine": true,
+    "class_counts_conserved_odd_L9_bulk_engine": true,
+    "classes": 8,
+    "odd_L7_states_tested": 20,
+    "odd_L7_states_whose_class_counts_changed_via_seam": 20,
+    "slots_per_class_per_parity_cell": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  "implication": "the capacity gate couples only slots of the same class: on even L the law is 8 non-interacting 6-channel-per-node subsystems; on odd L they meet only at the seam"
+}

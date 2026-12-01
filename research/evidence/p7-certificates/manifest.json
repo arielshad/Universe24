@@ -1,0 +1,16 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "certificates.csv": "3bd6e5d013b06ab8b73c612d6e28b579c9f2a24263559d100bf26d8b92587781",
+    "command.txt": "8b4819af48cbefcb28432eaf5eb21c66101231bf5f7595ffbdf0b9ca5d1fa9e9",
+    "env.json": "c7951203ff4374bc724fd4f5911c2c62b4cadf5d9cf53f9dae988ecd456e03b2",
+    "seed.json": "eb0e5e6fbf622f875c0001457c1e79931148e861ce4e9df4b3d48da0ee49cdd8",
+    "summary.json": "5edc208e9a255576200971b8ac68ce810a29edac05c5c51da21c6a35a5968e10"
+  },
+  "results_digest": "77f903629be0842f1915caf3975e573e2c889ba2ec5fe4f8d8e7e5e7a44f76aa",
+  "task": "Loop 5 Stage 0"
+}

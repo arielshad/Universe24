@@ -1,0 +1,17 @@
+L,side,density,improved,worse,ties,wilson_lo,wilson_hi,decision
+7,2,1/2,51,49,0,0.4135,0.6058,inconclusive
+7,2,1/4,45,54,1,0.36,0.5525,inconclusive
+7,2,1/8,39,35,26,0.4148,0.6366,inconclusive
+7,2,3/4,45,55,0,0.3561,0.5476,inconclusive
+7,3,1/2,54,45,1,0.4475,0.64,inconclusive
+7,3,1/4,46,54,0,0.3656,0.5574,inconclusive
+7,3,1/8,58,40,2,0.4929,0.6839,inconclusive
+7,3,3/4,51,49,0,0.4135,0.6058,inconclusive
+9,2,1/2,47,53,0,0.3751,0.5671,inconclusive
+9,2,1/4,40,60,0,0.3094,0.498,hinders
+9,2,1/8,38,35,27,0.4078,0.6312,inconclusive
+9,2,3/4,53,46,1,0.4376,0.6304,inconclusive
+9,3,1/2,46,54,0,0.3656,0.5574,inconclusive
+9,3,1/4,45,55,0,0.3561,0.5476,inconclusive
+9,3,1/8,50,49,1,0.4082,0.6015,inconclusive
+9,3,3/4,47,53,0,0.3751,0.5671,inconclusive

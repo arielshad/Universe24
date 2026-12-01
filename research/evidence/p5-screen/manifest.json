@@ -1,0 +1,18 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "by_gate.csv": "4b296c616d1602dffc18f703b39417646d4ca28f6bb1c25478b2325f87e5964a",
+    "candidates.csv": "1ccad48795f2f472fb73a15b80a627807fe3008864e7738f5962589fb4160009",
+    "command.txt": "3cf2f04d587f2f1281dc15e8aa1d6fb53527edf4d862ca5c6e0faeb198ba4b9b",
+    "env.json": "33668cb24291fc0840ff63dcd40308d9223e77d1bd80102660588d995d8bb0ed",
+    "gates.csv": "baacb87c778ac065cb9ed21d394a1e5cf3142fa4bda2d3921ef7363fb8271168",
+    "seed.json": "377bf0577b39ab69b51b54dd2393517042101b9edf99c34735be16170f23f9c5",
+    "summary.json": "ef0f161c689ae331d88135853e2a3e69bfd4982594eb5b126c6d8a7fcc0005b2"
+  },
+  "results_digest": "4dcd3a370a2a41dc3d1159012c3057d61d763f54d5fb0ad3a02992233e60bfb8",
+  "task": "P5 Stage A"
+}

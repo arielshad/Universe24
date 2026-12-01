@@ -1,0 +1,16 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "candidates.csv": "38d7299652434bc7733ba6d472ef8e6f1ceb379bece5d3299fadfc249863f619",
+    "command.txt": "77fb25287850d8a5dbf122317d50000c1232596a461370905731d5f612f11ff7",
+    "env.json": "cd0917ff3ffa7cec27f56b931a938d72f814bc04433c472c6d371f2a47c5e5be",
+    "seed.json": "0cc5caa1fbe0329360171dfc56bf9308ee10c7d4445e8d0cce01032fa4e543ab",
+    "summary.json": "95ac8368d5b1536f8bc2bcff6c7873e595331e127a65ecf4cf7f1188b4ebe330"
+  },
+  "results_digest": "08c77ddc0f88c001682f8d740a2711d16124cbd84b3cf59218e017e9dd1db199",
+  "task": "P4 Stage A"
+}

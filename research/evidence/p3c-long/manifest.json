@@ -1,0 +1,16 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "d36e6233d219744cf44bce43a94e39f8b4a450b83ba59bdd45a59906bda399f4",
+    "env.json": "cd5bf15c8f3af5fcdace895520c5bb393a3f0f7a143451463fcd4f3e0533360a",
+    "seed.json": "8aa7a829ca61c400eebcdf9b7907d30ac3f5c373aa9ad33147de6835dc7d2557",
+    "series.csv": "ca3ec74d8b8ea829036eb2ad9b8ffba853855f0e76f1755380a4cc104c5fe238",
+    "summary.json": "9b8cb56af502827b99a936b1b1edb283ee8c41529ed4c7532a17f2eaeb6dae23"
+  },
+  "results_digest": "e0c297153815fddfc1f9925a19dbb00698628060f6e9beed4392362528ea72f9",
+  "task": "Loop 3 P3c"
+}

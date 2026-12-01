@@ -1,0 +1,16 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "ba8b30a33f829e7ecc1cc264200537d50d9f20a166d115543ad64f4ac9d6033c",
+    "env.json": "7da9342cb5a506e09623f586088cc9ec802f4c19f8c3eb71167994551ccd7359",
+    "seed.json": "69b2bb2b6a8bb55defb1358ff0f79489691649c79127eef4e5f4b9405056fc4d",
+    "series.csv": "259c37a504c8f66766c3359ccafbdb54432b6cdb3e89b09bfe5f161bfe60917f",
+    "summary.json": "cbb565d8226f49fd0171a6cb3491dfb526ccf27bc355fbe7133833cd9318663b"
+  },
+  "results_digest": "da34c34a0f31084e478eb247f9053bf9665d9b85139b4b34eba1612ddf0254ff",
+  "task": "Loop 4"
+}

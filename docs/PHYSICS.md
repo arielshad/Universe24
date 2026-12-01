@@ -14,6 +14,8 @@ results from a different law cannot be combined as one physical universe.
 | Positive reversible evolution | Proved for arbitrary complete Boolean occupation with the declared inverse history and positive carries |
 | Conserved local account | Scalar Q and exact signed edge-current continuity |
 | Global computational load balancing | No guarantee; matched finite controls include improvements and failures |
+| Independent subsystems | The 48 channels split into two non-interacting 24-channel cosets of 2T on any lattice, and eight subsystems (6 channels per node each) on even lattices; `research/03-results.md` C16, C18 |
+| Conserved vector account | No translation-invariant linear vector charge; one staggered vector charge on even lattices (C15, C22) |
 | Vacuum propagation | One graph edge per update, with a repeating three-axis path |
 | Maxwell light, Lorentz invariance and physical momentum | Unestablished; the natural coarse momentum proxy fails at a capacity collision |
 | Evolving common geometric length/metric | Unestablished; local holding is not a measured geometric edge length |

@@ -1,0 +1,5 @@
+density,better,worse,ties,p,p_holm4,decision
+1/8,145,169,86,0.19421859406572678,0.7768743762629071,no effect detected
+1/4,201,194,5,0.7627781189518698,1.0,no effect detected
+1/2,200,200,0,1.0,1.0,no effect detected
+3/4,199,201,0,0.9601306980362071,1.0,no effect detected

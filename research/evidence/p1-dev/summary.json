@@ -1,0 +1,339 @@
+{
+  "all_integrity_checks_passed": true,
+  "analysed": false,
+  "cases": 160,
+  "density_bands": {
+    "1/2": {
+      "decision": "inconclusive",
+      "fraction": 0.5,
+      "improved": 20,
+      "mean_blocked": 313.425,
+      "n": 40,
+      "snapshot_improved": 23,
+      "ties": 0,
+      "wilson95": [
+        0.352,
+        0.648
+      ]
+    },
+    "1/4": {
+      "decision": "inconclusive",
+      "fraction": 0.425,
+      "improved": 17,
+      "mean_blocked": 56.1,
+      "n": 40,
+      "snapshot_improved": 11,
+      "ties": 0,
+      "wilson95": [
+        0.2851,
+        0.578
+      ]
+    },
+    "1/8": {
+      "decision": "inconclusive",
+      "fraction": 0.475,
+      "improved": 19,
+      "mean_blocked": 8.45,
+      "n": 40,
+      "snapshot_improved": 8,
+      "ties": 4,
+      "wilson95": [
+        0.3294,
+        0.625
+      ]
+    },
+    "3/4": {
+      "decision": "inconclusive",
+      "fraction": 0.575,
+      "improved": 23,
+      "mean_blocked": 535.125,
+      "n": 40,
+      "snapshot_improved": 21,
+      "ties": 0,
+      "wilson95": [
+        0.422,
+        0.7149
+      ]
+    }
+  },
+  "per_cell": {
+    "0": {
+      "L": 7,
+      "decision": "inconclusive",
+      "density": "1/8",
+      "fraction": 0.5,
+      "improved": 5,
+      "mean_blocked": 2.1,
+      "n": 10,
+      "side": 2,
+      "snapshot_improved": 0,
+      "ties": 1,
+      "wilson95": [
+        0.2366,
+        0.7634
+      ]
+    },
+    "1": {
+      "L": 7,
+      "decision": "inconclusive",
+      "density": "1/4",
+      "fraction": 0.6,
+      "improved": 6,
+      "mean_blocked": 16.1,
+      "n": 10,
+      "side": 2,
+      "snapshot_improved": 1,
+      "ties": 0,
+      "wilson95": [
+        0.3127,
+        0.8318
+      ]
+    },
+    "10": {
+      "L": 9,
+      "decision": "inconclusive",
+      "density": "1/2",
+      "fraction": 0.4,
+      "improved": 4,
+      "mean_blocked": 88.2,
+      "n": 10,
+      "side": 2,
+      "snapshot_improved": 6,
+      "ties": 0,
+      "wilson95": [
+        0.1682,
+        0.6873
+      ]
+    },
+    "11": {
+      "L": 9,
+      "decision": "inconclusive",
+      "density": "3/4",
+      "fraction": 0.7,
+      "improved": 7,
+      "mean_blocked": 140.0,
+      "n": 10,
+      "side": 2,
+      "snapshot_improved": 6,
+      "ties": 0,
+      "wilson95": [
+        0.3968,
+        0.8922
+      ]
+    },
+    "12": {
+      "L": 9,
+      "decision": "inconclusive",
+      "density": "1/8",
+      "fraction": 0.3,
+      "improved": 3,
+      "mean_blocked": 15.2,
+      "n": 10,
+      "side": 3,
+      "snapshot_improved": 0,
+      "ties": 1,
+      "wilson95": [
+        0.1078,
+        0.6032
+      ]
+    },
+    "13": {
+      "L": 9,
+      "decision": "inconclusive",
+      "density": "1/4",
+      "fraction": 0.5,
+      "improved": 5,
+      "mean_blocked": 93.8,
+      "n": 10,
+      "side": 3,
+      "snapshot_improved": 6,
+      "ties": 0,
+      "wilson95": [
+        0.2366,
+        0.7634
+      ]
+    },
+    "14": {
+      "L": 9,
+      "decision": "inconclusive",
+      "density": "1/2",
+      "fraction": 0.5,
+      "improved": 5,
+      "mean_blocked": 522.2,
+      "n": 10,
+      "side": 3,
+      "snapshot_improved": 3,
+      "ties": 0,
+      "wilson95": [
+        0.2366,
+        0.7634
+      ]
+    },
+    "15": {
+      "L": 9,
+      "decision": "inconclusive",
+      "density": "3/4",
+      "fraction": 0.4,
+      "improved": 4,
+      "mean_blocked": 895.0,
+      "n": 10,
+      "side": 3,
+      "snapshot_improved": 4,
+      "ties": 0,
+      "wilson95": [
+        0.1682,
+        0.6873
+      ]
+    },
+    "2": {
+      "L": 7,
+      "decision": "inconclusive",
+      "density": "1/2",
+      "fraction": 0.6,
+      "improved": 6,
+      "mean_blocked": 85.5,
+      "n": 10,
+      "side": 2,
+      "snapshot_improved": 7,
+      "ties": 0,
+      "wilson95": [
+        0.3127,
+        0.8318
+      ]
+    },
+    "3": {
+      "L": 7,
+      "decision": "inconclusive",
+      "density": "3/4",
+      "fraction": 0.6,
+      "improved": 6,
+      "mean_blocked": 136.9,
+      "n": 10,
+      "side": 2,
+      "snapshot_improved": 3,
+      "ties": 0,
+      "wilson95": [
+        0.3127,
+        0.8318
+      ]
+    },
+    "4": {
+      "L": 7,
+      "decision": "inconclusive",
+      "density": "1/8",
+      "fraction": 0.6,
+      "improved": 6,
+      "mean_blocked": 14.3,
+      "n": 10,
+      "side": 3,
+      "snapshot_improved": 6,
+      "ties": 0,
+      "wilson95": [
+        0.3127,
+        0.8318
+      ]
+    },
+    "5": {
+      "L": 7,
+      "decision": "inconclusive",
+      "density": "1/4",
+      "fraction": 0.4,
+      "improved": 4,
+      "mean_blocked": 98.0,
+      "n": 10,
+      "side": 3,
+      "snapshot_improved": 4,
+      "ties": 0,
+      "wilson95": [
+        0.1682,
+        0.6873
+      ]
+    },
+    "6": {
+      "L": 7,
+      "decision": "inconclusive",
+      "density": "1/2",
+      "fraction": 0.5,
+      "improved": 5,
+      "mean_blocked": 557.8,
+      "n": 10,
+      "side": 3,
+      "snapshot_improved": 7,
+      "ties": 0,
+      "wilson95": [
+        0.2366,
+        0.7634
+      ]
+    },
+    "7": {
+      "L": 7,
+      "decision": "inconclusive",
+      "density": "3/4",
+      "fraction": 0.6,
+      "improved": 6,
+      "mean_blocked": 968.6,
+      "n": 10,
+      "side": 3,
+      "snapshot_improved": 8,
+      "ties": 0,
+      "wilson95": [
+        0.3127,
+        0.8318
+      ]
+    },
+    "8": {
+      "L": 9,
+      "decision": "inconclusive",
+      "density": "1/8",
+      "fraction": 0.5,
+      "improved": 5,
+      "mean_blocked": 2.2,
+      "n": 10,
+      "side": 2,
+      "snapshot_improved": 2,
+      "ties": 2,
+      "wilson95": [
+        0.2366,
+        0.7634
+      ]
+    },
+    "9": {
+      "L": 9,
+      "decision": "inconclusive",
+      "density": "1/4",
+      "fraction": 0.2,
+      "improved": 2,
+      "mean_blocked": 16.5,
+      "n": 10,
+      "side": 2,
+      "snapshot_improved": 0,
+      "ties": 0,
+      "wilson95": [
+        0.0567,
+        0.5098
+      ]
+    }
+  },
+  "prediction_scored": {
+    "1/2": {
+      "correct": false,
+      "observed": "inconclusive",
+      "predicted": "hinders dispersal"
+    },
+    "1/4": {
+      "correct": false,
+      "observed": "inconclusive",
+      "predicted": "favours dispersal"
+    },
+    "1/8": {
+      "correct": false,
+      "observed": "inconclusive",
+      "predicted": "favours dispersal"
+    },
+    "3/4": {
+      "correct": false,
+      "observed": "inconclusive",
+      "predicted": "hinders dispersal"
+    }
+  }
+}

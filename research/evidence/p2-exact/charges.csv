@@ -1,0 +1,13 @@
+family,k,lower_bound_dim,sampled_upper_bound_dim,exact,verified_on_lattice,vector_rep_multiplicity
+uniform,1,2,2,True,True,0
+uniform,2,2,2,True,True,0
+uniform,3,6,6,True,True,0
+uniform,4,2,2,True,True,0
+uniform,5,2,2,True,True,0
+uniform,6,6,6,True,True,0
+sublattice,1,8,8,True,True,
+sublattice,2,8,8,True,True,
+sublattice,3,24,24,True,True,
+sublattice,4,8,8,True,True,
+sublattice,5,8,8,True,True,
+sublattice,6,24,24,True,True,
