@@ -21,7 +21,7 @@ theorem gate_right_inverse : ∀ w : Fin 16, gate (gateInv w.val) = w.val := by 
 /-- The gate conserves occupation (scalar Q) on every word. -/
 theorem gate_conserves : ∀ w : Fin 16, pop4 (gate w.val) = pop4 w.val := by decide
 
-/-- Three-occupied words are held; every other word moves. -/
+/-- Three-occupied words are held (the gate's capacity rule). -/
 theorem gate_holds_three : ∀ w : Fin 16, pop4 w.val = 3 → gate w.val = w.val := by decide
 
 end Universe24

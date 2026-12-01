@@ -7,7 +7,13 @@ statement checked by the kernel with `decide`.
 | File | Statements |
 | --- | --- |
 | `Universe24/Gate.lean` | the edge gate is a bijection of the 16 quartet words, conserves occupation, holds three-occupied words |
-| `Universe24/Decoupling.lean` | 2T is a 24-element subgroup containing the edge root and the onsite element; right multiplication by either preserves 2T-membership, so the law is two non-interacting 24-channel systems (ledger C16) |
+| `Universe24/Decoupling.lean` | over the exported multiplication table: the 24 marked elements are closed under the product and contain the edge root and the onsite element, and right multiplication by either preserves membership |
+
+Scope (critique L6.13): the theorems are about the exported tables. They do
+not prove that the table is a group, and they do not formalise the update
+rule; the step from "membership is preserved by h and o" to "the law is two
+non-interacting 24-channel systems" (ledger C16) is the argument in
+`research/p2/results.md`, not a Lean theorem yet.
 
 **Status: not yet checked.** Installing a Lean toolchain (leanprover/lean4:v4.15.0) was
 refused by the session's permission policy. To check:

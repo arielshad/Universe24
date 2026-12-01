@@ -64,7 +64,7 @@ theorem gate_right_inverse : ∀ w : Fin 16, gate (gateInv w.val) = w.val := by 
 /-- The gate conserves occupation (scalar Q) on every word. -/
 theorem gate_conserves : ∀ w : Fin 16, pop4 (gate w.val) = pop4 w.val := by decide
 
-/-- Three-occupied words are held; every other word moves. -/
+/-- Three-occupied words are held (the gate's capacity rule). -/
 theorem gate_holds_three : ∀ w : Fin 16, pop4 w.val = 3 → gate w.val = w.val := by decide
 
 end Universe24
@@ -124,7 +124,13 @@ statement checked by the kernel with `decide`.
 | File | Statements |
 | --- | --- |
 | `Universe24/Gate.lean` | the edge gate is a bijection of the 16 quartet words, conserves occupation, holds three-occupied words |
-| `Universe24/Decoupling.lean` | 2T is a 24-element subgroup containing the edge root and the onsite element; right multiplication by either preserves 2T-membership, so the law is two non-interacting 24-channel systems (ledger C16) |
+| `Universe24/Decoupling.lean` | over the exported multiplication table: the 24 marked elements are closed under the product and contain the edge root and the onsite element, and right multiplication by either preserves membership |
+
+Scope (critique L6.13): the theorems are about the exported tables. They do
+not prove that the table is a group, and they do not formalise the update
+rule; the step from "membership is preserved by h and o" to "the law is two
+non-interacting 24-channel systems" (ledger C16) is the argument in
+`research/p2/results.md`, not a Lean theorem yet.
 
 **Status: not yet checked.** Installing a Lean toolchain ({TOOLCHAIN}) was
 refused by the session's permission policy. To check:

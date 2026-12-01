@@ -19,7 +19,7 @@
 | 1 (P4) | Can a different edge root / onsite element couple the law? | No: the best candidates conserve no coset count but are still 8 non-interacting species; momentum only with spurious charges | D1–D5, D10 |
 | 2 (P5) | Can a different edge gate remove the parity subsystems? | No: 0/24,576, exact. Twisted-parity certificate for the best candidates; conjecture C-P5; next family to test: face-edge gates on up to 16 slots | D6–D8, D10 |
 | 3 | Close the S2 backlog | P1b: no effect on even L; P3c: response grows more anisotropic, law's advantage shrinks tenfold; bounds L-independent; 17/17 controls incl. planted effects; RQ0 audit 159 statements, 0 mismatches; P0 now 26 claims; CI verifies evidence | C24, C25, C15 |
-| 6 | Can onsite scattering across orientations couple the law? | No: 0/49,152; the orientation turn a² lies in 2T, so the 2T sectors survive (min U = 2) | D14 |
+| 6 | Can onsite scattering across orientations couple the law? | No, by construction: min U equals [2O : ⟨a², t·o⁻¹⟩] ≥ 2 for every (t, o); 0/49,152 | D14 |
 | 5 | Can gates on larger face-edge blocks (8 or 16 slots) break the species? | Not in the two families searched (0 of ~3,100 candidates). Interacting degree-3 gates exist (Fredkin-type) but never cross twisted-parity classes | D11–D13 |
 | 4 | Is the coupled candidates' isotropy advantage also transient? | Yes: same convergence to body-diagonal; only a marginal, shrinking advantage over the current law | D9 |
 
@@ -66,12 +66,13 @@
 
 ## After loop 5 — open next steps
 
-1. **Species-crossing gates.** Done in loop 6 (D14): crossing orientations
-   along a² cannot couple the 2T sectors because a² ∈ 2T. The remaining
-   route is an onsite exchange by a, the 90° turn about the face axis (outside
-   2T): degree-≤3 gates on the 8-channel onsite face block K. The CP-SAT
-   script covers this once its block group is set to K and a solver can be
-   installed.
+1. **The open obstacle is the twisted-parity species (D10), not the 2T split**
+   (loop 1 already coupled the sectors). Loop 6 showed onsite quartet gates
+   along a² cannot help (D14). Unsearched families under rule 4: onsite blocks
+   mixing channels of different frames at one node, edge blocks J not inside
+   the face-edge group H, and the exhaustive octet and onsite-face searches
+   pre-registered in `loop7/preregistration.md` (blocked on installing a
+   solver).
 2. **Exhaustive octet search** with an integer-programming or SAT solver.
    Blocked: installing a solver (and Lean) was refused by the session's
    permission policy. Owner action: allow `pip install` of a solver, or

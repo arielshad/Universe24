@@ -9,9 +9,12 @@
 
 ## Answer to RQ7
 
-**No.** 0 of 49,152 candidates pass. No candidate even conserves Q alone:
-the minimum number of conserved uniform linear charges is 2, and every
-candidate keeps at least 8 parity charges.
+**No, and it could not have been yes.** 0 of 49,152 candidates pass. No
+candidate conserves Q alone: for every (t, o) the minimum number of conserved
+uniform charges over the 128 gates equals the group index
+[2O : ⟨a², t·o⁻¹⟩] ∈ {2, 3, 6, 12} (`p8-index`, critique L6.5). The parity
+counts in the table are GF(p) upper bounds (minimum 8); they were not
+computed exactly (L6.6).
 
 | Measure | Result |
 | --- | --- |
@@ -19,39 +22,41 @@ candidate keeps at least 8 parity charges.
 | Gate-independent species certificates (t, o) | 160 of 384 |
 | Pass A | 0 |
 | Minimum U (uniform charges) | 2 |
-| Minimum P (parity charges, GF(p) bound) | 8 |
+| Minimum P (parity charges, GF(p) upper bound; not exact) | 8 |
 | Candidates with M ≥ 1 (a conserved vector) | 18,432, all with S ≥ 2 |
 
-## Why it fails: the crossing turn lies in 2T
+## Why it fails: a conserved coset structure (critique L6.5)
 
-The onsite turn that mixes orientations, a² (the 180° turn about a channel's
-own face axis), is an element of 2T. Onsite scattering along it therefore
-never moves a carrier between the two 2T cosets:
-
-- if the crossing element t and the relabelling o are both in 2T, or both
-  outside it, the coset split survives as a conserved charge (U = 2);
-- if exactly one is outside, the cosets swap every update, and the screen
-  finds at least one further charge (U ≥ 3).
-
-So mixing orientations within a face cannot couple the two sectors. The
-crossing of twisted-parity classes that this loop aimed for happens only
-inside a 2T sector.
+In one update a carrier's channel moves only by an element of ⟨a²⟩ (onsite
+gate), then by t (crossing), then by o⁻¹ (relabelling), and the gate only
+exchanges contents inside onsite quartets c⟨a²⟩. So with S = ⟨a², t·o⁻¹⟩,
+every left coset c·S keeps its total occupation, and U ≥ [2O : S] for every
+gate. The index is at least 2 for every (t, o), and the minimum U over the
+128 gates equals it in all 384 cases (`p8-index`). Pass A was therefore
+impossible by construction; the screen confirms it rather than discovering
+it. (An earlier draft explained only the case where t and o have the same 2T
+parity, and stated "U = 2" for all of them, which is false: 12,544 of those
+24,576 candidates have U > 2; L6.4.)
 
 ## Predictions scored
 
 - "At least one candidate passes A": wrong.
 - "None has M ≥ 1 together with S = 0": right.
 
-## What this leaves
+## What this leaves (corrected, critique L6.1)
 
-Every family screened so far (loops 1, 2, 5, 6; about 77,000 candidate
-laws) stays decoupled. Coupling the 2T sectors needs a scattering step that
-moves a carrier by an element *outside* 2T. Within one face at one node the
-only such moves are by odd powers of a, the 90° turn about the face axis:
-u ↔ u·a links the two onsite quartets of a face and changes the 2T coset.
-The octet blocks of loop 5 do not contain a (Q8 ∩ K = ⟨a²⟩); the full onsite
-face block K (8 channels, cyclic group of order 8) and the 16-slot edge
-block do. The next exact search is therefore over degree-≤3, count-preserving,
-K-equivariant onsite face gates (8 variables), composed with a crossing
-shift. `p9_octet_cpsat.py` needs only its block group changed to K; it is
-ready apart from installing the solver.
+An earlier draft said the only remaining coupling move was the onsite 90°
+turn a. That was a wrong diagnosis. The two 2T sectors were already coupled
+in loop 1 (32 candidates with U = 1, edge roots outside 2T). What no searched
+family removes is the **twisted-parity species** (D10). Families not yet
+searched under AGENTS.md rule 4 include onsite blocks that mix channels of
+different frames at one node (any element of 2O, not only K) and edge blocks
+J that are not subgroups of the face-edge group H.
+
+## Disclosures
+
+- The git history shows an earlier run of this screen before the 2T grouping
+  was added to the aggregate; it was never committed and gave the same counts.
+- The pre-registered control "every gate's oracle step is bijective and
+  count-preserving on random states" was run only for the 12 control
+  candidates, not for every gate.
