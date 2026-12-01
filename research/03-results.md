@@ -59,6 +59,7 @@ Reproduce any evidence directory with its `command.txt`, then check it with
 | D11 | Larger face-edge blocks (octets, 16 slots) admit a species certificate for only some onsite turns, so they could in principle break the species | `p7-certificates` | certificates: Q8 12/48 and 28/48, H 8/48; quartet control 224 reproduced | exact (GF(2)) |
 | D12 | In the weight-indexed right-multiplier family, no interacting octet gate meets degree ≤ 3; only plain transport does (16-slot: a 300-gate sample, no power) | `p7-octets`, `p7-h16-sample` | octets: 4 of 1,048,576 per Q8, all uniform | exhaustive (octets only) |
 | D13 | Interacting degree-3 gates on larger blocks exist (Fredkin-type: 12 + 12 octet, 56 sixteen-slot), but none of the 2,912 candidates passes; they add conserved charges (U ≥ 6, P ≥ 32) because the exchange never crosses twisted-parity classes | `p7-fredkin` | 80/80 gates admissible; 0 pass | exhaustive per gate; exact U (octets), sampled bounds (H) |
+| D14 | Species-crossing gates (onsite scattering along the 180° face-axis turn a², then a crossing shift and relabelling) never couple the 2T sectors: 0 of 49,152 pass; minimum U = 2 | `p8-crossing` | a² ∈ 2T; U = 2 when t, o are both in or both outside 2T, U ≥ 3 otherwise; P ≥ 8 | exact algebra |
 
 ## Superseded claims (earlier laws; not valid for the current tensor)
 

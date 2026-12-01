@@ -1,0 +1,19 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "aggregate.csv": "675650766aacf7ee4db6c471e016b6e9d51b198ab4d475920f28e0fe534e9939",
+    "certificates.csv": "1c667c4e1701268cbc83aa8ac7552a3f0384cc26f1ae2de7d92eb6aab793ccf6",
+    "command.txt": "36a16755a37c37fd20f49688c970c80f3b19a93e649bd70004b3db29b3b0b3a7",
+    "controls.csv": "498b0a93ebcb531a6887a9024b8982e3f2e26cad066389a4ee9c22ff488d14e7",
+    "env.json": "bf9f6ea02dcd559291a9d30cc340ec81fa4532161c4c212693bb1c4371dbf44a",
+    "low_U_candidates.csv": "ebb997638ea279fca2bc8b5782fb199dfbf172841e402c2a19984c26295140da",
+    "seed.json": "70970a0eface4bad306f328af7cba6e1c6236ed44067bd0d7fc4adb1ea4b3709",
+    "summary.json": "e98c050a6fc32515a346c900e054e5cda3cb9dcb1571dfc9bba798d8ecea5a39"
+  },
+  "results_digest": "d41286d03bd9cb3196651e0a4f6a136098899adcb8456a16540c1d0f64dc2811",
+  "task": "Loop 6 Stage A"
+}

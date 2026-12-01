@@ -1,0 +1,27 @@
+{
+  "M_ge_1": 18432,
+  "M_ge_1_with_S0": 0,
+  "P_exact_distribution_U1_drifting": {},
+  "U1_drifting": 0,
+  "U_distribution": {
+    "10": 256,
+    "12": 7648,
+    "16": 256,
+    "2": 12032,
+    "24": 480,
+    "3": 12288,
+    "36": 32,
+    "48": 32,
+    "6": 12288,
+    "8": 3840
+  },
+  "a2_in_2T": true,
+  "candidates": 49152,
+  "certificates": 160,
+  "controls_ok": true,
+  "full_table": "runs/p8-crossing/screen.csv (regenerate with command.txt)",
+  "full_table_sha256": "3a25fe20566b92fe13e031b0782a198a9a179c4bbc40e0f0e49711ac768d1871",
+  "min_U": 2,
+  "pass_A": 0,
+  "pass_A_list": []
+}

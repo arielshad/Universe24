@@ -1,0 +1,13 @@
+spec,t,o,s,U,M,S,P_upper,P_exact,drift,pass_A,sampled_U,sampled_P,match
+0013,26,12,14,12,1,8,48,,True,False,12,48,True
+3101,36,27,2,3,0,2,12,,False,False,3,12,True
+3203,21,35,4,2,0,1,8,,True,False,2,8,True
+3101,10,14,26,6,0,5,48,,False,False,6,48,True
+3100,17,46,29,3,0,2,12,,True,False,3,12,True
+3110,12,15,9,3,0,2,12,,True,False,3,12,True
+1113,21,47,9,12,1,8,48,,True,False,12,48,True
+3301,12,31,0,12,1,8,48,,True,False,12,48,True
+3213,26,19,47,6,1,2,48,,False,False,6,48,True
+0002,21,32,45,6,1,2,48,,False,False,6,48,True
+0313,36,17,3,12,1,8,48,,True,False,12,48,True
+2203,10,36,1,6,1,2,48,,True,False,6,48,True
