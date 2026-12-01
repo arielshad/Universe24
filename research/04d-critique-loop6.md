@@ -357,3 +357,21 @@ normal Q8. A future family outside H should re-check this.
 | L6.11 | S3 | `preregistration.md` l.69–70 | Disclose or run | Deviation line, or bijectivity check for all 128 specs |
 | L6.12 | S3 | `results.md` l.10–12; `approvals.md`; `05` loop log | Provenance note; record approval; scope RQ7; order the log | Present in the files |
 | L6.13 | S3 | `results.md` (P floor) | Explain the P = 8 floor without a certificate | Explanation or an explicit "unexplained" note |
+
+---
+
+## Closure log (orchestrator response)
+
+| Threat | Action | Evidence | Status |
+| --- | --- | --- | --- |
+| L6.1 | Diagnosis corrected: the open obstacle is the twisted-parity species; loop 1 already coupled the 2T sectors. "Only remaining move is a" withdrawn; unsearched families listed | `loop6/results.md`, `05` | closed |
+| L6.2 | `p9_octet_cpsat.py` branches to the onsite family before creating any evidence directory | commit "Critique L6: ..." | closed |
+| L6.3 | Both solver searches pre-registered before any run | `loop7/preregistration.md` | closed |
+| L6.4 | D14 no longer claims "U = 2" for whole parity classes | ledger D14 | closed |
+| L6.5 | Index explanation adopted and verified: min U = [2O : ⟨a², t·o⁻¹⟩] for all 384 (t, o); loop 6 could not pass by construction | `experiments/p8_index.py`, `evidence/p8-index/` | closed |
+| L6.6 | Parity counts labelled GF(p) upper bounds, not exact minima | `loop6/results.md`, D14 | closed |
+| Solver cap | Capped or unfinished enumeration now fails with no evidence written | `p9_octet_cpsat.py` | closed |
+| Equivariance check | Now tests every element of the block group; a planted non-equivariant gate is detected. `p7-fredkin` rerun reproduces its digest exactly | `p7_fredkin.py`, `evidence/p7-fredkin/` | closed |
+| Lean scope | README states the theorems are about the exported tables, not the group axioms or the update rule; false docstring fixed | `research/lean/` | closed |
+| Disclosures | Earlier uncommitted run and partial bijectivity control disclosed; owner approval recorded | `loop6/results.md`, `approvals.md` | closed |
+| Remaining S2/S3 | Recorded | `05` | recorded |
