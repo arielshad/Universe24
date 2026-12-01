@@ -57,7 +57,14 @@ candidates.
 At least one candidate passes A (onsite scattering across orientations should
 break the twisted parity). None has M ≥ 1 together with S = 0.
 
-## Positive control
+## Positive controls
 
-With the identity onsite gate and t = h, the construction is P4's law with
-edge root h; the screen must reproduce P4's U and P for those (h, o).
+Erratum (before any computation): an earlier draft said the identity onsite
+gate with t = h reproduces P4's law. It does not: that is plain transport.
+The controls are instead:
+
+- For 12 randomly chosen candidates, the exact U and the P upper bound from
+  the local identities equal the sampled-dynamics bounds from 1,000 random
+  states on L = 6 (independent route through the oracle).
+- Every gate's oracle step is checked bijective and count-preserving on random
+  states.
