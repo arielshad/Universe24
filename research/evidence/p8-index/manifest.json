@@ -1,0 +1,16 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "43cf9f3ab6c365e21c14e31a7b78062b0a1ae80254c15f0bdd3f2fdb78f41b0f",
+    "env.json": "dac34db55d199972cae43b784aca91be6b9e80892bc88e61156e5388097ffa1d",
+    "index.csv": "553d5b971ad5fb4e27f5db717264c28aeef2a1d39f91d8625fe46696fdebbdb7",
+    "seed.json": "42f6112b028cc99291734942620a33f83d59acd933b83aada6aa51f081373298",
+    "summary.json": "fe74ec4074d9fd961e7d988e015dd624318c19786db7378aa32ecbe9dc28025a"
+  },
+  "results_digest": "626ef92491f27043585760a35b240e4624e9409b6b34881b14d0dc373518a16e",
+  "task": "Loop 6 critique L6.4/L6.5"
+}
