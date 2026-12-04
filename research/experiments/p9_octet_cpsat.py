@@ -31,6 +31,11 @@ import sys
 from itertools import combinations
 from pathlib import Path
 
+import os
+
+for _v in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS'):
+    os.environ.setdefault(_v, '1')     # one BLAS thread per screening process (set before numpy is imported)
+
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -177,19 +182,104 @@ def drift_of(s):
     return bool(np.any(tot != 0))
 
 
-def judge(urows, prows_fn, d):
+P_FAST = 2097143   # largest prime below 2^21: products of residues stay below 2^42 and sums of <= 2^11 of them
+                     # below 2^53, so float64 BLAS arithmetic is exact
+
+
+def _mulmod(X, Y, p):
+    """X @ Y mod p, exact (residues < 2^21, inner dimension <= 2048: every partial sum < 2^53)."""
+    assert X.shape[1] <= 2048
+    return np.mod(X.astype(np.float64) @ Y.astype(np.float64), p).astype(np.int64)
+
+
+def _gauss_jordan(X, p):
+    """Reduced row-echelon rows (pivot column, row) of X over GF(p); vectorised over rows."""
+    X = X.copy()
+    rank, out = 0, []
+    for col in range(X.shape[1]):
+        nz = np.flatnonzero(X[rank:, col])
+        if nz.size == 0:
+            continue
+        r = rank + int(nz[0])
+        X[[rank, r]] = X[[r, rank]]
+        X[rank] = np.mod(X[rank] * pow(int(X[rank, col]), p - 2, p), p)
+        others = np.flatnonzero(X[:, col])
+        others = others[others != rank]
+        if others.size:
+            X[others] = np.mod(X[others] - np.mod(np.outer(X[others, col], X[rank]), p), p)
+        out.append(col)
+        rank += 1
+        if rank == X.shape[0]:
+            break
+    return out, X[:rank]
+
+
+def rank_mod_p_fast(A, p=P_FAST, chunk=512):
+    """Rank over GF(p) of an integer matrix, exact. Rows are taken in chunks; each chunk is reduced against
+    the reduced row-echelon basis E found so far with one exact float64 product, the remainder is put in
+    reduced echelon form, and E is reduced against the new pivots with a second product."""
+    A = np.mod(np.asarray(A, dtype=np.int64), p)
+    n = A.shape[1]
+    E = np.zeros((0, n), dtype=np.int64)
+    piv = []
+    for start in range(0, A.shape[0], chunk):
+        X = A[start:start + chunk]
+        if piv:
+            X = np.mod(X - _mulmod(X[:, piv], E, p), p)
+        X = X[np.any(X != 0, axis=1)]
+        if not len(X):
+            continue
+        new_piv, R = _gauss_jordan(X, p)
+        if piv:
+            E = np.mod(E - _mulmod(E[:, new_piv], R, p), p)
+        E = np.vstack([E, R])
+        piv += new_piv
+        if len(piv) == n:
+            break
+    return len(piv)
+
+
+def nullity_qq(A):
+    """Exact rational nullity of an integer matrix: rank of the sparse matrix over QQ, built straight from
+    Python integers (the slow path, candidates.nullspace_exact, sympifies every entry)."""
+    from sympy import QQ
+    from sympy.polys.matrices import DomainMatrix
+    from sympy.polys.matrices.sdm import SDM
+    A = np.asarray(A, dtype=np.int64)
+    rows, n = A.shape
+    nzr, nzc = np.nonzero(A)
+    d = {}
+    for i, j in zip(nzr.tolist(), nzc.tolist()):
+        d.setdefault(i, {})[j] = QQ(int(A[i, j]))
+    return n - DomainMatrix.from_rep(SDM(d, (rows, n), QQ)).rank()
+
+
+def vector_charge_matrix(urows):
+    """The matrix whose rational nullity is the number of conserved vector triples (as p8_crossing)."""
+    from p8_crossing import triple_basis_int
+    A_ = np.asarray(urows, dtype=np.int64)
+    return np.array([np.concatenate([A_ @ Bm[i] for i in range(3)]) for Bm in triple_basis_int()]).T
+
+
+def judge(urows, prows_fn, d, slow=False):
     """Pre-registered Pass A (loop7/preregistration.md): exact U; M when U >= 4; S = U - 1 - 3M;
-    GF(p) upper bound on P; exact P whenever S = 0 and the bound does not already equal U
-    (U <= exact P <= bound, so bound == U gives exact P == U); Pass A <=> S = 0, exact P = U, drift."""
+    GF(p) upper bound on P (p = P_FAST; slow path: candidates.PRIME); exact P whenever S = 0 and the bound does not already equal U
+    (U <= exact P <= bound, so bound == U gives exact P == U); Pass A <=> S = 0, exact P = U, drift.
+    slow=True uses the loop-5/6 routines throughout (used as a built-in control)."""
     from p8_crossing import vector_charges_fast
-    ur = _dedup(urows)
-    U = len(C.nullspace_exact(ur.tolist(), 48))
-    M = vector_charges_fast(ur) if U >= 4 else 0
+    ur = np.array(urows, dtype=np.int64)
+    pr = np.array(prows_fn(), dtype=np.int64)
+    U = len(C.nullspace_exact(ur.tolist(), 48)) if slow else nullity_qq(_dedup(ur))
+    if slow:
+        M = vector_charges_fast(ur) if U >= 4 else 0
+        P_up = 384 - C.rank_mod_p(pr)
+    else:
+        V = _dedup(vector_charge_matrix(ur)) if U >= 4 else None
+        M = nullity_qq(V) if U >= 4 else 0
+        P_up = 384 - rank_mod_p_fast(pr)
     S = U - 1 - 3 * M
-    pr = _dedup(prows_fn())
-    P_up = 384 - C.rank_mod_p(pr)
     if S == 0 and P_up != U:
-        P_exact = len(C.nullspace_exact(pr.tolist(), 384))
+        P_exact = len(C.nullspace_exact(_dedup(pr).tolist(), 384)) if slow else nullity_qq(_dedup(pr))
     elif S == 0:
         P_exact = U
     else:
@@ -203,19 +293,24 @@ def lone_target(J, tab):
     return J[int(np.flatnonzero([int(tab[1]) >> k & 1 for k in range(len(J))])[0])]
 
 
-def screen_octet(job):
+def screen_octet(job, slow=False):
     name, i, J, tab, o = job
     t = lone_target(J, tab)
     return {'block': name, 'solution': i, 't': t, 'o': o, 's': TAB[t][INV[o]],
-            **judge(rows_for(J, tab, o, 1), lambda: rows_for(J, tab, o, 8), drift_of(TAB[t][INV[o]]))}
+            **judge(rows_for(J, tab, o, 1), lambda: rows_for(J, tab, o, 8), drift_of(TAB[t][INV[o]]), slow)}
 
 
-def screen_onsite(job):
+def screen_onsite(job, slow=False):
     i, J, tab, t, o = job
     k = lone_target(J, tab)            # onsite gate moves the lone carrier to slot k, then shift t, relabel o
     s = TAB[TAB[k][t]][INV[o]]
     return {'solution': i, 't': t, 'o': o, 's': s,
-            **judge(onsite_rows(J, tab, t, o, 1), lambda: onsite_rows(J, tab, t, o, 8), drift_of(s))}
+            **judge(onsite_rows(J, tab, t, o, 1), lambda: onsite_rows(J, tab, t, o, 8), drift_of(s), slow)}
+
+
+def _slow(args):
+    fn, job = args
+    return fn(job, slow=True)
 
 
 def enumerate_block(J, limit, require_crossing=True):
@@ -237,6 +332,9 @@ def run_screen(ev, run_name, fn, jobs, workers):
     from multiprocessing import Pool
     full = Path(__file__).resolve().parents[2] / 'runs' / run_name / 'screen.csv'
     full.parent.mkdir(parents=True, exist_ok=True)
+    # Built-in control: every 100th job (and every job the fast path calls S = 0) is recomputed with the
+    # loop-5/6 routines; any difference stops the run before evidence is finalised.
+    sample = set(range(0, len(jobs), 100))
     results = []
     with Pool(workers) as pool, open(full, 'w', newline='') as fh:
         writer = None
@@ -250,6 +348,20 @@ def run_screen(ev, run_name, fn, jobs, workers):
                 ev.row('low_U_candidates.csv', r)
             if n % 2000 == 0:
                 print(run_name, n, '/', len(jobs), flush=True)
+        sample |= {n for n, r in enumerate(results) if r['S'] == 0}
+        order = sorted(sample)
+        slow = pool.map(_slow, [(fn, jobs[n]) for n in order], chunksize=1)
+    mismatches = 0
+    for n, r_slow in zip(order, slow):
+        same = r_slow == results[n]
+        mismatches += not same
+        ev.row('fast_vs_slow_control.csv', {'job': n, 'match': same, **{f'fast_{k}': results[n][k] for k in
+               ('U', 'M', 'S', 'P_upper', 'P_exact', 'pass_A')}, **{f'slow_{k}': r_slow[k] for k in
+               ('U', 'M', 'S', 'P_upper', 'P_exact', 'pass_A')}})
+    if mismatches:
+        import shutil
+        shutil.rmtree(ev.dir)
+        raise SystemExit(f'fast/slow control failed on {mismatches} of {len(order)} jobs; evidence not finalised')
     agg = Counter((r['U'], r['M'], r['S'], r['P_upper'], r['drift']) for r in results)
     for (U, M, S, P, d), cnt in sorted(agg.items()):
         ev.row('aggregate.csv', {'U': U, 'M': M, 'S': S, 'P_upper': P, 'drift': d, 'count': cnt})
@@ -259,6 +371,7 @@ def run_screen(ev, run_name, fn, jobs, workers):
     return results, {'full_table': f'runs/{run_name}/screen.csv (regenerate with command.txt)',
                      'full_table_sha256': hashlib.sha256(full.read_bytes()).hexdigest(),
                      'screened': len(results), 'pass_A': len(passing),
+                     'fast_vs_slow_control': {'jobs': len(order), 'mismatches': mismatches},
                      'min_U': min((r['U'] for r in results), default=None),
                      'S0': sum(r['S'] == 0 for r in results),
                      'S0_drifting': sum(r['S'] == 0 and r['drift'] for r in results)}
