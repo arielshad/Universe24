@@ -288,3 +288,20 @@ the committed evidence neither validates the new conservation rows (L7.2)
 nor lets a reader inspect the "complete" gate lists (L7.3). Fix L7.1 and
 L7.5 before loop-8 planning relies on `05`. The loop can go to the owner for
 sign-off with the S2 fixes or with explicit disclosure of them.
+
+## Closure log (orchestrator, 2026-12-05)
+
+| Item | Severity | Action | Status |
+| --- | --- | --- | --- |
+| L7.1 | S2 | `05` next step 1 now says the index argument explains the onsite failures (D14, D16), is a necessary pre-screen only, and that D15 reaches index 1 and fails on drift and P = 8. Same sentence in `loop7/results.md` | closed |
+| L7.2 | S2 | New committed controls `p9-controls` (`p9_controls.py`): independent lattice oracle on 80 seeded screens (40 per family; sampled U and P, lone-carrier displacement over one period) 80/80 match; loop-6 cross-check of all 47,616 onsite rows whose gate is one of the 128 loop-6 gates: 0 mismatches | closed |
+| L7.3 | S2 | `p9-controls` re-enumerates all three blocks, commits every solution as a 64-hex-digit line (`gates_*.txt`), checks each verification row against the committed `solutions.csv` in order (3/3 blocks match), and records ortools 9.15.6755. The setup script stays unpinned; the version used is recorded | closed (pinning: owner decision) |
+| L7.4 | S3 | "conserve only Q" → "no uniform linear charge except Q" (results, D15); "could not have been yes" labelled post hoc | closed |
+| L7.5 | S2 | Both update templates stated in the summary, D15 and D16; why the lone-carrier-crossing constraint loses no passing gate; H16 (exhaustive) and two-stage edge-plus-face updates added to the unsearched lists in `results.md` and `05` | closed |
+| L7.6 | S3 | Next step 3 states the axioms with inverse degree ≤ 3; `p9-onsite-index` now records all 736 solutions by kind and inverse degree (192 "neither", all inverse degree 5) | closed |
+| L7.7 | S3 | Count argument replaces the carrier wording in `results.md` and the `p9_onsite_index.py` docstring; evidence regenerated from a clean tree (digest `65ab10f1…`, changed only by the new summary field) | closed |
+| L7.8 | S3 | Mechanism scored separately in `results.md`; `05` makes an a-priori index section mandatory for loop 8 | closed |
+| L7.9 | S3 | Disclosed in `results.md`; superseded by `p9-controls` and the exact-rank checks in this critique | closed (disclosed) |
+| L7.10 | S3 | Accepted for this run (the file is under the limit and verified); future screens write U ≤ 2 rows to `runs/` | open (process note) |
+
+No S1 was raised. All S2 items are closed.

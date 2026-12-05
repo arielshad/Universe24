@@ -1,4 +1,15 @@
 {
+  "all_solutions_kind_by_inverse_degree": {
+    "keep/inv_deg_1": 4,
+    "keep/inv_deg_3": 188,
+    "keep/inv_deg_4": 16,
+    "keep/inv_deg_5": 64,
+    "neither/inv_deg_5": 192,
+    "swap/inv_deg_1": 4,
+    "swap/inv_deg_3": 188,
+    "swap/inv_deg_4": 16,
+    "swap/inv_deg_5": 64
+  },
   "bound_violations": 0,
   "consequence": "U >= [2O : <a2, x>] >= 2 for every onsite-face candidate: Pass A impossible",
   "gate_kinds": {

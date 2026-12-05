@@ -120,9 +120,12 @@ screens fail on drift and P = 8).
   pre-registration lacked the a-priori index section asked for in L6.5; the
   coarse bound [2O : ⟨K, t·o⁻¹⟩] would not have excluded this family.
 - The pre-run checks listed in Amendment 1 ran from scratch scripts that are
-  not archived (L7.9). They are superseded by `p9-controls` (gate lists,
-  oracle dynamics on 80 screens, loop-6 cross-check) and by the critic's
-  exact-rank checks (`04e-critique-loop7.md`).
+  not archived (L7.9). They are superseded by `p9-controls`: the three gate
+  lists re-enumerated and committed (`gates_*.txt`, matching
+  `solutions.csv` row by row; ortools 9.15.6755), an independent lattice
+  oracle on 80 seeded screens (80/80 match in U, P bound and lone-carrier
+  drift), and the loop-6 cross-check of 47,616 onsite rows (0 mismatches);
+  and by the critic's exact-rank checks (`04e-critique-loop7.md`).
 - The octet observation that the U = 1 screens never drift is post hoc and
   descriptive; the counts per t come from the full table in `runs/`
   (hash in `summary.json`); the S = 0 rows themselves are committed in
