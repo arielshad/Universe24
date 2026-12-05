@@ -1,0 +1,19 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "c9cff53fe08ac4012028effb96c7cbd8911db33426d1883533f445ec9588c5bd",
+    "env.json": "70f0ae19c201625ab8d2f2d59f17b48a7c4ed88dd3f883888ac22a7d2f14190b",
+    "gates_K_onsite.txt": "618ae784a3b160f4ed418c9f61268de63bdcb00aaaeb834be601547a490bd27d",
+    "gates_Q8_0.txt": "b7ba0c3840d69cb9efce5a28cf6d4dc0e6cbd6384aac6b3a286176c02e61912c",
+    "gates_Q8_1.txt": "d1a33d967a2d770da5d0aed84341a811d6cbf6484776fe3c22b9875c82005465",
+    "oracle_control.csv": "4140463c44e065159f5a00ddcf95ee31831fa6fc81a4ec7593ef9fc5f2a87a3b",
+    "seed.json": "a982dd40244b7a4e27d4a9f4c737dd0692e29683cfe4a5e5264d7b6bd7c58577",
+    "summary.json": "802e058776c8225cf463a09df9c1a9c40bd3ad2f1036a5fd852f7bdc9104856f"
+  },
+  "results_digest": "7838bfd788223e8dccdcbb88e1aa8d7502c9878c5921e4205f996a675c1aa450",
+  "task": "Loop 7 controls (critique L7.2, L7.3)"
+}

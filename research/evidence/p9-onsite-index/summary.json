@@ -1,0 +1,34 @@
+{
+  "all_solutions_kind_by_inverse_degree": {
+    "keep/inv_deg_1": 4,
+    "keep/inv_deg_3": 188,
+    "keep/inv_deg_4": 16,
+    "keep/inv_deg_5": 64,
+    "neither/inv_deg_5": 192,
+    "swap/inv_deg_1": 4,
+    "swap/inv_deg_3": 188,
+    "swap/inv_deg_4": 16,
+    "swap/inv_deg_5": 64
+  },
+  "bound_violations": 0,
+  "consequence": "U >= [2O : <a2, x>] >= 2 for every onsite-face candidate: Pass A impossible",
+  "gate_kinds": {
+    "keep": 188,
+    "swap": 188
+  },
+  "index_a2_x_values": {
+    "12": 4,
+    "2": 16,
+    "3": 16,
+    "6": 12
+  },
+  "min_bound_values": {
+    "2": 256,
+    "6": 128
+  },
+  "min_index_a2_x": 2,
+  "pairs": 384,
+  "pairs_min_U_equals_min_bound": 384,
+  "screens": 144384,
+  "screens_at_bound": 98112
+}

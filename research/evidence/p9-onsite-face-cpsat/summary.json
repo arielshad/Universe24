@@ -1,0 +1,23 @@
+{
+  "admissible": 384,
+  "candidates_passing_A": 0,
+  "enumeration_complete": true,
+  "interacting_admissible": 376,
+  "loop6_control_passed": true,
+  "loop6_gates_in_control": 128,
+  "screen": {
+    "S0": 0,
+    "S0_drifting": 0,
+    "fast_vs_slow_control": {
+      "jobs": 1444,
+      "mismatches": 0
+    },
+    "full_table": "runs/p9-onsite-face-cpsat/screen.csv (regenerate with command.txt)",
+    "full_table_sha256": "8e385aa56c328a92089571d233f43184e4961a86f5249c630e329eb97fce6b88",
+    "min_U": 2,
+    "pass_A": 0,
+    "screened": 144384
+  },
+  "solutions": 736,
+  "solver_status": "OPTIMAL"
+}
