@@ -21,6 +21,7 @@
 | 3 | Close the S2 backlog | P1b: no effect on even L; P3c: response grows more anisotropic, law's advantage shrinks tenfold; bounds L-independent; 17/17 controls incl. planted effects; RQ0 audit 159 statements, 0 mismatches; P0 now 26 claims; CI verifies evidence | C24, C25, C15 |
 | 6 | Can onsite scattering across orientations couple the law? | No, by construction: min U equals [2O : ⟨a², t·o⁻¹⟩] ≥ 2 for every (t, o); 0/49,152 | D14 |
 | 5 | Can gates on larger face-edge blocks (8 or 16 slots) break the species? | Not in the two families searched (0 of ~3,100 candidates). Interacting degree-3 gates exist (Fredkin-type) but never cross twisted-parity classes | D11–D13 |
+| 7 | Exhaustive solver searches: any degree-≤ 3 octet gate, or onsite face gate? | No: 0 of 174,624, with solver-proved complete gate lists. Octets reach U = 1 only with non-drifting carriers and P = 8; onsite-face gates obey the loop-6 index bound (U ≥ 2) | D15, D16 |
 | 4 | Is the coupled candidates' isotropy advantage also transient? | Yes: same convergence to body-diagonal; only a marginal, shrinking advantage over the current law | D9 |
 
 ## S2 — status
@@ -44,9 +45,10 @@
 ## S3 — parked tangents
 
 - **Lean formalisation** of gate reversibility, Q conservation and the 2T
-  coset decoupling (T2.5). **Blocked:** installing the Lean toolchain from its
-  downloaded installer was refused by the session's permission policy; needs
-  the owner's permission or a pre-installed toolchain.
+  coset decoupling (T2.5). Files are generated (`research/lean/`).
+  **Blocked:** installing the Lean toolchain from its downloaded installer
+  was refused by the session's permission policy; needs the owner's
+  permission or a pre-installed toolchain.
 - **Conjecture C-P5 (theory, PhD).** Prove or refute that every law under
   AGENTS.md rules 1–4 that permutes one-edge words keeps ≥ 4 twisted-parity
   charges on even lattices (`p5/results.md`).
@@ -64,18 +66,19 @@
   reflections.
 - **Board view** for the P3 scale series.
 
-## After loop 5 — open next steps
+## After loop 7 — open next steps
 
-1. **The open obstacle is the twisted-parity species (D10), not the 2T split**
-   (loop 1 already coupled the sectors). Loop 6 showed onsite quartet gates
-   along a² cannot help (D14). Unsearched families under rule 4: onsite blocks
-   mixing channels of different frames at one node, edge blocks J not inside
-   the face-edge group H, and the exhaustive octet and onsite-face searches
-   pre-registered in `loop7/preregistration.md` (blocked on installing a
-   solver).
-2. **Exhaustive octet search** with an integer-programming or SAT solver.
-   Blocked: installing a solver (and Lean) was refused by the session's
-   permission policy. Owner action: allow `pip install` of a solver, or
-   pre-install it in the environment's setup script.
-3. **Conjecture C-P5** (PhD): do AGENTS.md rules 1–4 force decoupled species?
-   Loops 1, 2 and 5 are consistent with "yes" but do not prove it.
+1. **The obstacle is the twisted-parity species (D10), and an index
+   argument explains every exhaustive failure so far** (D14, D16): if a
+   family's carriers move only by a fixed set of group elements, each coset
+   of the subgroup they generate keeps its occupation. Before any new search,
+   compute that index; a family with index ≥ 2 for every choice cannot pass.
+2. **Unsearched under rule 4:** onsite blocks that mix channels of
+   different frames (subgroups of 2O other than K), and edge blocks J that
+   are not subgroups of the face-edge group H. Both need a new
+   pre-registration (loop 8).
+3. **Prove "keep or swap"** for K-block gates from the gate axioms (D16
+   shows it exhaustively, not by proof), and Conjecture C-P5 (PhD).
+4. **Solver:** `ortools` is installed and in the environment setup script;
+   faster exact backends (python-flint) were refused by the session's
+   permission policy.
