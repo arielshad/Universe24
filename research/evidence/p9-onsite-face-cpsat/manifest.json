@@ -1,0 +1,19 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "aggregate.csv": "c08a28edfa6d21b3e6805093f19c5407270f2986a29765d9830cc7924ae501a3",
+    "command.txt": "876f3890cd8779df04ca48c3aa9521be7251e572d2523c10477fae6c0fa582c3",
+    "env.json": "ccc01a67504cc43f74253b1b2945d70a8580af808a4d83f1e5fb0fa35e76a4c9",
+    "fast_vs_slow_control.csv": "5f4145ca94d5a87c7e3117517e63c226500cd4ca6ed0a8cbb869962110d7f055",
+    "low_U_candidates.csv": "68a3364a0f3f5c9c3d16430e1f1b7ef98ee3943627af505ff4cf17f0707362ca",
+    "seed.json": "a4fa8bb189a662899deec4149d9d3f11f998192a56e13eda8cba9c6295d87e9a",
+    "solutions.csv": "3ea8e3da14dd0c7b11bbe9d0e598eb7f742dd9b0e1b9a27fe505ccf41ea2e88d",
+    "summary.json": "5abeb6f37b88152ac3d1547f7d498f40032c1bab357931646ec62f1c420f1711"
+  },
+  "results_digest": "1624b35963aae16aa97ad6e64fac2a47c4349fb274e88a1feee7dfcba8cfa9a1",
+  "task": "Loop 7: exhaustive onsite face search"
+}
