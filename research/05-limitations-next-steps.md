@@ -68,17 +68,21 @@
 
 ## After loop 7 — open next steps
 
-1. **The obstacle is the twisted-parity species (D10), and an index
-   argument explains every exhaustive failure so far** (D14, D16): if a
-   family's carriers move only by a fixed set of group elements, each coset
-   of the subgroup they generate keeps its occupation. Before any new search,
-   compute that index; a family with index ≥ 2 for every choice cannot pass.
-2. **Unsearched under rule 4:** onsite blocks that mix channels of
-   different frames (subgroups of 2O other than K), and edge blocks J that
-   are not subgroups of the face-edge group H. Both need a new
-   pre-registration (loop 8).
-3. **Prove "keep or swap"** for K-block gates from the gate axioms (D16
-   shows it exhaustively, not by proof), and Conjecture C-P5 (PhD).
-4. **Solver:** `ortools` is installed and in the environment setup script;
-   faster exact backends (python-flint) were refused by the session's
-   permission policy.
+1. **The obstacle is the twisted-parity species (D10).** An index argument
+   explains the onsite failures (D14, D16): if a family's occupation moves
+   only within cosets of a proper subgroup, each coset keeps its count. Use
+   it as a necessary pre-screen, with a mandatory a-priori index section in
+   every pre-registration (L6.5, L7.8). It is not sufficient: D15 reaches
+   index 1 (U = 1) and still fails on drift and P = 8.
+2. **Unsearched under rule 4:** the 16-slot face-edge block H exhaustively
+   (only sampled: D12, D13); two-stage updates combining an edge gate with a
+   nontrivial face gate; onsite blocks that mix channels of different frames
+   (subgroups of 2O other than K); edge blocks J that are not subgroups of H.
+   Each needs a new pre-registration (loop 8).
+3. **Prove "keep or swap"** for K-equivariant, count-preserving, bijective
+   gates with forward **and inverse** degree ≤ 3 (inverse degree is needed:
+   192 forward-degree-≤ 3 gates break it, all with inverse degree 5), and
+   Conjecture C-P5 (PhD).
+4. **Solver:** `ortools` is installed and in the environment setup script
+   (unpinned; the version used is recorded in `p9-controls`); faster exact
+   backends (python-flint) were refused by the session's permission policy.

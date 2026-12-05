@@ -8,9 +8,11 @@ runs/p9-onsite-face-cpsat/screen.csv, and refuses to run unless its SHA256 match
 summary. Re-enumerates the gates (CP-SAT, deterministic, about 12 minutes).
 
 Claim checked: every interacting admissible onsite-face gate either keeps the occupation of both
-<a2>-quartets of K ('keep') or exchanges them ('swap'). So in one update a carrier at channel c moves
-to c h m s with h in <a2>, m = e (keep) or m = a (swap), and s = t o^-1. With S = <a2, m s>, h m s lies
-in S, so every left coset cS keeps its total occupation, hence
+<a2>-quartets of K ('keep') or exchanges them ('swap'). Let s = t o^-1, m = e (keep) or a (swap),
+S = <a2, m s>. Crossing and relabelling permute channels by c -> c s, so the count on cS after the update
+is the count on cS s^-1 = cS m after the gate (m s in S). cS m is a union of <a2>-quartets; a keep gate
+preserves each quartet's count, a swap gate carries the count on x a<a2> to x<a2>, so the count on cS m
+after the gate is the count on cS m^2 = cS before it (m^2 in <a2>). Hence (critique L7.7)
     U >= [2O : <a2, m s>]   for every gate and every (t, o),
 and min U over the gates equals min over m of that index. The script checks the bound on all
 144,384 screens and equality of the minimum for all 384 (t, o), and computes [2O : <a2, x>] for
@@ -53,15 +55,17 @@ def main():
     ev = Evidence('p9-onsite-index', task='Loop 7: onsite-face index bound',
                   command='python research/experiments/p9_onsite_index.py',
                   seeds={'randomness': 'none (exact algebra; CP-SAT single worker)'})
-    kind = {}
+    kind, all_kinds = {}, Counter()
     for i, f in enumerate(sols):
         tab = table_from_f(f, lt)
-        _, ok, linear = admissible_row(J, tab)
-        if not ok or linear:
-            continue
+        v, ok, linear = admissible_row(J, tab)
         keep = all(pop[int(tab[w]) & m0] == pop[w & m0] for w in range(256))
         swap = all(pop[int(tab[w]) & m0] == pop[w & ~m0 & 255] for w in range(256))
-        kind[i] = 'keep' if keep else 'swap' if swap else 'neither'
+        k = 'keep' if keep else 'swap' if swap else 'neither'
+        all_kinds[(k, v['inverse_degree'])] += 1      # critique L7.6: the inverse-degree condition is needed
+        if not ok or linear:
+            continue
+        kind[i] = k
         ev.row('gate_kinds.csv', {'solution': i, 'kind': kind[i]})
     cache = {}
 
@@ -87,7 +91,8 @@ def main():
     all_x = {x: 48 // len(generate([A2, x])) for x in range(48)}
     for x, ix in all_x.items():
         ev.row('index_a2_x.csv', {'x': x, 'index': ix})
-    summary = {'gate_kinds': dict(Counter(kind.values())), 'screens': sum(1 for _ in open(FULL)) - 1,
+    summary = {'gate_kinds': dict(Counter(kind.values())),
+               'all_solutions_kind_by_inverse_degree': {f'{k}/inv_deg_{d}': n for (k, d), n in sorted(all_kinds.items())}, 'screens': sum(1 for _ in open(FULL)) - 1,
                'bound_violations': violations, 'screens_at_bound': at_bound,
                'pairs': len(min_u), 'pairs_min_U_equals_min_bound': sum(min_u[k] == min_bound[k] for k in min_u),
                'min_bound_values': dict(Counter(min_bound.values())),
