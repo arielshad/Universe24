@@ -8,9 +8,9 @@ runs/p9-onsite-face-cpsat/screen.csv, and refuses to run unless its SHA256 match
 summary. Re-enumerates the gates (CP-SAT, deterministic, about 12 minutes).
 
 Claim checked: every interacting admissible onsite-face gate either keeps the occupation of both
-<a2>-quartets of K ('keep') or exchanges them ('swap'). So a carrier's channel moves by an element of
-m<a2> per step, with m = e (keep) or m = a (swap), then by s = t o^-1. A linear charge is conserved
-only if it is invariant under right multiplication by <a2> and by m s, hence
+<a2>-quartets of K ('keep') or exchanges them ('swap'). So in one update a carrier at channel c moves
+to c h m s with h in <a2>, m = e (keep) or m = a (swap), and s = t o^-1. With S = <a2, m s>, h m s lies
+in S, so every left coset cS keeps its total occupation, hence
     U >= [2O : <a2, m s>]   for every gate and every (t, o),
 and min U over the gates equals min over m of that index. The script checks the bound on all
 144,384 screens and equality of the minimum for all 384 (t, o), and computes [2O : <a2, x>] for
