@@ -8,15 +8,19 @@ statement checked by the kernel with `decide`.
 | --- | --- |
 | `Universe24/Gate.lean` | the edge gate is a bijection of the 16 quartet words, conserves occupation, holds three-occupied words |
 | `Universe24/Decoupling.lean` | over the exported multiplication table: the 24 marked elements are closed under the product and contain the edge root and the onsite element, and right multiplication by either preserves membership |
+| `Universe24/Group.lean` | the exported table is a group (closed, associative, identity, inverses) |
+| `Universe24/Index.lean` | for every x, a² and x lie in a closed subset of at most 24 elements, so [2O : ⟨a², x⟩] ≥ 2 (the group fact behind D14 and D16) |
 
-Scope (critique L6.13): the theorems are about the exported tables. They do
-not prove that the table is a group, and they do not formalise the update
-rule; the step from "membership is preserved by h and o" to "the law is two
-non-interacting 24-channel systems" (ledger C16) is the argument in
-`research/p2/results.md`, not a Lean theorem yet.
+Scope (critique L6.13): the theorems are about the exported tables, and the
+table is proved to be a group (`Group.lean`). They do not formalise the
+update rule: the step from "membership is preserved by h and o" to "the law
+is two non-interacting 24-channel systems" (ledger C16), and from the index
+fact to "U ≥ index" (D14, D16), are the arguments in `research/p2/results.md`
+and `research/loop7/results.md`, not Lean theorems yet.
 
-**Status: not yet checked.** Installing a Lean toolchain (leanprover/lean4:v4.15.0) was
-refused by the session's permission policy. To check:
+**Status: checked** with leanprover/lean4:v4.15.0 (`lake build` succeeds; `#print axioms`
+reports no axioms for every theorem; a planted false statement is rejected).
+Evidence: `research/evidence/lean-build/`. To check:
 
 ```bash
 curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.15.0

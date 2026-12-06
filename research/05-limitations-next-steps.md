@@ -44,11 +44,14 @@
 
 ## S3 — parked tangents
 
-- **Lean formalisation** of gate reversibility, Q conservation and the 2T
-  coset decoupling (T2.5). Files are generated (`research/lean/`).
-  **Blocked:** installing the Lean toolchain from its downloaded installer
-  was refused by the session's permission policy; needs the owner's
-  permission or a pre-installed toolchain.
+- **Lean formalisation** (T2.5): **checked** with Lean 4.15.0 (owner approved
+  the install, 2026-12-06). 114 kernel-checked theorems, none depending on any
+  axiom: the edge gate is a bijection that conserves occupation and holds
+  three-occupied words; the 2O table is a group; 2T is an index-2 subgroup
+  preserved by the edge root and onsite element; for every x, ⟨a², x⟩ is a
+  proper subgroup (the group fact behind D14 and D16). Evidence
+  `lean-build`. Open: formalise the update rule, so that C16 and "U ≥ index"
+  become Lean theorems rather than paper arguments.
 - **Conjecture C-P5 (theory, PhD).** Prove or refute that every law under
   AGENTS.md rules 1–4 that permutes one-edge words keeps ≥ 4 twisted-parity
   charges on even lattices (`p5/results.md`).

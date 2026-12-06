@@ -1,0 +1,15 @@
+{
+  "all_ok": true,
+  "build_ok": true,
+  "lean_version": "Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)",
+  "planted_false_rejected": true,
+  "source_sha256": {
+    "Universe24.lean": "20b71b8aeb36e97ad9f5e24f2c6eb640679e91952fc567bdd16fe8dc848dae91",
+    "Universe24/Decoupling.lean": "4ecc6674fe7f081c11ca20223251b0ba06a6e57b39e646b3317b557e2777291e",
+    "Universe24/Gate.lean": "ca36fe4208fe98e169693d3bccf0e6d8a6f673de591ec409903f1ab2cd547be6",
+    "Universe24/Group.lean": "5f6f388abc909f93cdf88a05b5f08656a4a05d9a997381437bd750438b3877a7",
+    "Universe24/Index.lean": "0cfb9f8ebb992c84b2ab477defb83ba6e85bd75fa2cdcadf743c15ecd44d58a6"
+  },
+  "theorems": 114,
+  "theorems_without_axioms": 114
+}
