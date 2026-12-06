@@ -15,7 +15,12 @@ Controls inside the run (any failure: no evidence):
   * K as a control block: for 40 seeded loop-7 rows, the general rows and drift reproduce the committed
     loop-7 table (runs/p9-onsite-face-cpsat/screen.csv, hash-checked) in U, M and drift.
   * Positive controls per J: the 8 plain relabellings and every admissible Fredkin-type gate are found.
-  * Every 100th and every S = 0 screen recomputed with the loop-5/6 linear algebra.
+  * Amendment 1 (research/loop8/preregistration.md): uniform and 8-class conservation rows depend on
+    s = t o^-1 only, so U, M, S and P are solved once per (gate, s) and every (t, o) screen takes them
+    from its key (drift is per screen). Checked on 200 seeded screens against the attempt-1 rows.
+  * Every 100th (gate, s) key recomputed with the loop-5/6 linear algebra; every S = 0 key's U recomputed
+    with candidates.nullspace_exact; every exact P above U certified (integer kernel vectors checked by
+    exact multiplication meet the GF(p) bound) or decided by candidates.nullspace_exact.
   * Independent lattice oracle (p9_controls.onsite_step) on 40 seeded screens per J: sampled U equals U,
     lone-carrier displacement is non-zero iff drift; sampled P equals P_upper where P was computed.
 Writes research/evidence/p10-onsite-blocks/; full table in ignored runs/p10-onsite-blocks/screen.csv.
@@ -86,9 +91,10 @@ def block_roots(J):
     return roots
 
 
-def rows_general(J, tab, t, o, classes):
-    """Conservation rows: gate on blocks c.J, each channel ch moves along FRAMES[ch] to ch.t, relabel by o.
-    For 8 classes a carrier leaving channel ch flips the parity of axis(ch)."""
+def rows_to(J, tab, t, o, classes):
+    """Conservation rows as first written (attempt 1): gate on blocks c.J, each channel ch moves along
+    FRAMES[ch] to ch.t, relabel by o. For 8 classes a carrier leaving channel ch flips the parity of
+    axis(ch). Kept only to check, on a seeded sample, that rows_s gives the same rows (Amendment 1)."""
     oi = INV[o]
     rows = []
     for c in block_roots(J):
@@ -112,6 +118,37 @@ def rows_general(J, tab, t, o, classes):
     return rows
 
 
+def rows_s(J, tab, s, classes):
+    """The same rows written through s = t o^-1 only (ch.t.o^-1 = ch.s; the parity flip depends on axis(ch),
+    not on t). Uniform and 8-class conservation therefore depend on (gate, s), not on (t, o) separately,
+    so each (gate, s) is solved once (Amendment 1); drift is still computed for every (t, o)."""
+    rows = []
+    for c in block_roots(J):
+        chans = [TAB[c][k] for k in J]
+        dest = [TAB[ch][s] for ch in chans]
+        for base in range(classes):
+            moved = []
+            for ch in chans:
+                if classes == 1:
+                    moved.append(0)
+                else:
+                    b = [(base >> 2) & 1, (base >> 1) & 1, base & 1]
+                    b[axis(ch)] ^= 1
+                    moved.append(b[0] * 4 + b[1] * 2 + b[2])
+            for w in range(1 << len(J)):
+                img = int(tab[w])
+                row = [0] * (48 * classes)
+                for i, ch in enumerate(chans):
+                    row[dest[i] * classes + moved[i]] += (img >> i) & 1
+                    row[ch * classes + base] -= (w >> i) & 1
+                rows.append(row)
+    return rows
+
+
+def rows_general(J, tab, t, o, classes):
+    return rows_s(J, tab, TAB[t][INV[o]], classes)
+
+
 def lone_target(J, tab):
     return J[int(np.flatnonzero([int(tab[1]) >> k & 1 for k in range(len(J))])[0])]
 
@@ -129,10 +166,50 @@ def drift_general(k, t, o):
     return bool(np.any(tot != 0)), s
 
 
-def judge8(J, tab, t, o, slow=False):
+def certified_nullity(A, upper):
+    """Exact rational nullity of the integer matrix A with a certificate (Amendment 1). Lower bound: a
+    rational nullspace basis (sparse QQ elimination), scaled to integer vectors, checked by exact integer
+    multiplication (A V^T = 0) and independent (rank mod P_FAST = its size). Upper bound: `upper`, a GF(p)
+    nullity (never below the rational nullity). Returns (nullity, how): 'certified' when the bounds meet;
+    otherwise the loop-5/6 routine candidates.nullspace_exact decides ('fallback')."""
+    from math import lcm
+
+    from sympy import QQ
+    from sympy.polys.matrices import DomainMatrix
+    from sympy.polys.matrices.sdm import SDM
+    A = np.asarray(A, dtype=np.int64)
+    d = {}
+    for i, j in zip(*np.nonzero(A)):
+        d.setdefault(int(i), {})[int(j)] = QQ(int(A[i, j]))
+    N = DomainMatrix.from_rep(SDM(d, A.shape, QQ)).nullspace().to_Matrix()
+    V = []
+    for k in range(N.rows):
+        row = [N[k, j] for j in range(N.cols)]
+        m = lcm(*[int(x.q) for x in row])
+        V.append([int(x * m) for x in row])
+    if V:
+        vmax = max(abs(x) for r in V for x in r)
+        amax = int(np.abs(A).max())
+        if amax * vmax * A.shape[1] < 2**62:                  # exact in int64
+            bad = np.any(A @ np.array(V, dtype=np.int64).T)
+        else:
+            bad = np.any(A.astype(object).dot(np.array(V, dtype=object).T))
+        if bad:
+            raise SystemExit('certificate: a nullspace vector is not in the kernel')
+        if rank_mod_p_fast(np.array(V, dtype=object) % P_FAST) != len(V):
+            return len(C.nullspace_exact(A.tolist(), A.shape[1])), 'fallback'
+    if len(V) > upper:
+        raise SystemExit(f'certificate: {len(V)} independent kernel vectors exceed the GF(p) bound {upper}')
+    if len(V) == upper:
+        return upper, 'certified'
+    return len(C.nullspace_exact(A.tolist(), A.shape[1])), 'fallback'
+
+
+def linalg(J, tab, s, slow=False):
+    """Pre-registered screen rule for one (gate, s): exact U; M when U >= 4; S = U - 1 - 3M; P only where it
+    decides (S = 0): GF(p) bound, then exact P if the bound exceeds U. slow=True: loop-5/6 routines."""
     from p8_crossing import vector_charges_fast
-    ur = np.array(rows_general(J, tab, t, o, 1), dtype=np.int64)
-    d, s = drift_general(lone_target(J, tab), t, o)
+    ur = np.array(rows_s(J, tab, s, 1), dtype=np.int64)
     if slow:
         U = len(C.nullspace_exact(ur.tolist(), 48))
         M = vector_charges_fast(ur) if U >= 4 else 0
@@ -140,23 +217,39 @@ def judge8(J, tab, t, o, slow=False):
         U = nullity_qq(_dedup(ur))
         M = nullity_qq(_dedup(vector_charge_matrix(ur))) if U >= 4 else 0
     S = U - 1 - 3 * M
-    P_up, P_exact = '', ''
-    if S == 0:                                   # P only where it decides (pre-registered)
-        pr = np.array(rows_general(J, tab, t, o, 8), dtype=np.int64)
+    P_up, P_exact, how = '', '', ''
+    if S == 0:
+        pr = _dedup(np.array(rows_s(J, tab, s, 8), dtype=np.int64))
         P_up = 384 - (C.rank_mod_p(pr) if slow else rank_mod_p_fast(pr))
-        P_exact = U if P_up == U else len(C.nullspace_exact(_dedup(pr).tolist(), 384))
-    return {'s': s, 'U': U, 'M': M, 'S': S, 'P_upper': P_up, 'P_exact': P_exact, 'drift': d,
-            'pass_A': S == 0 and P_exact == U and d}
+        if P_up == U:
+            P_exact, how = U, 'bound_equals_U'
+        elif slow:
+            P_exact, how = len(C.nullspace_exact(pr.tolist(), 384)), 'slow'
+        else:
+            P_exact, how = certified_nullity(pr, P_up)
+    return {'U': U, 'M': M, 'S': S, 'P_upper': P_up, 'P_exact': P_exact, 'P_how': how}
 
 
-def screen(job):
-    name, i, J, tab, t, o = job
-    return {'block': name, 'solution': i, 't': t, 'o': o, **judge8(J, tab, t, o)}
+def judge8(J, tab, t, o, slow=False):
+    lin = linalg(J, tab, TAB[t][INV[o]], slow)
+    d, s = drift_general(lone_target(J, tab), t, o)
+    return {'s': s, **{k: v for k, v in lin.items() if k != 'P_how'}, 'drift': d,
+            'pass_A': lin['S'] == 0 and lin['P_exact'] == lin['U'] and d}
 
 
-def screen_slow(job):
-    name, i, J, tab, t, o = job
-    return {'block': name, 'solution': i, 't': t, 'o': o, **judge8(J, tab, t, o, slow=True)}
+def key_job(job):
+    name, i, J, tab, s = job
+    return (name, i, s), linalg(J, tab, s)
+
+
+def key_job_slow(job):
+    name, i, J, tab, s = job
+    return (name, i, s), linalg(J, tab, s, slow=True)
+
+
+def key_job_slow_u(job):
+    name, i, J, tab, s = job
+    return (name, i, s), len(C.nullspace_exact(rows_s(J, tab, s, 1), 48))
 
 
 def keep_swap(J, tab):
@@ -290,31 +383,80 @@ def main():
             if ok and not linear:
                 inter += 1
                 gates[(name, i)] = (J, tab, ks)
-                jobs += [(name, i, J, tab, t, o) for t in CROSS for o in range(48) if coarse_index(J, t, o) == 1]
+                jobs += [(name, i, t, o) for t in CROSS for o in range(48) if coarse_index(J, t, o) == 1]
         (ev.dir / f'gates_{name}.txt').write_text('\n'.join(lines) + '\n')
         per_block[name] = {'solver_status': st, 'enumeration_complete': True, 'solutions': len(sols),
                            'plain_relabellings_found': nplain, 'fredkin_found': nfred, 'admissible': adm,
                            'interacting_admissible': inter}
         print(name, per_block[name], flush=True)
-    full = ROOT / 'runs' / 'p10-onsite-blocks' / 'screen.csv'
-    full.parent.mkdir(parents=True, exist_ok=True)
-    results = []
-    with Pool(args.workers) as pool, open(full, 'w', newline='') as fh:
-        writer = None
-        for n, r in enumerate(pool.imap(screen, jobs, chunksize=8)):
-            J, tab, ks = gates[(r['block'], r['solution'])]
-            r['refined_bound'] = refined_bound(J, ks, r['t'], r['o'])
-            if writer is None:
-                writer = csv.DictWriter(fh, fieldnames=list(r), lineterminator='\n')
-                writer.writeheader()
-            writer.writerow(r)
-            results.append(r)
-            if r['S'] == 0:
-                ev.row('S0_screens.csv', r)
-            if n % 5000 == 0:
-                print('screen', n, '/', len(jobs), flush=True)
-        sample = sorted(set(range(0, len(jobs), 100)) | {n for n, r in enumerate(results) if r['S'] == 0})
-        slow = pool.map(screen_slow, [jobs[n] for n in sample], chunksize=1)
+    # Amendment 1: rows depend on s = t o^-1 only. Check rows_s against the attempt-1 rows on a seeded sample.
+    same_rows = 0
+    for n in rng.choice(len(jobs), 200, replace=False):
+        name, i, t, o = jobs[int(n)]
+        J, tab, _ = gates[(name, i)]
+        same_rows += all(rows_to(J, tab, t, o, c) == rows_s(J, tab, TAB[t][INV[o]], c) for c in (1, 8))
+    if same_rows != 200:
+        raise SystemExit(f'rows_s differs from the attempt-1 rows on {200 - same_rows} of 200 samples')
+    keys = sorted({(name, i, TAB[t][INV[o]]) for name, i, t, o in jobs})
+    run_dir = ROOT / 'runs' / 'p10-onsite-blocks'
+    run_dir.mkdir(parents=True, exist_ok=True)
+    ckpt = run_dir / 'keys.jsonl'                          # checkpoint (container restarts), tied to this script
+    tag = {'script_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+           'git_head': json.loads((ev.dir / 'env.json').read_text())['git_head']}
+    lin, resumed = {}, 0
+    if ckpt.exists():
+        lines_ = ckpt.read_text().splitlines()
+        if lines_ and json.loads(lines_[0]) == tag:
+            for ln in lines_[1:]:
+                try:
+                    k, v = json.loads(ln)
+                except json.JSONDecodeError:
+                    break                                  # a torn last line
+                lin[tuple(k)] = v
+            resumed = len(lin)
+    with open(ckpt, 'w') as fh:                            # rewrite cleanly (drops a torn line)
+        fh.write(json.dumps(tag) + '\n')
+        for k, v in lin.items():
+            fh.write(json.dumps([list(k), v]) + '\n')
+    todo_keys = [(n_, i, gates[(n_, i)][0], gates[(n_, i)][1], s) for n_, i, s in keys if (n_, i, s) not in lin]
+    print('keys', len(keys), 'resumed', resumed, 'to do', len(todo_keys), 'screens', len(jobs), flush=True)
+    with Pool(args.workers) as pool:
+        with open(ckpt, 'a') as fh:
+            for n, (k, v) in enumerate(pool.imap_unordered(key_job, todo_keys, chunksize=4)):
+                lin[k] = v
+                fh.write(json.dumps([list(k), v]) + '\n')
+                fh.flush()
+                if n % 2000 == 0:
+                    print('key', n, '/', len(todo_keys), flush=True)
+        S0_keys = [k for k in keys if lin[k]['S'] == 0]
+        sample = keys[::100]
+        slow = pool.map(key_job_slow, [(n_, i, gates[(n_, i)][0], gates[(n_, i)][1], s) for n_, i, s in sample],
+                        chunksize=1)
+        slowU = pool.map(key_job_slow_u, [(n_, i, gates[(n_, i)][0], gates[(n_, i)][1], s) for n_, i, s in S0_keys],
+                         chunksize=8)
+        full = run_dir / 'screen.csv'
+        results, dcache, bcache = [], {}, {}
+        with open(full, 'w', newline='') as fh:
+            writer = None
+            for name, i, t, o in jobs:
+                J, tab, ks = gates[(name, i)]
+                s_key = TAB[t][INV[o]]
+                k = lone_target(J, tab)
+                if (k, t, o) not in dcache:
+                    dcache[(k, t, o)] = drift_general(k, t, o)
+                d, s = dcache[(k, t, o)]
+                if (name, i, s_key) not in bcache:
+                    bcache[(name, i, s_key)] = refined_bound(J, ks, t, o)
+                L = lin[(name, i, s_key)]
+                r = {'block': name, 'solution': i, 't': t, 'o': o, 's': s, 'U': L['U'], 'M': L['M'], 'S': L['S'],
+                     'P_upper': L['P_upper'], 'P_exact': L['P_exact'], 'drift': d,
+                     'pass_A': L['S'] == 0 and L['P_exact'] == L['U'] and d,
+                     'refined_bound': bcache[(name, i, s_key)]}
+                if writer is None:
+                    writer = csv.DictWriter(fh, fieldnames=list(r), lineterminator='\n')
+                    writer.writeheader()
+                writer.writerow(r)
+                results.append(r)
         orc_rows = []
         for name in per_block:
             idxs = [n for n, r in enumerate(results) if r['block'] == name]
@@ -323,21 +465,37 @@ def main():
                 J, tab, _ = gates[(r['block'], r['solution'])]
                 orc_rows.append((r, J, tab, 8801 + len(orc_rows)))
         orc = pool.map(oracle_job, orc_rows, chunksize=1)
+    s0_path = run_dir / 'S0_keys.csv'                     # about 22k rows: kept in runs/, hash in summary
+    with open(s0_path, 'w', newline='') as fh:
+        w = csv.DictWriter(fh, fieldnames=['block', 'solution', 'key_s', 'U', 'M', 'S', 'P_upper', 'P_exact',
+                                           'P_how'], lineterminator='\n')
+        w.writeheader()
+        for k in S0_keys:
+            w.writerow({'block': k[0], 'solution': k[1], 'key_s': k[2], **lin[k]})
+    s0_agg = Counter((k[0], lin[k]['U'], lin[k]['P_upper'], lin[k]['P_exact'], lin[k]['P_how']) for k in S0_keys)
+    for (b, U, pu, pe, how), cnt in sorted(s0_agg.items()):
+        ev.row('S0_keys_aggregate.csv', {'block': b, 'U': U, 'P_upper': pu, 'P_exact': pe, 'P_how': how,
+                                         'keys': cnt})
+    s0d = Counter((r['block'], r['U'], r['P_exact'], r['drift']) for r in results if r['S'] == 0)
+    for (b, U, pe, d), cnt in sorted(s0d.items()):
+        ev.row('S0_screens_aggregate.csv', {'block': b, 'U': U, 'P_exact': pe, 'drift': d, 'screens': cnt})
     mism = 0
-    for n, rs in zip(sample, slow):
-        fast = {k: v for k, v in results[n].items() if k != 'refined_bound'}
-        same = rs == fast
+    for k, rs in slow:
+        fast = {x: lin[k][x] for x in ('U', 'M', 'S', 'P_upper', 'P_exact')}
+        same = {x: rs[x] for x in fast} == fast
         mism += not same
-        ev.row('fast_vs_slow_control.csv', {'job': n, 'match': same, 'U': fast['U'], 'slow_U': rs['U'],
-                                            'M': fast['M'], 'slow_M': rs['M'], 'P_exact': fast['P_exact'],
-                                            'slow_P_exact': rs['P_exact']})
+        ev.row('fast_vs_slow_control.csv', {'block': k[0], 'solution': k[1], 'key_s': k[2], 'match': same,
+                                            **fast, **{f'slow_{x}': rs[x] for x in fast}})
+    mism_u = sum(lin[k]['U'] != u for k, u in slowU)
+    uncertified = sum(1 for k in S0_keys if lin[k]['P_how'] == 'fallback')
     for r in orc:
         ev.row('oracle_control.csv', r)
     bad_bound = sum(r['U'] < r['refined_bound'] for r in results)
-    if mism or not all(r['match'] for r in orc) or bad_bound:
+    if mism or mism_u or not all(r['match'] for r in orc) or bad_bound:
         shutil.rmtree(ev.dir)
-        raise SystemExit(f'control failed: fast/slow {mism}, oracle {sum(not r["match"] for r in orc)}, '
-                         f'refined-bound violations {bad_bound}; evidence deleted')
+        raise SystemExit(f'control failed: fast/slow {mism}, S0 slow U {mism_u}, '
+                         f'oracle {sum(not r["match"] for r in orc)}, refined-bound violations {bad_bound}; '
+                         'evidence deleted')
     agg = Counter((r['block'], r['U'], r['M'], r['S'], r['drift']) for r in results)
     for (b, U, M, S, d), cnt in sorted(agg.items()):
         ev.row('aggregate.csv', {'block': b, 'U': U, 'M': M, 'S': S, 'drift': d, 'count': cnt})
@@ -358,8 +516,13 @@ def main():
                                  'pairs': len(min_u)},
                'gates_with_keep_or_swap': {b: sum(1 for (bb, _), (_, _, ks) in gates.items() if bb == b and any(ks.values()))
                                            for b in per_block},
-               'controls': {'K_rows': len(kc), 'fast_vs_slow': {'jobs': len(sample), 'mismatches': mism},
+               'keys': {'distinct_gate_s': len(keys), 'resumed_from_checkpoint': resumed, 'S0': len(S0_keys),
+                        'P_how': dict(Counter(lin[k]['P_how'] for k in S0_keys)), 'P_fallback': uncertified},
+               'controls': {'K_rows': len(kc), 'rows_s_equals_attempt1_rows': same_rows,
+                            'fast_vs_slow': {'keys': len(sample), 'mismatches': mism},
+                            'S0_keys_U_by_loop56_routine': {'keys': len(slowU), 'mismatches': mism_u},
                             'oracle': {'screens': len(orc), 'matches': sum(r['match'] for r in orc)}},
+               'S0_keys_table_sha256': hashlib.sha256(s0_path.read_bytes()).hexdigest(),
                'full_table': 'runs/p10-onsite-blocks/screen.csv (regenerate with command.txt)',
                'full_table_sha256': hashlib.sha256(full.read_bytes()).hexdigest()}
     print(json.dumps(summary, indent=1), 'digest', ev.finalize(summary)['results_digest'])

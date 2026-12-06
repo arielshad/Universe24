@@ -89,3 +89,45 @@ cosets of some index-2 subgroup N of J, and min U equals the refined bound".
 H16 exhaustive (2¹⁶ words; needs a different encoding), two-stage
 edge-plus-face updates, and onsite blocks of other orders. Each needs its own
 pre-registration.
+
+## Amendment 1 (2026-12-06, before any complete run)
+
+**Why.** Attempt 1 (started 10:37 UTC, stopped 13:40 UTC) screened about
+0.9 screens per second on the Q8 blocks, which would have taken about 12 days.
+The cost was the exact rational P (`candidates.nullspace_exact`, about 8 s
+per S = 0 screen on a busy machine), computed again for every (t, o).
+
+**Changes (implementation and controls only; the family, scope, screen rule
+and Pass A are unchanged).**
+
+1. *Solve once per (gate, s).* The uniform and 8-class conservation rows use
+   channel c·t·o⁻¹ = c·s and a parity flip on the axis of c, so they depend
+   on s = t·o⁻¹ only. U, M, S, P bound and exact P are computed once per
+   (gate, s) key (32 keys per gate instead of 256 screens); drift and the
+   refined bound are still computed for every (t, o). The run checks, on 200
+   seeded screens, that the s-only rows equal the attempt-1 rows exactly.
+2. *Exact P with a certificate.* Where the GF(p) bound exceeds U, exact P is
+   the size of a rational nullspace basis (sparse QQ elimination) whose
+   integer-scaled vectors are checked by exact integer multiplication and are
+   independent; it is accepted only when it meets the GF(p) bound (rational
+   nullity ≤ GF(p) nullity). Otherwise `candidates.nullspace_exact` decides.
+3. *Controls.* Every 100th key is recomputed with the loop-5/6 routines (as
+   before, per key instead of per screen). Every S = 0 key has U recomputed
+   with `candidates.nullspace_exact`; its exact P is covered by item 2
+   instead of a second `nullspace_exact`. The oracle (40 seeded screens per
+   subgroup, real t and o on the lattice) and the K control are unchanged.
+4. *Checkpoint.* Key results are appended to ignored
+   `runs/p10-onsite-blocks/keys.jsonl`, tagged with the script SHA256 and git
+   head; a run restarted after a container restart reuses them only if both
+   match. The number reused is reported.
+5. *Outputs.* The per-key S = 0 table (about 22k rows) goes to `runs/` with
+   its SHA256 in `summary.json`; aggregates of S = 0 keys and screens are
+   committed.
+
+**Disclosure.** Attempt 1 wrote partial outputs that I looked at while
+monitoring it: the two C8 blocks complete (96,256 screens; no S = 0 screen;
+U from 1 to 12) and the first 10,655 Q8_2 screens (2,275 with S = 0, all U =
+1 with exact P = 4 or 36, none passing). Attempt 1's partial evidence and
+table are not used and are deleted from the evidence directory; the new run
+recomputes everything. A check of the new code against 183 attempt-1 rows
+(150 random, 33 with S = 0) found 0 differences.
