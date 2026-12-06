@@ -1,0 +1,7 @@
+{
+  "P4_keys_spanned_exactly": 25728,
+  "S0_keys": 25920,
+  "consequence": "at every S = 0 key four conserved parity species force P >= 4 > U = 1 (given the keep/swap property of the gate, exact over the enumeration)",
+  "keys_with_verified_four_species": 25920,
+  "negative_control_unlabelled_species_rejected_at_keys": 25920
+}
