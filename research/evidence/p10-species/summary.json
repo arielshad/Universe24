@@ -1,0 +1,21 @@
+{
+  "by_kind": [
+    {
+      "P_exact": "36",
+      "basis_matches_P": true,
+      "invariant_under_all_parity_flip": false,
+      "keys": 64,
+      "part_sizes": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 48 48 48 48 48 48 48 48",
+      "partition": false
+    },
+    {
+      "P_exact": "4",
+      "basis_matches_P": true,
+      "invariant_under_all_parity_flip": true,
+      "keys": 60,
+      "part_sizes": "96 96 96 96",
+      "partition": true
+    }
+  ],
+  "keys": 124
+}
