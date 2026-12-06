@@ -1,0 +1,5 @@
+{
+  "max_solutions": 100000,
+  "screen_workers": 4,
+  "solver": "ortools CP-SAT, enumerate_all_solutions, single worker (deterministic)"
+}

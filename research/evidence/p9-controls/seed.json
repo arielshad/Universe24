@@ -1,0 +1,5 @@
+{
+  "oracle_sample": "numpy default_rng(7700) picks 40 rows per family",
+  "ortools": "9.15.6755",
+  "sampled_bounds": "7701 + i; 500 states per class family, L = 6"
+}

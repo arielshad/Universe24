@@ -1,0 +1,27 @@
+{
+  "all_controls_passed": true,
+  "gate_lists": {
+    "K_onsite": {
+      "matches_committed_solutions_csv": true,
+      "solutions": 736,
+      "status": "OPTIMAL"
+    },
+    "Q8_0": {
+      "matches_committed_solutions_csv": true,
+      "solutions": 800,
+      "status": "OPTIMAL"
+    },
+    "Q8_1": {
+      "matches_committed_solutions_csv": true,
+      "solutions": 800,
+      "status": "OPTIMAL"
+    }
+  },
+  "gate_lists_ok": true,
+  "loop6_gates_located": 128,
+  "loop6_rows_compared": 47616,
+  "loop6_rows_mismatched": 0,
+  "oracle_matches": 80,
+  "oracle_screens": 80,
+  "ortools": "9.15.6755"
+}

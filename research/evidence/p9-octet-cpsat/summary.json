@@ -1,0 +1,36 @@
+{
+  "Q8_0": {
+    "admissible": 544,
+    "enumeration_complete": true,
+    "fredkin_control_passed": true,
+    "fredkin_gates_in_control": 12,
+    "interacting_admissible": 540,
+    "open_o": 36,
+    "solutions": 800,
+    "solver_status": "OPTIMAL"
+  },
+  "Q8_1": {
+    "admissible": 544,
+    "enumeration_complete": true,
+    "fredkin_control_passed": true,
+    "fredkin_gates_in_control": 12,
+    "interacting_admissible": 540,
+    "open_o": 20,
+    "solutions": 800,
+    "solver_status": "OPTIMAL"
+  },
+  "candidates_passing_A": 0,
+  "screen": {
+    "S0": 2176,
+    "S0_drifting": 0,
+    "fast_vs_slow_control": {
+      "jobs": 2452,
+      "mismatches": 0
+    },
+    "full_table": "runs/p9-octet-cpsat/screen.csv (regenerate with command.txt)",
+    "full_table_sha256": "d1a5f11fef40b7e451a8569318ab00e46fda918f284a3e7d1eed34aa02647f58",
+    "min_U": 1,
+    "pass_A": 0,
+    "screened": 30240
+  }
+}

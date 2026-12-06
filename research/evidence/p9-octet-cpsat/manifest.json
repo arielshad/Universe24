@@ -1,0 +1,19 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "aggregate.csv": "b14e1ae72123c7632c367075cadacda5b68410e0b5605077e44bb4d6899726a8",
+    "command.txt": "1ff379692209d43fdb3c1010c3cd1d87d51cfa394409ce1387f82ca3b948a4bd",
+    "env.json": "7d3af1eb4bb50e2de755196749478073f34b696b4cf066797a8c3f02f4dcd9e5",
+    "fast_vs_slow_control.csv": "00cfae5a93c0699471d6fc3ecbf6ea8ce0fd7e28c9d0a5c13df1adaef19c9286",
+    "low_U_candidates.csv": "797fb65a9850c8a377770f498bff284244b000326b73b78d2efb9e1e8a18922a",
+    "seed.json": "a4fa8bb189a662899deec4149d9d3f11f998192a56e13eda8cba9c6295d87e9a",
+    "solutions.csv": "08b074c5266634ec791169446d1223c9962a7f5eb0c549718a3bad7a4fc073c9",
+    "summary.json": "b17fa3b1df5f7560192afcb3c2c1e6a5cb1b4459862939b5956d1a86f7ae095b"
+  },
+  "results_digest": "2af1f58312980495f01190a1df1dccc43d62a4fa31cecafacaa54495cbefc8a2",
+  "task": "Loop 7: exhaustive octet search"
+}
