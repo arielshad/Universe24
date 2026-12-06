@@ -113,7 +113,7 @@ theorem mul_assoc' : ∀ a b c : Fin 48, mul (mul a.val b.val) c.val = mul a.val
   | ⟨45, _⟩ => exact assoc_45
   | ⟨46, _⟩ => exact assoc_46
   | ⟨47, _⟩ => exact assoc_47
-  | ⟨n + 48, h⟩ => exact absurd h (by omega)
+  | ⟨n + 48, h⟩ => exact (Nat.lt_irrefl 48 (Nat.lt_of_le_of_lt (Nat.le_add_left 48 n) h)).elim
 
 theorem mul_identity : ∀ a : Fin 48, mul identity a.val = a.val ∧ mul a.val identity = a.val := by decide
 theorem mul_inverse : ∀ a : Fin 48, mul (inv a.val) a.val = identity ∧ mul a.val (inv a.val) = identity := by decide

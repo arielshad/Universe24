@@ -160,7 +160,7 @@ theorem witness_closed : ∀ x a b : Fin 48, inS x.val a.val = true → inS x.va
   | ⟨45, _⟩ => exact closed_45
   | ⟨46, _⟩ => exact closed_46
   | ⟨47, _⟩ => exact closed_47
-  | ⟨n + 48, h⟩ => exact absurd h (by omega)
+  | ⟨n + 48, h⟩ => exact (Nat.lt_irrefl 48 (Nat.lt_of_le_of_lt (Nat.le_add_left 48 n) h)).elim
 
 /-- S_x contains a^2 and x. -/
 theorem witness_contains : ∀ x : Fin 48, inS x.val a2 = true ∧ inS x.val x.val = true := by decide
