@@ -22,6 +22,7 @@
 | 6 | Can onsite scattering across orientations couple the law? | No, by construction: min U equals [2O : ⟨a², t·o⁻¹⟩] ≥ 2 for every (t, o); 0/49,152 | D14 |
 | 5 | Can gates on larger face-edge blocks (8 or 16 slots) break the species? | Not in the two families searched (0 of ~3,100 candidates). Interacting degree-3 gates exist (Fredkin-type) but never cross twisted-parity classes | D11–D13 |
 | 7 | Exhaustive solver searches: any degree-≤ 3 octet gate, or onsite face gate? | No: 0 of 174,624, with solver-proved complete gate lists. Octets reach U = 1 only with non-drifting carriers and P = 8; onsite-face gates obey the loop-6 index bound (U ≥ 2) | D15, D16 |
+| 8 | Exhaustive: any mixed-frame onsite block gate (order-8 J other than K)? | No: 0 of 1,021,952. C8: U ≥ 2 (keep/swap). Q8: U = 1 with drift at 137,728 screens, but P = 4 parity species (or 36) survive | D17 |
 | 4 | Is the coupled candidates' isotropy advantage also transient? | Yes: same convergence to body-diagonal; only a marginal, shrinking advantage over the current law | D9 |
 
 ## S2 — status
@@ -89,3 +90,23 @@
 4. **Solver:** `ortools` is installed and in the environment setup script
    (unpinned; the version used is recorded in `p9-controls`); faster exact
    backends (python-flint) were refused by the session's permission policy.
+
+## After loop 8 — open next steps
+
+1. **The obstacle is now a parity-species structure, not a uniform charge.**
+   Q8 onsite blocks reach U = 1 with drifting carriers (D17); what survives
+   is P = 4 (four parity species, each unchanged by flipping all three
+   sublattice parities) or P = 36. A passing family needs a move that
+   changes that pairing (for example a step flipping two parities, or a
+   crossing other than a single-axis shift). Pre-register it with an
+   a-priori parity-species section next to the index section.
+2. **Still unsearched under rule 4:** the 16-slot face-edge block H
+   exhaustively; two-stage edge-plus-face updates; crossings other than a
+   pure shift; onsite blocks of other orders; edge blocks J outside H; and
+   index ≥ 2 pairs of the loop-8 blocks (no fully coupled law possible
+   there, but U = 4, M = 1 candidates are unscreened).
+3. **Describe the P = 36 charges** (192 keys; their basis is not a
+   partition) and check the four-species description on all 25,728 P = 4
+   keys, not a sample.
+4. **Prove "keep or swap"** for J-equivariant gates with forward and inverse
+   degree ≤ 3, now for C8 and Q8 as well as K (exact over all loop-8 gates).
