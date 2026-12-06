@@ -131,3 +131,16 @@ U from 1 to 12) and the first 10,655 Q8_2 screens (2,275 with S = 0, all U =
 table are not used and are deleted from the evidence directory; the new run
 recomputes everything. A check of the new code against 183 attempt-1 rows
 (150 random, 33 with S = 0) found 0 differences.
+
+### Erratum to Amendment 1 (critique L8.1, written after the complete run)
+
+The disclosure above misstates what attempt 1 had produced. Recounted from
+attempt 1's leftover table (107,335 rows): only **C8_2** was complete
+(96,256 screens; C8_3 runs last and had no rows); C8_2's U ranged from
+**2** to 12 (not 1); the first 10,655 Q8_2 screens contained **2,224**
+S = 0 screens (the 2,275 quoted came from the unbuffered S = 0 file, which
+ran ahead of the buffered table when read); attempt 1 was stopped at about
+**13:30 UTC**, before this amendment was committed (13:33), not at 13:40.
+Every attempt-1 row is identical, in every field, to the same row of the
+complete run (checked by the critic). The changes in the amendment do not
+depend on these numbers.

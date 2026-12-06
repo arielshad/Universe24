@@ -9,7 +9,9 @@ frame to channel c·t, then relabelling by o. Only (t, o) pairs with coarse
 index 1 are in scope.
 
 > Evidence: `research/evidence/p10-onsite-blocks/` (screen; results digest
-> `e6c08bfc…`) and `research/evidence/p10-species/` (post hoc diagnostic).
+> `e6c08bfc…`); post hoc: `research/evidence/p10-species-labelling/` (all
+> S = 0 keys) and `research/evidence/p10-species/` (sampled bases).
+> Independent critique: `research/04f-critique-loop8.md` (closure log at the end).
 > The full per-screen table and the per-key S = 0 table are regenerated into
 > ignored `runs/`; their SHA256 values are in `summary.json`. Protocol:
 > `preregistration.md` with Amendment 1 (made before the complete run).
@@ -58,18 +60,34 @@ that do not drift. Here 137,728 screens have U = 1, M = 0, S = 0 and a
 drifting lone carrier, and are separated from Pass A only by surviving
 8-class charges.
 
-### What the four surviving charges are (post hoc, `p10-species`)
+### Why P ≥ 4 at every U = 1 screen: four parity species (post hoc, critique L8.2)
 
-For a seeded 60 of the P = 4 keys (20 per Q8 block), the exact rational
-basis of the conserved 8-class charges is four 0/1 indicators that
-**partition** the 384 (channel, sublattice parity) pairs into four sets of
-96. Each set is unchanged when all three parities flip together (k → k ⊕ 7).
-So in these laws a carrier stays in one of four "parity species". Each
-species is a channel-dependent pairing of the 8 parity classes; the 8
-twisted-parity species of the octets (D15) appear merged in pairs. This holds
-for all 60 sampled keys; it is descriptive and was not checked on the other
-25,668 P = 4 keys. The 192 P = 36 keys have a basis that is not a partition
-(sampled: all 64 Q8_2 keys); those charges are not described further.
+Write a parity class as k ∈ Z₂³ (sublattice parity of x, y, z); a step out
+of channel c flips the parity of its axis, k → k + e(c). Work modulo W =
+⟨111⟩ (all three flips). Suppose the gate keeps, or swaps, the two halves
+r·N, r·(J − N) of every block for an index-2 subgroup N of J, and let src(c)
+be the half of c (keep) or the other half (swap). If labels g(h) ∈ Z₂³/W on
+the 12 halves satisfy g(half(c·s)) = g(src(c)) + e(c) for all 48 channels,
+then for each v the number of carriers at (c, k) with k + g(half(c)) ≡ v is
+conserved: the gate is onsite and so keeps each parity class, keep/swap
+moves each half's count per class, and the condition carries the label
+along the step. These four sets have 96 pairs each and are unchanged by
+flipping all three parities. So P ≥ 4.
+
+`p10-species-labelling` solves this system over GF(2) for every S = 0 key
+and checks the four indicators with its own block arithmetic, independent
+of the screen's rows and of any rank routine. The system is solvable and
+the indicators are conserved at **all 25,920** S = 0 keys. A planted
+negative control (unlabelled species, g = 0) is rejected at all 25,920. So
+P ≥ 4 > U = 1 at every U = 1 screen. At the 25,728 keys with certified
+P = 4, these four species are the whole conserved 8-class space. At the 192
+P = 36 keys they are 4 of the 36 charges; the other 32 are not described
+(`p10-species`: the P = 36 basis is not a partition).
+
+This explanation is post hoc, and it rests on the keep/swap property. That
+property is exact over the complete enumeration but unproved. Like the
+coset index for C8, the obstruction could have been computed before the
+screen; the pre-registration's index section did not include it.
 
 ## Refined bound (pre-registered, reported)
 
@@ -87,22 +105,31 @@ bound (for example U = 8 or 12 at bound 4).
   index-2 N of J, and min U equals the refined bound"): right as stated: every
   interacting gate qualifies, and min U equals min bound at 1,280/1,280
   pairs. As an explanation of the failure it is right for C8 only: for Q8
-  the bound reaches 1 and the failure is P (four parity species), which the
-  pre-registration did not predict.
+  the bound reaches 1 and the failure is P (four parity species, forced by
+  keep/swap through a second, parity-type labelling that the
+  pre-registration did not include).
 
 ## Controls (all passed before any evidence was written)
 
 - K control: the general rows and drift reproduce 40 loop-7 rows exactly.
 - Positive controls: all 8 plain relabellings and all 24 admissible
   Fredkin-type gates are found in every block.
-- Amendment 1 premise: the s-only rows equal the attempt-1 (t, o) rows on 200
-  seeded screens, for uniform and 8-class rows.
+- Code consistency: the s-only rows equal the attempt-1 (t, o) rows on 200
+  seeded screens (this checks associativity and the rewrite, not the
+  physical model; the model is tested by the oracle below).
 - Fast versus slow: every 100th (gate, s) key (1,278 keys) recomputed with
   the loop-5/6 routines: 0 mismatches. Every S = 0 key's U recomputed with
-  `candidates.nullspace_exact`: 25,920 keys, 0 mismatches.
+  `candidates.nullspace_exact`: 25,920 keys, 0 mismatches. The 1,278 slow
+  keys include 265 S = 0 keys whose exact P was also recomputed with
+  `nullspace_exact` (262 with P = 4, 3 with P = 36): all equal.
 - Independent lattice oracle (`p9_controls.onsite_step`, each channel moving
   along its own frame) on 40 seeded screens per block: 200/200 match in
-  sampled U, lone-carrier drift, and sampled P where P was computed.
+  sampled U, lone-carrier drift, and sampled P where P was computed (33
+  screens, all P = 4). The K control covers single-frame blocks only, so the
+  oracle is the main end-to-end test of the mixed-frame model; it shares the
+  group tables and gate construction with the screen. The critic's own
+  stepper, with a gate rebuilt independently, matched 13 seeded screens
+  including P = 36.
 
 ## What this leaves
 
@@ -117,22 +144,31 @@ template, at index-1 (t, o). Not covered:
   outside H (each needs its own pre-registration).
 
 The Q8 result points to the next obstacle precisely: drift and full uniform
-coupling now coexist, and what survives is a sublattice-parity structure
-with four species, each unchanged by flipping all three parities. A family
-that can pass must contain a move that changes this pairing, for example a
-step that flips two parities at once or a crossing other than a single-axis
-shift. That is a hypothesis for a future pre-registration, not a result.
+coupling now coexist, and what survives is the four parity species above.
+Whether a family can pass depends on whether the parity labelling system is
+solvable, not on how many parities a single step flips (flipping two is the
+same as flipping the third, modulo all three). A future pre-registration
+should test this system a priori, for every (J, N, s), next to the coset
+index.
 
 ## Disclosures
 
-- Attempt 1 (10:37–13:40 UTC) was stopped for speed and is not used.
-  Amendment 1 records what was seen from its partial outputs (C8 complete
-  with no S = 0; the first 10,655 Q8_2 screens, all S = 0 at U = 1 with P = 4
-  or 36). The amendment changed implementation and controls only.
+- Attempt 1 (10:37 to about 13:30 UTC) was stopped for speed and is not
+  used. Before writing Amendment 1, I had seen its partial outputs: C8_2
+  complete with no S = 0 screen, and the first 10,655 Q8_2 screens, of which
+  2,224 had S = 0, all with U = 1 and P = 4 or 36. The amendment's own
+  account of this had errors, corrected in its erratum (critique L8.1). The
+  amendment changed implementation and controls only.
 - The fast-versus-slow control now runs per (gate, s) key, not per screen,
   and exact P at S = 0 is certified instead of recomputed with
   `nullspace_exact` (Amendment 1, items 2–3).
-- The keep/swap breakdown, the two-failures reading and the species
-  description are post hoc. Pass/fail and the refined-bound comparison are
+- The keep/swap breakdown, the two-failures reading and the parity-species
+  explanation are post hoc. Pass/fail and the refined-bound comparison are
   pre-registered.
-- The species diagnostic is a seeded sample (124 keys), not the full set.
+- Error paths (critique L8.5): a certificate failure inside a worker would
+  have hung the run rather than stopped it, and a failed s-only-rows check
+  would have left partial evidence. Neither happened. Fixed in the template
+  for the next screen.
+- The CP-SAT version (ortools 9.15.6755, pinned in the environment setup
+  script) is not written into this evidence (critique L8.6); the committed
+  `gates_*.txt` lists allow the enumeration to be re-checked.

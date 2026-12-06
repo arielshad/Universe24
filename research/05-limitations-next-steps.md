@@ -93,20 +93,25 @@
 
 ## After loop 8 — open next steps
 
-1. **The obstacle is now a parity-species structure, not a uniform charge.**
-   Q8 onsite blocks reach U = 1 with drifting carriers (D17); what survives
-   is P = 4 (four parity species, each unchanged by flipping all three
-   sublattice parities) or P = 36. A passing family needs a move that
-   changes that pairing (for example a step flipping two parities, or a
-   crossing other than a single-axis shift). Pre-register it with an
-   a-priori parity-species section next to the index section.
+1. **Two a-priori obstructions, both resting on keep/swap.** The coset index
+   (D14, D16, C8 in D17) forces U ≥ 2; the parity-species labelling (D17,
+   critique L8.2) forces P ≥ 4 wherever the GF(2) system g(half(c·s)) =
+   g(src(c)) + e(c) mod ⟨111⟩ is solvable. Every new pre-registration needs
+   both as mandatory a-priori sections, computed for every (J, N, s) and
+   every subgroup W of Z₂³, not only ⟨111⟩. A family can pass only where both
+   fail. The number of parities a single step flips is not the issue.
 2. **Still unsearched under rule 4:** the 16-slot face-edge block H
    exhaustively; two-stage edge-plus-face updates; crossings other than a
    pure shift; onsite blocks of other orders; edge blocks J outside H; and
    index ≥ 2 pairs of the loop-8 blocks (no fully coupled law possible
    there, but U = 4, M = 1 candidates are unscreened).
-3. **Describe the P = 36 charges** (192 keys; their basis is not a
-   partition) and check the four-species description on all 25,728 P = 4
-   keys, not a sample.
+3. **Describe the 32 remaining charges at the P = 36 keys** (192 keys). The
+   P = 4 keys are fully explained (D17).
 4. **Prove "keep or swap"** for J-equivariant gates with forward and inverse
-   degree ≤ 3, now for C8 and Q8 as well as K (exact over all loop-8 gates).
+   degree ≤ 3, for K, C8 and Q8 (exact over every loop-7 and loop-8 gate).
+   Priority raised: both a-priori obstructions depend on it.
+5. **Template fixes for the next screen (L8.4–L8.6):** stratify the oracle
+   sample (S = 0 drifting, non-drifting, high P) and rebuild the gate inside
+   the oracle from the hex list; raise RuntimeError, not SystemExit, in
+   workers and delete evidence on any failure after it is created; record the
+   ortools version in the evidence.
