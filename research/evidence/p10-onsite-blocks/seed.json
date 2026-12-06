@@ -1,0 +1,5 @@
+{
+  "K_control_and_oracle_sample": "numpy default_rng(8800)",
+  "P_FAST": 2097143,
+  "solver": "ortools CP-SAT, enumerate_all_solutions, single worker (deterministic)"
+}

@@ -1,0 +1,28 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "S0_keys_aggregate.csv": "72ecea5ab650605bab5e925e0fbbb990c4562b695b30c8aced526830ef06f9f4",
+    "S0_screens_aggregate.csv": "8cac47db196590dd39713633915fc6f56f3ab0d540977113ed061581fd8f79cb",
+    "aggregate.csv": "2c0ca4941089d082e863d584d4cb6830e90b2620833d472ae6bf3271dd3dc6a2",
+    "command.txt": "989b06e5aa08c477ab9d6988b054b84d58b54e0ec06ddba83e13ec06f8cf0458",
+    "env.json": "5c7641fc1533d938120cd57314287393c480ba4b0e6ab948945ba6bf058e544d",
+    "fast_vs_slow_control.csv": "a2dec5131720acbe9070ad80b4371577dcaaeacd514d1598f39d0bf3ffbf9b1f",
+    "gates_C8_2.txt": "618ae784a3b160f4ed418c9f61268de63bdcb00aaaeb834be601547a490bd27d",
+    "gates_C8_3.txt": "9e8c64d8d7687df9ee957954463a08aaa40bd6a98fa7b5e98d2c40330d230bf5",
+    "gates_Q8_2.txt": "80a00722dc0bd0c15e9cd6b63eb4e593e65ce735d1ea3fd1f56875d516842a26",
+    "gates_Q8_3.txt": "fc3280afeb089445bc20832c6a57171b8c089479aea8291cd2b07d98237931ff",
+    "gates_Q8_4.txt": "487ff1da8cf7adf5b69776fc1dc30fbfc5c1ccbf4415136f18d0879aec044da3",
+    "k_control.csv": "5146a12fe98aa0a9264af008640fccca203fe70caf21507d64091796b94b1510",
+    "oracle_control.csv": "cca4b1d554fb2c18e119229fb2db6a14744111f08d323a6473d3dcfd6fcb7a8b",
+    "seed.json": "1323ca70dbdccf0826d630348862ef3c668640a26d74135bbf5f099b48ece699",
+    "solutions.csv": "f989d859a0cda55b58257f44038bdd3304adb8b2825c8990b4181b34327173f3",
+    "subgroups.csv": "86d1252ea62f1ffd33ffc3ded55c9d43240804d6d55fd3dfa48be1ae0f85deef",
+    "summary.json": "4b9001d91eeb7b8db408075539470b1564c8fde753294d917c841e6a780b4a63"
+  },
+  "results_digest": "e6c08bfcdf13c27f27f9f6b1c2d428b3d036f345ac1d6c96baedc3d86c1cf238",
+  "task": "Loop 8: mixed-frame onsite blocks"
+}

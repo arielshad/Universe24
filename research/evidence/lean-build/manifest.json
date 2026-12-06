@@ -1,0 +1,16 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "06c84288e8e4d19ed04cde7e089fcdd16f8f10dab9ac851649129988454b596e",
+    "env.json": "746db4554bbe780aefc72ddc34c20a9e238ac8cc26bf4ea5460fe87c8e7667e4",
+    "seed.json": "b0e0427a11679431fa5a360a9f3a62cf5a6b064747adf62cfbcb4d1a921c3d97",
+    "summary.json": "6e82b5443f45b6750629f0e468dbb86486098c4abc2d3a3864388e3d208a3819",
+    "theorems.csv": "64bdb57b351d3b7ba86113cd0da367d8b5f448af1a15c90964a44fe76bf7bb82"
+  },
+  "results_digest": "236d4df17ada41ebddc26a5abdd10a9d9fc4ef2d84d277157c5322edce6f8549",
+  "task": "Lean formalisation check (T2.5)"
+}

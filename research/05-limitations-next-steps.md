@@ -22,6 +22,7 @@
 | 6 | Can onsite scattering across orientations couple the law? | No, by construction: min U equals [2O : ⟨a², t·o⁻¹⟩] ≥ 2 for every (t, o); 0/49,152 | D14 |
 | 5 | Can gates on larger face-edge blocks (8 or 16 slots) break the species? | Not in the two families searched (0 of ~3,100 candidates). Interacting degree-3 gates exist (Fredkin-type) but never cross twisted-parity classes | D11–D13 |
 | 7 | Exhaustive solver searches: any degree-≤ 3 octet gate, or onsite face gate? | No: 0 of 174,624, with solver-proved complete gate lists. Octets reach U = 1 only with non-drifting carriers and P = 8; onsite-face gates obey the loop-6 index bound (U ≥ 2) | D15, D16 |
+| 8 | Exhaustive: any mixed-frame onsite block gate (order-8 J other than K)? | No: 0 of 1,021,952. C8: U ≥ 2 (keep/swap). Q8: U = 1 with drift at 137,728 screens, but P = 4 parity species (or 36) survive | D17 |
 | 4 | Is the coupled candidates' isotropy advantage also transient? | Yes: same convergence to body-diagonal; only a marginal, shrinking advantage over the current law | D9 |
 
 ## S2 — status
@@ -44,11 +45,14 @@
 
 ## S3 — parked tangents
 
-- **Lean formalisation** of gate reversibility, Q conservation and the 2T
-  coset decoupling (T2.5). Files are generated (`research/lean/`).
-  **Blocked:** installing the Lean toolchain from its downloaded installer
-  was refused by the session's permission policy; needs the owner's
-  permission or a pre-installed toolchain.
+- **Lean formalisation** (T2.5): **checked** with Lean 4.15.0 (owner approved
+  the install, 2026-12-06). 114 kernel-checked theorems, none depending on any
+  axiom: the edge gate is a bijection that conserves occupation and holds
+  three-occupied words; the 2O table is a group; 2T is an index-2 subgroup
+  preserved by the edge root and onsite element; for every x, ⟨a², x⟩ is a
+  proper subgroup (the group fact behind D14 and D16). Evidence
+  `lean-build`. Open: formalise the update rule, so that C16 and "U ≥ index"
+  become Lean theorems rather than paper arguments.
 - **Conjecture C-P5 (theory, PhD).** Prove or refute that every law under
   AGENTS.md rules 1–4 that permutes one-edge words keeps ≥ 4 twisted-parity
   charges on even lattices (`p5/results.md`).
@@ -86,3 +90,28 @@
 4. **Solver:** `ortools` is installed and in the environment setup script
    (unpinned; the version used is recorded in `p9-controls`); faster exact
    backends (python-flint) were refused by the session's permission policy.
+
+## After loop 8 — open next steps
+
+1. **Two a-priori obstructions, both resting on keep/swap.** The coset index
+   (D14, D16, C8 in D17) forces U ≥ 2; the parity-species labelling (D17,
+   critique L8.2) forces P ≥ 4 wherever the GF(2) system g(half(c·s)) =
+   g(src(c)) + e(c) mod ⟨111⟩ is solvable. Every new pre-registration needs
+   both as mandatory a-priori sections, computed for every (J, N, s) and
+   every subgroup W of Z₂³, not only ⟨111⟩. A family can pass only where both
+   fail. The number of parities a single step flips is not the issue.
+2. **Still unsearched under rule 4:** the 16-slot face-edge block H
+   exhaustively; two-stage edge-plus-face updates; crossings other than a
+   pure shift; onsite blocks of other orders; edge blocks J outside H; and
+   index ≥ 2 pairs of the loop-8 blocks (no fully coupled law possible
+   there, but U = 4, M = 1 candidates are unscreened).
+3. **Describe the 32 remaining charges at the P = 36 keys** (192 keys). The
+   P = 4 keys are fully explained (D17).
+4. **Prove "keep or swap"** for J-equivariant gates with forward and inverse
+   degree ≤ 3, for K, C8 and Q8 (exact over every loop-7 and loop-8 gate).
+   Priority raised: both a-priori obstructions depend on it.
+5. **Template fixes for the next screen (L8.4–L8.6):** stratify the oracle
+   sample (S = 0 drifting, non-drifting, high P) and rebuild the gate inside
+   the oracle from the hex list; raise RuntimeError, not SystemExit, in
+   workers and delete evidence on any failure after it is created; record the
+   ortools version in the evidence.

@@ -1,0 +1,103 @@
+{
+  "S0": 207360,
+  "S0_drifting": 137728,
+  "S0_keys_table_sha256": "4a49ad6b8977e5b4e781e2509a2ae1e898c31a5d5648a3f7a19b81ca4950afe2",
+  "blocks": {
+    "C8_2": {
+      "admissible": 384,
+      "enumeration_complete": true,
+      "fredkin_found": 24,
+      "interacting_admissible": 376,
+      "plain_relabellings_found": 8,
+      "solutions": 736,
+      "solver_status": "OPTIMAL"
+    },
+    "C8_3": {
+      "admissible": 384,
+      "enumeration_complete": true,
+      "fredkin_found": 24,
+      "interacting_admissible": 376,
+      "plain_relabellings_found": 8,
+      "solutions": 736,
+      "solver_status": "OPTIMAL"
+    },
+    "Q8_2": {
+      "admissible": 1088,
+      "enumeration_complete": true,
+      "fredkin_found": 24,
+      "interacting_admissible": 1080,
+      "plain_relabellings_found": 8,
+      "solutions": 1600,
+      "solver_status": "OPTIMAL"
+    },
+    "Q8_3": {
+      "admissible": 1088,
+      "enumeration_complete": true,
+      "fredkin_found": 24,
+      "interacting_admissible": 1080,
+      "plain_relabellings_found": 8,
+      "solutions": 1600,
+      "solver_status": "OPTIMAL"
+    },
+    "Q8_4": {
+      "admissible": 1088,
+      "enumeration_complete": true,
+      "fredkin_found": 24,
+      "interacting_admissible": 1080,
+      "plain_relabellings_found": 8,
+      "solutions": 1600,
+      "solver_status": "OPTIMAL"
+    }
+  },
+  "controls": {
+    "K_rows": 40,
+    "S0_keys_U_by_loop56_routine": {
+      "keys": 25920,
+      "mismatches": 0
+    },
+    "fast_vs_slow": {
+      "keys": 1278,
+      "mismatches": 0
+    },
+    "oracle": {
+      "matches": 200,
+      "screens": 200
+    },
+    "rows_s_equals_attempt1_rows": 200
+  },
+  "excluded_a_priori": [
+    "Q8_1"
+  ],
+  "full_table": "runs/p10-onsite-blocks/screen.csv (regenerate with command.txt)",
+  "full_table_sha256": "ed8f607e606dfa2e7950fdc9fa79dd9c6132e63226286729c697390d140ef2b1",
+  "gates_with_keep_or_swap": {
+    "C8_2": 376,
+    "C8_3": 376,
+    "Q8_2": 1080,
+    "Q8_3": 1080,
+    "Q8_4": 1080
+  },
+  "keys": {
+    "P_fallback": 0,
+    "P_how": {
+      "certified": 25920
+    },
+    "S0": 25920,
+    "distinct_gate_s": 127744,
+    "resumed_from_checkpoint": 0
+  },
+  "min_U": {
+    "C8_2": 2,
+    "C8_3": 2,
+    "Q8_2": 1,
+    "Q8_3": 1,
+    "Q8_4": 1
+  },
+  "pass_A": 0,
+  "refined_bound": {
+    "pairs": 1280,
+    "pairs_min_U_equals_min_bound": 1280,
+    "violations": 0
+  },
+  "screened": 1021952
+}

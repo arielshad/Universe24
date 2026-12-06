@@ -1,0 +1,16 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "31c8b71855177bea464cf1e74e8c6f8574d6704a7436561fecdfdf9c593f1a11",
+    "env.json": "4a3bb7d7e09bc986a76c51a1d44d455f9fa357a7aff0e560c3e89b9151c684a6",
+    "labelling.csv": "b1ab4b85b36ff73f782bfd2217f535f1b2d911791ea6a368f2ad2fe89d4b4945",
+    "seed.json": "cb9eeb4d1819d69cf4a1c50d4fef3984cbd898d46d96e0df7631a5839b367ab3",
+    "summary.json": "7ec3d7f102bc839587bf46a83bdb42777ce7daee51bad6f45e05b34f910e3a9f"
+  },
+  "results_digest": "5cd94979b26243c26c629a04c2d59967a9b50ec3c8ca499a7519105249c695f8",
+  "task": "Loop 8 post hoc (L8.2): parity-species labelling at S = 0 keys"
+}

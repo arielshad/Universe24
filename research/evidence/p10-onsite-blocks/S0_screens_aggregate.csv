@@ -1,0 +1,10 @@
+block,U,P_exact,drift,screens
+Q8_2,1,4,False,34816
+Q8_2,1,4,True,33792
+Q8_2,1,36,True,512
+Q8_3,1,4,False,17408
+Q8_3,1,4,True,51200
+Q8_3,1,36,True,512
+Q8_4,1,4,False,17408
+Q8_4,1,4,True,51200
+Q8_4,1,36,True,512

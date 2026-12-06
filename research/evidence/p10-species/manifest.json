@@ -1,0 +1,16 @@
+{
+  "digest_excludes": [
+    "env.json",
+    "manifest.json",
+    "runtime.json"
+  ],
+  "files": {
+    "command.txt": "47ea06e697c367bcd86bbb8566f54852c10683eaa7ea3a1ea6475dd4a2ba3e3f",
+    "env.json": "8557ba6bf5457c4272d930a39657e2a8b14b4d4788cfda4ce990b2aa59658962",
+    "seed.json": "9cab551a3b0dfeb3856c48577228d3598fe7b1c0622d6a3ebd7911c1a73a82a4",
+    "species.csv": "891a0d91316fff75faac0a5201a2667e6ed2a0139e1186dfd90e95c3a743e2c5",
+    "summary.json": "fe114d5ac3f019203c7f37feabffcc87ce28e40c949ebebbe11f3b53eafd7fba"
+  },
+  "results_digest": "9eb42f2a0c1d20f7c25291ad58f6c1d1aa056ebdf3726de65c3b9689f216219b",
+  "task": "Loop 8 post hoc: surviving 8-class charges at U = 1"
+}

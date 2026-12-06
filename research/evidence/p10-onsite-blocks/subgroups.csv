@@ -1,0 +1,8 @@
+name,elements,status,coarse_index_1_pairs
+K,0 1 3 7 14 23 33 43,done_loop7,256
+C8_2,0 2 6 13 14 24 36 45,screen,256
+Q8_1,0 3 6 14 17 21 33 36,excluded_index,0
+Q8_2,0 3 10 12 14 26 31 33,screen,256
+Q8_3,0 6 8 11 14 27 32 36,screen,256
+Q8_4,0 9 14 17 21 29 30 44,screen,256
+C8_3,0 14 17 21 25 28 46 47,screen,256

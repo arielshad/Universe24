@@ -20,6 +20,7 @@ welcome; later loops need their own sign-off.
 | Loop 5 | Larger face-edge gates (8 and 16 slots): certificates leave room for some onsite turns; interacting degree-3 gates exist (Fredkin-type) but none of ~3,100 candidates breaks the species. Next: species-crossing gates | `loop5/`, ledger D11–D13 |
 | Loop 6 | Species-crossing onsite quartet gates: 0 of 49,152; min U equals the group index [2O : ⟨a², t·o⁻¹⟩] ≥ 2, so passing was impossible by construction | `loop6/`, ledger D14 |
 | Loop 7 | Exhaustive CP-SAT searches (complete gate lists): octets 0 of 30,240, onsite face 0 of 144,384. Onsite-face failure is the loop-6 index bound again (every gate keeps or swaps the two a²-quartets) | `loop7/`, ledger D15–D16 |
+| Loop 8 | Mixed-frame onsite blocks (all order-8 subgroups but K and the Q8 in 2T), exhaustive: 0 of 1,021,952. C8 fails on U ≥ 2 (keep/swap); Q8 reaches U = 1 with drift and fails only on P: four parity species, forced by keep/swap at every U = 1 key (post hoc). Critique `04f`: 0 S1 | `loop8/`, ledger D17 |
 | Critiques | Three independent critic passes (P0–P3; loops 1–3). All 8 S1 threats closed; S2 closed or recorded | `04-critique.md`, `04b-critique-loops.md` (closure logs at the end) |
 
 ## Reproduction log (critique S1.4)
@@ -50,7 +51,7 @@ Each directory was regenerated from a clean committed tree with code hashes in
 | Re-check literature entries extracted from abstracts only (HT91, KAR18) | Student A | `01-literature-matrix.md` |
 | Waive or amend AGENTS.md rule 11 for candidate-law screens in `research/` | Research manager | `05-limitations-next-steps.md` |
 | Conjecture C-P5 and the species-crossing gate design | PhD | `loop5/results.md`, `05-limitations-next-steps.md` |
-| Sign loops 5–7 (candidate-law screens), or send back | Owner | `loop5/`, `loop6/`, `loop7/results.md` |
+| Sign loops 5–8 (candidate-law screens), or send back | Owner | `loop5/`, `loop6/`, `loop7/results.md`, `loop8/results.md` |
 | Approve the CI step that verifies evidence | Maintainer | `.github/workflows/ci.yml` |
 | Allow installing a Lean toolchain (blocked by the session's permission policy) | Owner | `05-limitations-next-steps.md` S3 |
 
@@ -64,7 +65,7 @@ Each directory was regenerated from a clean committed tree with code hashes in
 | Second platform (macOS arm64) digest check | S2 | needs a Mac | 30 min | commands below |
 | CI job verifying committed manifests | S2 | maintainer approval for CI change | 1 h | `.github/workflows/ci.yml` |
 | Lean formalisation (T2.5) | S3 | Lean toolchain install (refused by permission policy) | `lake build` minutes once installed | `research/lean/README.md` |
-| Loop 8: onsite blocks mixing frames; edge blocks outside H | research | pre-registration; index test first | days | `05-limitations-next-steps.md` |
+| Loop 9: a family where both the coset index and the parity-species labelling fail (D17), e.g. H16 or two-stage updates | research | pre-registration with both a-priori sections | days | `05-limitations-next-steps.md` |
 | Nonlinear charge search | S3 | design of budget | days | `p2/formulation.md` |
 | P3 plots and board (T3.3) | S3 | none | 1 h | `evidence/p3-scale/series.csv` |
 | Paper draft from the ledger (T4.1) | P4 | gate sign-off | weeks | `03-results.md` |
